@@ -1,0 +1,86 @@
+---
+import { BOARDS } from '../../../src/shared/boards';
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="About, sources and ground rules"
+  description="Where Fire/EMS Live gets its data, the licenses it is published under, and the rules the site follows when republishing 911 call data."
+>
+  <article class="prose">
+    <h1>About Fire/EMS Live</h1>
+    <p class="lede">
+      Fire/EMS Live is an independent, unofficial project. It reads fire and EMS dispatch data that
+      cities already publish as open data, puts it in one format, and shows it on a board that
+      updates as new calls arrive.
+    </p>
+
+    <h2>Ground rules</h2>
+    <ul>
+      <li>
+        Republish only what the agency already publishes, and link to the source dataset on every
+        board.
+      </li>
+      <li>
+        Medical calls are shown at block level only: "913 S Jackson St" becomes "900 block of S
+        Jackson St", and coordinates are rounded to about 100 metres. Calls whose type the site
+        can't classify get the same treatment.
+      </li>
+      <li>No police feeds.</li>
+      <li>No speculation. A call type is what the call was dispatched as, not what happened.</li>
+      <li>Not for emergencies. If you need help, call 911.</li>
+    </ul>
+
+    <h2>Data sources</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Board</th>
+          <th scope="col">Dataset</th>
+          <th scope="col">License</th>
+          <th scope="col">Publisher's schedule</th>
+        </tr>
+      </thead>
+      <tbody>
+        {BOARDS.map((board) => (
+          <tr>
+            <td>
+              <a href={`/live/${board.id}/`}>{board.city}</a>
+            </td>
+            <td>
+              <a href={board.dataset.pageUrl}>{board.dataset.title}</a>
+              <br />
+              <span class="muted small">{board.dataset.publisher}</span>
+            </td>
+            <td>
+              {board.dataset.licenseUrl ? (
+                <a href={board.dataset.licenseUrl}>{board.dataset.license}</a>
+              ) : (
+                board.dataset.license
+              )}
+            </td>
+            <td>{board.dataset.publishedCadence}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="small muted">
+      Licenses are as listed on each dataset's page on the publisher's portal. The agencies do not
+      endorse this site.
+    </p>
+
+    <h2>How current is it?</h2>
+    <p>
+      Each board checks its feed on a schedule that matches how often the city publishes. Seattle's
+      feed is near real time. San Francisco publishes its dataset once a day, so that board shows
+      recent calls rather than live ones. When a feed falls behind or stops responding, the board
+      says so at the top instead of quietly showing old data.
+    </p>
+
+    <h2>Corrections</h2>
+    <p>
+      Agencies sometimes correct a call after publishing it. When that happens the board updates the
+      call in place. Calls are kept for 30 days.
+    </p>
+  </article>
+</Base>

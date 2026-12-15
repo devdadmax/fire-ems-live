@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import { CALL_TYPES } from '../../../../src/shared/call-types';
+import { CALL_CATEGORIES } from '../../../../src/shared/types';
+import { assertKnownCallType } from '../../content.config';
+import Base from '../../layouts/Base.astro';
+import { CATEGORY_LABELS } from '../../lib/format';
+
+const entries = await getCollection('callTypes');
+entries.forEach((entry) => assertKnownCallType(entry.id));
+const summaries = new Map(entries.map((entry) => [entry.id, entry.data.summary]));
+
+const groups = CALL_CATEGORIES.map((category) => ({
+  category,
+  types: CALL_TYPES.filter((type) => type.category === category),
+})).filter((group) => group.types.length > 0);
+---
+
+<Base
+  title="Fire and EMS call types explained"
+  description="Plain-English explanations of the call types fire departments publish in their open 911 data, such as Aid Response, Medic Response and Automatic Fire Alarm."
+>
+  <h1>Fire and EMS call types, explained</h1>
+  <p class="lede">
+    Fire departments label every dispatch with a call type. The labels are written for dispatchers
+    and crews, not the public, and every city uses its own. These pages explain what the common ones
+    usually mean.
+  </p>
+
+  {groups.map((group) => (
+    <section>
+      <h2 data-category={group.category}>{CATEGORY_LABELS[group.category]}</h2>
+      <div class="grid">
+        {group.types.map((type) => (
+          <a
+            class="card"
+            href={`/call-types/${type.slug}/`}
+            style="text-decoration:none;color:inherit"
+          >
+            <h3 style="margin:0 0 0.35rem">{type.title}</h3>
+            <p class="small muted" style="margin:0">
+              {summaries.get(type.slug)}
+            </p>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+</Base>

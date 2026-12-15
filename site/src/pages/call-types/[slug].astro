@@ -1,0 +1,79 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getEntry, render } from 'astro:content';
+import { getBoard } from '../../../../src/shared/boards';
+import { CALL_TYPES, aliasesFor, type CallTypeDef } from '../../../../src/shared/call-types';
+import Base from '../../layouts/Base.astro';
+import { CATEGORY_LABELS } from '../../lib/format';
+
+export const getStaticPaths = (() =>
+  CALL_TYPES.map((type) => ({
+    params: { slug: type.slug },
+    props: { type },
+  }))) satisfies GetStaticPaths;
+
+interface Props {
+  type: CallTypeDef;
+}
+
+const { type } = Astro.props;
+const entry = await getEntry('callTypes', type.slug);
+if (!entry) {
+  throw new Error(`Missing explainer: site/src/content/call-types/${type.slug}.md`);
+}
+const { Content } = await render(entry);
+const published = aliasesFor(type.slug).map(({ board, aliases }) => ({
+  board: getBoard(board),
+  aliases,
+}));
+const title = `What "${type.title}" means on a fire department call`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description: entry.data.summary,
+  url: new URL(Astro.url.pathname, Astro.site).toString(),
+  about: { '@type': 'DefinedTerm', name: type.title, description: entry.data.summary },
+};
+---
+
+<Base title={title} description={entry.data.summary} jsonLd={jsonLd}>
+  <p class="small">
+    <a href="/call-types/">All call types</a>
+  </p>
+  <article class="prose">
+    <h1>{type.title}</h1>
+    <p class="lede">{entry.data.summary}</p>
+    <p class="small muted">
+      Category on the board:{' '}
+      <span class="badge" data-category={type.category}>
+        {CATEGORY_LABELS[type.category]}
+      </span>
+    </p>
+    <Content />
+
+    <h2>How agencies publish it</h2>
+    <p>The exact strings each feed uses for this call type:</p>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Board</th>
+          <th scope="col">Published as</th>
+        </tr>
+      </thead>
+      <tbody>
+        {published.map(({ board, aliases }) => (
+          <tr>
+            <td>{board ? <a href={`/live/${board.id}/`}>{board.city}</a> : 'Unknown board'}</td>
+            <td>{aliases.join(', ')}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="small muted">
+      A call type is how the call was dispatched, based on what the caller reported. It is not a
+      finding about what happened.
+    </p>
+  </article>
+</Base>

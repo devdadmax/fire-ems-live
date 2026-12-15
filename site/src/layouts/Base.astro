@@ -1,0 +1,73 @@
+---
+import '../styles/global.css';
+import { SITE_DESCRIPTION, SITE_NAME } from '../lib/site';
+
+interface Props {
+  title: string;
+  description?: string;
+  jsonLd?: Record<string, unknown>;
+}
+
+const { title, description = SITE_DESCRIPTION, jsonLd } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const fullTitle = title === SITE_NAME ? title : `${title} | ${SITE_NAME}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="theme-color" content="#14161a" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">
+      Skip to content
+    </a>
+    <div class="notice" role="note" data-testid="emergency-notice">
+      <strong>Not for emergencies. If you need help, call 911.</strong>
+      <span>
+        This is an unofficial site built from public city data feeds. Calls may be delayed,
+        incomplete or later corrected by the agency.
+      </span>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          911
+        </span>
+        {SITE_NAME}
+      </a>
+      <nav aria-label="Main">
+        <a href="/live/seattle-fire/">Seattle</a>
+        <a href="/live/san-francisco-fire/">San Francisco</a>
+        <a href="/call-types/">Call types</a>
+        <a href="/about/">About</a>
+      </nav>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>
+        Data is republished as the agencies publish it, under their open data terms. Medical calls
+        are shown at block level. This site is not affiliated with any fire department, city or 911
+        center.
+      </p>
+      <p>
+        <a href="/about/">Sources, licenses and ground rules</a>
+      </p>
+    </footer>
+  </body>
+</html>

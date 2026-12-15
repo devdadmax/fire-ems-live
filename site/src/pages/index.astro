@@ -1,0 +1,89 @@
+---
+import { BOARDS } from '../../../src/shared/boards';
+import Base from '../layouts/Base.astro';
+import { SITE_DESCRIPTION, SITE_NAME } from '../lib/site';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_NAME,
+  description: SITE_DESCRIPTION,
+  url: new URL('/', Astro.site).toString(),
+};
+---
+
+<Base title={SITE_NAME} jsonLd={jsonLd}>
+  <h1>Fire and EMS calls from public 911 data</h1>
+  <p class="lede">
+    Several US cities publish their fire department dispatches as open data. This site collects
+    those feeds into one format, pushes new calls to the board as they arrive, and explains what
+    each call type means in plain English.
+  </p>
+
+  <h2>Boards</h2>
+  <div class="grid">
+    {BOARDS.map((board) => (
+      <a
+        class="card"
+        href={`/live/${board.id}/`}
+        data-board-card={board.id}
+        style="text-decoration:none;color:inherit"
+      >
+        <h3 style="margin:0 0 0.25rem">{board.city}</h3>
+        <p class="muted small" style="margin:0 0 0.5rem">
+          {board.agency} · {board.dataset.publishedCadence.toLowerCase()} by the city
+        </p>
+        <p class="small" style="margin:0" data-board-status>
+          Checking feed…
+        </p>
+      </a>
+    ))}
+  </div>
+
+  <h2>Reading the board</h2>
+  <div class="grid">
+    <div class="card">
+      <h3 style="margin-top:0">What you see</h3>
+      <p class="small">
+        Each row is one call as the agency published it: the time it was received, the call type,
+        and a location. Medical calls are shown at block level.
+      </p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">What you don't</h3>
+      <p class="small">
+        No names, no narratives, no outcomes, and no police calls. A call type is what the call was
+        dispatched as, not what crews found when they arrived.
+      </p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Call types</h3>
+      <p class="small">
+        "Aid Response" and "Medic Response" are not the same thing. The{' '}
+        <a href="/call-types/">call type explainers</a> cover what each one usually means and who
+        gets sent.
+      </p>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { getBoard } from '../../../src/shared/boards';
+  import type { FeedStatus } from '../../../src/shared/types';
+  import { describeStatus } from '../lib/format';
+
+  interface BoardsResponse {
+    boards: { id: string; status: FeedStatus }[];
+  }
+
+  fetch('/api/boards')
+    .then((response) => (response.ok ? (response.json() as Promise<BoardsResponse>) : null))
+    .then((body) => {
+      for (const { id, status } of body?.boards ?? []) {
+        const board = getBoard(id);
+        const target = document.querySelector(`[data-board-card="${id}"] [data-board-status]`);
+        if (board && target) target.textContent = describeStatus(board, status, new Date()).text;
+      }
+    })
+    .catch(() => undefined);
+</script>

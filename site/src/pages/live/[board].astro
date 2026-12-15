@@ -1,0 +1,150 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { BOARDS, type Board } from '../../../../src/shared/boards';
+import { CALL_CATEGORIES } from '../../../../src/shared/types';
+import Base from '../../layouts/Base.astro';
+import { CATEGORY_LABELS } from '../../lib/format';
+
+export const getStaticPaths = (() =>
+  BOARDS.map((board) => ({
+    params: { board: board.id },
+    props: { board },
+  }))) satisfies GetStaticPaths;
+
+interface Props {
+  board: Board;
+}
+
+const { board } = Astro.props;
+const title = `${board.city} fire and EMS calls`;
+const description = `Recent ${board.agency} fire and EMS dispatches from the city's public open data feed, with plain-English explainers for each call type. Unofficial; may be delayed.`;
+const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: title,
+  description,
+  url: pageUrl,
+  about: {
+    '@type': 'City',
+    name: `${board.city}, ${board.region}`,
+  },
+  isBasedOn: {
+    '@type': 'Dataset',
+    name: board.dataset.title,
+    url: board.dataset.pageUrl,
+    creator: { '@type': 'Organization', name: board.dataset.publisher },
+    license: board.dataset.licenseUrl ?? board.dataset.license,
+  },
+};
+---
+
+<Base title={title} description={description} jsonLd={jsonLd}>
+  <section
+    class="board"
+    data-board={board.id}
+    data-city={board.city}
+    data-time-zone={board.timeZone}
+    data-testid="board"
+  >
+    <h1>{board.city} fire and EMS calls</h1>
+    <p class="lede">
+      Dispatches published by the {board.agency} through the city's open data portal.{' '}
+      {board.latencyNote}
+    </p>
+
+    <div class="board-layout">
+      <div>
+        <div class="status" data-tone="warn" data-testid="feed-status" aria-live="polite">
+          <span
+            class="live-dot"
+            data-connected="false"
+            data-testid="live-dot"
+            title="Live updates"
+          ></span>
+          <span data-status-text>Loading calls…</span>
+        </div>
+
+        <fieldset class="filters" data-filters>
+          <legend>Show call categories</legend>
+          {CALL_CATEGORIES.map((category) => (
+            <label class="chip" data-category={category}>
+              <input type="checkbox" value={category} checked />
+              <span>{CATEGORY_LABELS[category]}</span>
+            </label>
+          ))}
+        </fieldset>
+
+        <ol
+          class="calls"
+          data-calls
+          data-testid="calls"
+          aria-label={`Recent calls in ${board.city}`}
+        ></ol>
+        <noscript>
+          <p class="empty">
+            The call list needs JavaScript. You can read the same data directly from the
+            <a href={board.dataset.pageUrl}>{board.dataset.title}</a> dataset.
+          </p>
+        </noscript>
+      </div>
+
+      <aside>
+        <section class="card" data-summary data-testid="summary">
+          <h2 style="margin-top:0">Last 7 days</h2>
+          <p class="muted small" data-summary-range>
+            Loading…
+          </p>
+          <p data-summary-total></p>
+          <h3 class="small muted">Calls by hour of day</h3>
+          <div class="hours" data-summary-hours aria-hidden="true"></div>
+          <div class="hours-axis" aria-hidden="true">
+            <span>12 AM</span>
+            <span>6 AM</span>
+            <span>12 PM</span>
+            <span>6 PM</span>
+            <span>12 AM</span>
+          </div>
+          <p class="small" data-summary-peak></p>
+          <h3 class="small muted">Call mix</h3>
+          <ul class="mix" data-summary-mix></ul>
+        </section>
+
+        <section class="card" style="margin-top:1rem">
+          <h2 style="margin-top:0">About this feed</h2>
+          <p class="small">{board.coverageNote}</p>
+          <dl class="small">
+            <dt class="muted">Source</dt>
+            <dd>
+              <a href={board.dataset.pageUrl}>{board.dataset.title}</a>
+            </dd>
+            <dt class="muted">Publisher</dt>
+            <dd>{board.dataset.publisher}</dd>
+            <dt class="muted">License</dt>
+            <dd>
+              {board.dataset.licenseUrl ? (
+                <a href={board.dataset.licenseUrl}>{board.dataset.license}</a>
+              ) : (
+                board.dataset.license
+              )}
+            </dd>
+            <dt class="muted">Publisher's update schedule</dt>
+            <dd>{board.dataset.publishedCadence}</dd>
+          </dl>
+          <p class="small muted">
+            Medical calls and calls we can't classify are shown at block level. Not sure what a call
+            type means? See the <a href="/call-types/">call type explainers</a>.
+          </p>
+        </section>
+      </aside>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { startBoard } from '../../scripts/board';
+
+  const root = document.querySelector<HTMLElement>('[data-board]');
+  if (root) startBoard(root);
+</script>
