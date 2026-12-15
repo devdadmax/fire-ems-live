@@ -82,6 +82,8 @@ describe('GET /api/boards/:id/summary', () => {
     expect(summary.byHour.reduce((a, b) => a + b, 0)).toBe(summary.totalCalls);
     expect(summary.topTypes[0]?.count).toBeGreaterThan(0);
     expect(Date.parse(summary.to) - Date.parse(summary.from)).toBe(7 * 24 * 3_600_000);
+    // The fixture holds one day of calls, so the week is only partly covered.
+    expect(Date.parse(summary.earliestCallAt!)).toBeGreaterThan(Date.parse(summary.from));
   });
 
   it('is empty but well-formed for a board with no calls', async () => {
@@ -92,7 +94,12 @@ describe('GET /api/boards/:id/summary', () => {
       now,
     );
     const summary = await response.json<WeeklySummary>();
-    expect(summary).toMatchObject({ totalCalls: 0, byCategory: [], topTypes: [] });
+    expect(summary).toMatchObject({
+      totalCalls: 0,
+      earliestCallAt: null,
+      byCategory: [],
+      topTypes: [],
+    });
     expect(summary.to).toBe(now.toISOString());
   });
 });

@@ -70,7 +70,11 @@ function renderSummary(root: HTMLElement, summary: WeeklySummary, board: Board):
     range.textContent = 'No calls stored yet.';
     return;
   }
-  range.textContent = `${dateFormat.format(new Date(summary.from))} to ${dateFormat.format(new Date(summary.to))}, ending at the newest call on this board.`;
+  const start = summary.earliestCallAt ?? summary.from;
+  const partial = Date.parse(start) - Date.parse(summary.from) > 6 * 60 * 60 * 1000;
+  range.textContent = partial
+    ? `Less than a week of calls is stored so far: ${dateFormat.format(new Date(start))} to ${dateFormat.format(new Date(summary.to))}.`
+    : `${dateFormat.format(new Date(summary.from))} to ${dateFormat.format(new Date(summary.to))}, ending at the newest call on this board.`;
   total.textContent = `${summary.totalCalls.toLocaleString('en-US')} calls`;
 
   const max = Math.max(...summary.byHour, 1);
@@ -83,7 +87,7 @@ function renderSummary(root: HTMLElement, summary: WeeklySummary, board: Board):
     }),
   );
   const busiest = summary.byHour.indexOf(Math.max(...summary.byHour));
-  peak.textContent = `Busiest hour: ${formatHourRange(busiest)} local time, with ${summary.byHour[busiest]} calls over the week.`;
+  peak.textContent = `Busiest hour: ${formatHourRange(busiest)} local time, with ${summary.byHour[busiest]} calls in this period.`;
 
   mix.replaceChildren(
     ...summary.byCategory.map(({ category, count }) => {

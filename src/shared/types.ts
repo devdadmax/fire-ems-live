@@ -55,6 +55,8 @@ export interface WeeklySummary {
   board: string;
   from: string;
   to: string;
+  /** Earliest stored call inside the window; later than `from` while history is still filling in. */
+  earliestCallAt: string | null;
   totalCalls: number;
   /** 24 entries, index = hour of day in the board's local time. */
   byHour: number[];

@@ -272,7 +272,7 @@ export async function weeklySummary(
   const range = [board, from.toISOString(), to.toISOString()] as const;
   const where = 'board = ? AND received_at >= ? AND received_at < ?';
 
-  const [hours, categories, types] = await db.batch<Record<string, unknown>>([
+  const [hours, categories, types, earliest] = await db.batch<Record<string, unknown>>([
     db
       .prepare(
         `SELECT CAST(substr(received_local, 12, 2) AS INTEGER) AS hour, COUNT(*) AS n
@@ -291,6 +291,7 @@ export async function weeklySummary(
          GROUP BY raw_type ORDER BY n DESC, raw_type LIMIT 10`,
       )
       .bind(...range),
+    db.prepare(`SELECT MIN(received_at) AS earliest FROM calls WHERE ${where}`).bind(...range),
   ]);
 
   const byHour = Array.from({ length: 24 }, () => 0);
@@ -307,6 +308,7 @@ export async function weeklySummary(
     board,
     from: from.toISOString(),
     to: to.toISOString(),
+    earliestCallAt: (earliest?.results[0]?.['earliest'] as string | null | undefined) ?? null,
     totalCalls: byCategory.reduce((sum, row) => sum + row.count, 0),
     byHour,
     byCategory,
