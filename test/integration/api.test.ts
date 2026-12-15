@@ -1,0 +1,130 @@
+import { env, exports } from 'cloudflare:workers';
+import { beforeEach, describe, expect, it } from 'vitest';
+import type { Call, FeedStatus, WeeklySummary } from '../../src/shared/types';
+import { handleApi } from '../../src/worker/api';
+import { ingestPayload } from '../../src/worker/ingest';
+import { sanFranciscoAdapter } from '../../src/worker/sources/san-francisco';
+import { seattleAdapter } from '../../src/worker/sources/seattle';
+import sfFixture from '../fixtures/san-francisco-fire.json';
+import seattleFixture from '../fixtures/seattle-fire.json';
+import { clearDatabase, countCalls } from '../helpers/db';
+
+const newestLocal = (seattleFixture as { datetime: string }[])
+  .map((r) => r.datetime)
+  .sort()
+  .at(-1)!;
+const now = new Date(Date.parse(`${newestLocal.slice(0, 19)}-08:00`) + 10 * 60_000);
+
+function get(path: string, init?: RequestInit) {
+  return exports.default.fetch(`https://fire-ems-live.test${path}`, init);
+}
+
+beforeEach(async () => {
+  await clearDatabase();
+  await ingestPayload(env, seattleAdapter, seattleFixture, now);
+  await ingestPayload(env, sanFranciscoAdapter, sfFixture, now);
+});
+
+describe('GET /api/boards', () => {
+  it('lists every board with its feed status and attribution', async () => {
+    const response = await get('/api/boards');
+    expect(response.status).toBe(200);
+    expect(response.headers.get('Cache-Control')).toBe('public, max-age=15');
+    const body = await response.json<{
+      boards: { id: string; status: FeedStatus; dataset: { license: string } }[];
+    }>();
+    expect(body.boards.map((b) => b.id)).toEqual(['seattle-fire', 'san-francisco-fire']);
+    for (const board of body.boards) {
+      expect(board.dataset.license).toBeTruthy();
+      expect(['ok', 'late', 'failing', 'pending']).toContain(board.status.state);
+    }
+  });
+});
+
+describe('GET /api/boards/:id/calls', () => {
+  it('returns the newest calls first', async () => {
+    const response = await get('/api/boards/seattle-fire/calls?limit=5');
+    const body = await response.json<{ calls: Call[]; status: FeedStatus }>();
+    expect(body.calls).toHaveLength(5);
+    const times = body.calls.map((c) => c.receivedAt);
+    expect([...times].sort().reverse()).toEqual(times);
+    expect(body.status.board).toBe('seattle-fire');
+  });
+
+  it('caps the page size', async () => {
+    const body = await (
+      await get('/api/boards/seattle-fire/calls?limit=100000')
+    ).json<{
+      calls: Call[];
+    }>();
+    expect(body.calls.length).toBe(Math.min(250, await countCalls('seattle-fire')));
+  });
+
+  it('falls back to the default for a nonsense limit', async () => {
+    const body = await (
+      await get('/api/boards/seattle-fire/calls?limit=abc')
+    ).json<{
+      calls: Call[];
+    }>();
+    expect(body.calls).toHaveLength(100);
+  });
+
+  it('404s for an unknown board', async () => {
+    expect((await get('/api/boards/gotham-fire/calls')).status).toBe(404);
+  });
+});
+
+describe('GET /api/boards/:id/summary', () => {
+  it('adds up to the same total by hour and by category', async () => {
+    const summary = await (await get('/api/boards/seattle-fire/summary')).json<WeeklySummary>();
+    expect(summary.totalCalls).toBe(await countCalls('seattle-fire'));
+    expect(summary.byHour).toHaveLength(24);
+    expect(summary.byHour.reduce((a, b) => a + b, 0)).toBe(summary.totalCalls);
+    expect(summary.topTypes[0]?.count).toBeGreaterThan(0);
+    expect(Date.parse(summary.to) - Date.parse(summary.from)).toBe(7 * 24 * 3_600_000);
+  });
+
+  it('is empty but well-formed for a board with no calls', async () => {
+    await clearDatabase();
+    const response = await handleApi(
+      new Request('https://fire-ems-live.test/api/boards/seattle-fire/summary'),
+      env,
+      now,
+    );
+    const summary = await response.json<WeeklySummary>();
+    expect(summary).toMatchObject({ totalCalls: 0, byCategory: [], topTypes: [] });
+    expect(summary.to).toBe(now.toISOString());
+  });
+});
+
+describe('routing', () => {
+  it('requires a WebSocket upgrade for the live endpoint', async () => {
+    expect((await get('/api/boards/seattle-fire/live')).status).toBe(426);
+  });
+
+  it('hides the dev ingest route unless explicitly enabled', async () => {
+    const response = await get('/__dev/boards/seattle-fire/ingest', {
+      method: 'POST',
+      body: '[]',
+    });
+    expect(response.status).toBe(404);
+  });
+
+  it('accepts fixture ingestion on the dev route when enabled', async () => {
+    await clearDatabase();
+    const response = await handleApi(
+      new Request('https://fire-ems-live.test/__dev/boards/seattle-fire/ingest', {
+        method: 'POST',
+        body: JSON.stringify(seattleFixture.slice(0, 3)),
+      }),
+      { ...env, DEV_ROUTES: 'true' },
+      now,
+    );
+    expect(response.status).toBe(200);
+    expect(await countCalls('seattle-fire')).toBe(3);
+  });
+
+  it('rejects writes to the public API', async () => {
+    expect((await get('/api/boards', { method: 'POST' })).status).toBe(405);
+  });
+});
