@@ -1,0 +1,18 @@
+{
+  "extends": "astro/tsconfigs/strictest",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "types": ["node"]
+  },
+  "include": [
+    ".astro/types.d.ts",
+    "site/**/*",
+    "src/shared/**/*",
+    "e2e/**/*",
+    "astro.config.ts",
+    "playwright.config.ts",
+    "eslint.config.js",
+    "scripts/**/*"
+  ],
+  "exclude": ["dist", "node_modules"]
+}

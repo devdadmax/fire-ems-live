@@ -1,0 +1,7 @@
+dist/
+.astro/
+.wrangler/
+pnpm-lock.yaml
+test/fixtures/*.json
+playwright-report/
+test-results/
