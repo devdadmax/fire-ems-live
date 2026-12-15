@@ -1,0 +1,2506 @@
+[
+ {
+  "incident_number": "F260178751",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T18:31:00.000",
+  "address": "3720 Montlake Blvd Ne",
+  "latitude": "47.649341",
+  "longitude": "-122.304579"
+ },
+ {
+  "incident_number": "F260178753",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T18:41:00.000",
+  "address": "2119 3rd Ave",
+  "latitude": "47.613308",
+  "longitude": "-122.342432"
+ },
+ {
+  "incident_number": "F260178755",
+  "type": "Medic Response- Overdose",
+  "datetime": "2026-12-13T18:43:00.000",
+  "address": "5th Ave / Olive Way",
+  "latitude": "47.612665",
+  "longitude": "-122.337394"
+ },
+ {
+  "incident_number": "F260178756",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-13T18:46:00.000",
+  "address": "124 21st Ave",
+  "latitude": "47.602151",
+  "longitude": "-122.305042"
+ },
+ {
+  "incident_number": "F260178757",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T18:58:00.000",
+  "address": "1521 Broadway",
+  "latitude": "47.614313",
+  "longitude": "-122.320784"
+ },
+ {
+  "incident_number": "F260178759",
+  "type": "Medic Response- 6 per Rule",
+  "datetime": "2026-12-13T19:00:00.000",
+  "address": "11514 39th Ave Ne",
+  "latitude": "47.712023",
+  "longitude": "-122.286626"
+ },
+ {
+  "incident_number": "F260178760",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:01:00.000",
+  "address": "13701 20th Ave Ne",
+  "latitude": "47.728426",
+  "longitude": "-122.307294"
+ },
+ {
+  "incident_number": "F260178762",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T19:05:00.000",
+  "address": "4827 42nd Ave Sw",
+  "latitude": "47.559067",
+  "longitude": "-122.385516"
+ },
+ {
+  "incident_number": "F260178763",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T19:06:00.000",
+  "address": "2100 Alaskan Way",
+  "latitude": "47.609994",
+  "longitude": "-122.346301"
+ },
+ {
+  "incident_number": "F260178765",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:09:00.000",
+  "address": "3rd Ave / Virginia St",
+  "latitude": "47.612398",
+  "longitude": "-122.340892"
+ },
+ {
+  "incident_number": "F260178767",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-13T19:10:00.000",
+  "address": "6940 37th Ave S",
+  "latitude": "47.540295",
+  "longitude": "-122.286233"
+ },
+ {
+  "incident_number": "F260178766",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:10:00.000",
+  "address": "2324 N 117th St",
+  "latitude": "47.714086",
+  "longitude": "-122.330771"
+ },
+ {
+  "incident_number": "F260178769",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:18:00.000",
+  "address": "7315 27th Ave Nw",
+  "latitude": "47.681434",
+  "longitude": "-122.390835"
+ },
+ {
+  "incident_number": "F260178771",
+  "type": "Automatic Medical Alarm",
+  "datetime": "2026-12-13T19:25:00.000",
+  "address": "1431 Minor Ave",
+  "latitude": "47.613247",
+  "longitude": "-122.327187"
+ },
+ {
+  "incident_number": "F260178773",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-13T19:30:00.000",
+  "address": "4301 Leary Way Nw",
+  "latitude": "47.658944",
+  "longitude": "-122.364716"
+ },
+ {
+  "incident_number": "F260178774",
+  "type": "1RED 1 Unit",
+  "datetime": "2026-12-13T19:30:00.000",
+  "address": "7516 40th Ave S",
+  "latitude": "47.534933",
+  "longitude": "-122.281878"
+ },
+ {
+  "incident_number": "F260178775",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-13T19:30:00.000",
+  "address": "1302 Ne Campus Pkwy",
+  "latitude": "47.656225",
+  "longitude": "-122.314395"
+ },
+ {
+  "incident_number": "F260178777",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:31:00.000",
+  "address": "801 Sw Trenton St",
+  "latitude": "47.524633",
+  "longitude": "-122.345463"
+ },
+ {
+  "incident_number": "F260178779",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-13T19:32:00.000",
+  "address": "3808 Lake Washington Blvd S",
+  "latitude": "47.570035",
+  "longitude": "-122.276729"
+ },
+ {
+  "incident_number": "F260178781",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:33:00.000",
+  "address": "7322 18th Ave Ne",
+  "latitude": "47.681433",
+  "longitude": "-122.30883"
+ },
+ {
+  "incident_number": "F260178783",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-13T19:35:00.000",
+  "address": "Linden Ave N / N 49th St",
+  "latitude": "47.664299",
+  "longitude": "-122.348567"
+ },
+ {
+  "incident_number": "F260178784",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:43:00.000",
+  "address": "4744 23rd Ave Sw",
+  "latitude": "47.560465",
+  "longitude": "-122.361548"
+ },
+ {
+  "incident_number": "F260178785",
+  "type": "Tranformer Fire",
+  "datetime": "2026-12-13T19:44:00.000",
+  "address": "21st Ave S / S Massachusetts St",
+  "latitude": "47.588407",
+  "longitude": "-122.305154"
+ },
+ {
+  "incident_number": "F260178787",
+  "type": "Rubbish Fire",
+  "datetime": "2026-12-13T19:45:00.000",
+  "address": "11th Ave Nw / Nw Ballard Way",
+  "latitude": "47.662929",
+  "longitude": "-122.370767"
+ },
+ {
+  "incident_number": "F260178788",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:46:00.000",
+  "address": "2207 1st Ave",
+  "latitude": "47.612653",
+  "longitude": "-122.345293"
+ },
+ {
+  "incident_number": "F260178790",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:52:00.000",
+  "address": "4740 17TH AVE NE",
+  "latitude": "47.663306",
+  "longitude": "-122.309499"
+ },
+ {
+  "incident_number": "F260178791",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:53:00.000",
+  "address": "4740 17th Ave Ne",
+  "latitude": "47.663306",
+  "longitude": "-122.309499"
+ },
+ {
+  "incident_number": "F260178792",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T19:53:00.000",
+  "address": "11055 35th Ave Ne",
+  "latitude": "47.7087",
+  "longitude": "-122.290752"
+ },
+ {
+  "incident_number": "F260178794",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T19:56:00.000",
+  "address": "1211 Ne 103rd St",
+  "latitude": "47.703084",
+  "longitude": "-122.314943"
+ },
+ {
+  "incident_number": "F260178795",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:06:00.000",
+  "address": "3512 Albion Pl N",
+  "latitude": "47.649847",
+  "longitude": "-122.344754"
+ },
+ {
+  "incident_number": "F260178797",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:08:00.000",
+  "address": "150 Denny Way",
+  "latitude": "47.618597",
+  "longitude": "-122.354147"
+ },
+ {
+  "incident_number": "F260178796",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:08:00.000",
+  "address": "1636 N 53rd St",
+  "latitude": "47.667221",
+  "longitude": "-122.338104"
+ },
+ {
+  "incident_number": "F260178798",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-13T20:09:00.000",
+  "address": "4301 Leary Way Nw",
+  "latitude": "47.658944",
+  "longitude": "-122.364716"
+ },
+ {
+  "incident_number": "F260178799",
+  "type": "Rescue Elevator",
+  "datetime": "2026-12-13T20:11:00.000",
+  "address": "4715 25th Ave Ne",
+  "latitude": "47.663345",
+  "longitude": "-122.300889"
+ },
+ {
+  "incident_number": "F260178800",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-13T20:16:00.000",
+  "address": "3808 Lake Washington Blvd S",
+  "latitude": "47.570035",
+  "longitude": "-122.276729"
+ },
+ {
+  "incident_number": "F260178801",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:16:00.000",
+  "address": "1400 Madison St",
+  "latitude": "47.61073",
+  "longitude": "-122.32181"
+ },
+ {
+  "incident_number": "F260178802",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:17:00.000",
+  "address": "2720 E Madison St",
+  "latitude": "47.623153",
+  "longitude": "-122.296667"
+ },
+ {
+  "incident_number": "F260178806",
+  "type": "Natural Gas Odor",
+  "datetime": "2026-12-13T20:20:00.000",
+  "address": "1802 Madrona Dr",
+  "latitude": "47.617641",
+  "longitude": "-122.284584"
+ },
+ {
+  "incident_number": "F260178807",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T20:24:00.000",
+  "address": "1801 E Yesler Way",
+  "latitude": "47.601678",
+  "longitude": "-122.308946"
+ },
+ {
+  "incident_number": "F260178808",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:25:00.000",
+  "address": "200 27th Ave S",
+  "latitude": "47.600865",
+  "longitude": "-122.297882"
+ },
+ {
+  "incident_number": "F260178809",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-13T20:27:00.000",
+  "address": "3853 43rd Ave Ne",
+  "latitude": "47.656234",
+  "longitude": "-122.281399"
+ },
+ {
+  "incident_number": "F260178810",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:28:00.000",
+  "address": "7701 Delridge Way Sw",
+  "latitude": "47.533683",
+  "longitude": "-122.360425"
+ },
+ {
+  "incident_number": "F260178813",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:30:00.000",
+  "address": "MERIDIAN AVE N / N 50TH ST",
+  "latitude": "47.665036",
+  "longitude": "-122.333719"
+ },
+ {
+  "incident_number": "F260178815",
+  "type": "Alarm Bell",
+  "datetime": "2026-12-13T20:37:00.000",
+  "address": "11254 Greenwood Ave N",
+  "latitude": "47.710852",
+  "longitude": "-122.355496"
+ },
+ {
+  "incident_number": "F260178816",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:38:00.000",
+  "address": "7801 Rainier Ave S",
+  "latitude": "47.532614",
+  "longitude": "-122.269988"
+ },
+ {
+  "incident_number": "F260178817",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T20:38:00.000",
+  "address": "4220 S Othello St",
+  "latitude": "47.53705",
+  "longitude": "-122.280459"
+ },
+ {
+  "incident_number": "F260178819",
+  "type": "Rescue Elevator",
+  "datetime": "2026-12-13T20:42:00.000",
+  "address": "60 Yesler Way",
+  "latitude": "47.601725",
+  "longitude": "-122.336034"
+ },
+ {
+  "incident_number": "F260178822",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:48:00.000",
+  "address": "12336 31st Ave Ne",
+  "latitude": "47.717687",
+  "longitude": "-122.29517"
+ },
+ {
+  "incident_number": "F260178824",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:54:00.000",
+  "address": "300 Terry Ave N",
+  "latitude": "47.620869",
+  "longitude": "-122.337161"
+ },
+ {
+  "incident_number": "F260178825",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-13T20:54:00.000",
+  "address": "Aurora Ave N / N 115th St",
+  "latitude": "47.712319",
+  "longitude": "-122.344814"
+ },
+ {
+  "incident_number": "F260178827",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:57:00.000",
+  "address": "14100 Linden Ave N",
+  "latitude": "47.73104",
+  "longitude": "-122.347764"
+ },
+ {
+  "incident_number": "F260178828",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T20:58:00.000",
+  "address": "12th Ave S / S Jackson St",
+  "latitude": "47.599187",
+  "longitude": "-122.317225"
+ },
+ {
+  "incident_number": "F260178830",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T21:00:00.000",
+  "address": "14115 Aurora Ave N",
+  "latitude": "47.731129",
+  "longitude": "-122.345064"
+ },
+ {
+  "incident_number": "F260178832",
+  "type": "Automatic Fire Alarm Resd",
+  "datetime": "2026-12-13T21:04:00.000",
+  "address": "3050 11th Ave W",
+  "latitude": "47.647239",
+  "longitude": "-122.371557"
+ },
+ {
+  "incident_number": "F260178835",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-13T21:19:00.000",
+  "address": "12740 33rd Ave Ne",
+  "latitude": "47.720938",
+  "longitude": "-122.292513"
+ },
+ {
+  "incident_number": "F260178836",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T21:36:00.000",
+  "address": "7th Ave / Cherry St",
+  "latitude": "47.60534",
+  "longitude": "-122.327624"
+ },
+ {
+  "incident_number": "F260178837",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T21:37:00.000",
+  "address": "255 S King St",
+  "latitude": "47.598287",
+  "longitude": "-122.330894"
+ },
+ {
+  "incident_number": "F260178839",
+  "type": "BC Medic Response- 6 per rule",
+  "datetime": "2026-12-13T21:48:00.000",
+  "address": "11150 Luther Ave S",
+  "latitude": "47.500667",
+  "longitude": "-122.266199"
+ },
+ {
+  "incident_number": "F260178840",
+  "type": "Rescue Lock In/Out",
+  "datetime": "2026-12-13T21:49:00.000",
+  "address": "131 10th Ave E",
+  "latitude": "47.619107",
+  "longitude": "-122.319527"
+ },
+ {
+  "incident_number": "F260178841",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T21:51:00.000",
+  "address": "9400 Rainier Ave S",
+  "latitude": "47.519834",
+  "longitude": "-122.26509"
+ },
+ {
+  "incident_number": "F260178843",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T21:55:00.000",
+  "address": "1911 22nd Ave S",
+  "latitude": "47.586234",
+  "longitude": "-122.304237"
+ },
+ {
+  "incident_number": "F260178844",
+  "type": "Activated CO Detector",
+  "datetime": "2026-12-13T21:58:00.000",
+  "address": "610 Harvard Ave E",
+  "latitude": "47.624349",
+  "longitude": "-122.321989"
+ },
+ {
+  "incident_number": "F260178845",
+  "type": "Alarm Bell",
+  "datetime": "2026-12-13T21:58:00.000",
+  "address": "202 19th Ave E",
+  "latitude": "47.619673",
+  "longitude": "-122.307364"
+ },
+ {
+  "incident_number": "F260178847",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T22:00:00.000",
+  "address": "3616 34th Ave S",
+  "latitude": "47.571435",
+  "longitude": "-122.289925"
+ },
+ {
+  "incident_number": "F260178848",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T22:01:00.000",
+  "address": "842 S Trenton St",
+  "latitude": "47.52475",
+  "longitude": "-122.321045"
+ },
+ {
+  "incident_number": "F260178849",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T22:01:00.000",
+  "address": "5940 East Marginal Way S",
+  "latitude": "47.549359",
+  "longitude": "-122.334881"
+ },
+ {
+  "incident_number": "F260178851",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T22:05:00.000",
+  "address": "2828 Ne 127th St",
+  "latitude": "47.721101",
+  "longitude": "-122.297525"
+ },
+ {
+  "incident_number": "F260178854",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T22:07:00.000",
+  "address": "5715 S Victor St",
+  "latitude": "47.510578",
+  "longitude": "-122.261796"
+ },
+ {
+  "incident_number": "F260178855",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T22:08:00.000",
+  "address": "303 S Jackson St",
+  "latitude": "47.599199",
+  "longitude": "-122.330251"
+ },
+ {
+  "incident_number": "F260178858",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T22:15:00.000",
+  "address": "820 Yesler Way",
+  "latitude": "47.601702",
+  "longitude": "-122.322098"
+ },
+ {
+  "incident_number": "F260178859",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T22:15:00.000",
+  "address": "6615 12th Ave Ne",
+  "latitude": "47.676684",
+  "longitude": "-122.315672"
+ },
+ {
+  "incident_number": "F260178864",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T22:38:00.000",
+  "address": "525 20th Ave",
+  "latitude": "47.606413",
+  "longitude": "-122.30633"
+ },
+ {
+  "incident_number": "F260178868",
+  "type": "MVI Freeway",
+  "datetime": "2026-12-13T22:51:00.000",
+  "address": "Sb I5 At Yesler",
+  "latitude": "47.607412",
+  "longitude": "-122.330402"
+ },
+ {
+  "incident_number": "F260178867",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T22:53:00.000",
+  "address": "1802 17th Ave",
+  "latitude": "47.61762",
+  "longitude": "-122.310139"
+ },
+ {
+  "incident_number": "F260178869",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T22:55:00.000",
+  "address": "101 N 104th St",
+  "latitude": "47.704379",
+  "longitude": "-122.358359"
+ },
+ {
+  "incident_number": "F260178871",
+  "type": "Activated CO Detector",
+  "datetime": "2026-12-13T23:10:00.000",
+  "address": "6333 42nd Ave Sw",
+  "latitude": "47.545754",
+  "longitude": "-122.385743"
+ },
+ {
+  "incident_number": "F260178872",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T23:20:00.000",
+  "address": "2507 7th Ave W",
+  "latitude": "47.640899",
+  "longitude": "-122.36627"
+ },
+ {
+  "incident_number": "F260178873",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-13T23:21:00.000",
+  "address": "9th Ave / Marion St",
+  "latitude": "47.607695",
+  "longitude": "-122.326708"
+ },
+ {
+  "incident_number": "F260178874",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-13T23:22:00.000",
+  "address": "1911 22nd Ave S",
+  "latitude": "47.586234",
+  "longitude": "-122.304237"
+ },
+ {
+  "incident_number": "F260178875",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-13T23:23:00.000",
+  "address": "51st Ave S / Rainier Ave S",
+  "latitude": "47.520147",
+  "longitude": "-122.269719"
+ },
+ {
+  "incident_number": "F260178876",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T23:23:00.000",
+  "address": "12505 Greenwood Ave N",
+  "latitude": "47.719638",
+  "longitude": "-122.355539"
+ },
+ {
+  "incident_number": "F260178877",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-13T23:25:00.000",
+  "address": "7th Ave / Cherry St",
+  "latitude": "47.60534",
+  "longitude": "-122.327624"
+ },
+ {
+  "incident_number": "F260178878",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T23:32:00.000",
+  "address": "Broadway / Jefferson St",
+  "latitude": "47.606213",
+  "longitude": "-122.32075"
+ },
+ {
+  "incident_number": "F260178880",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T23:34:00.000",
+  "address": "925 4th Ave",
+  "latitude": "47.605549",
+  "longitude": "-122.332417"
+ },
+ {
+  "incident_number": "F260178882",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T23:36:00.000",
+  "address": "10200 1st Ave Ne",
+  "latitude": "47.702577",
+  "longitude": "-122.328518"
+ },
+ {
+  "incident_number": "F260178885",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-13T23:41:00.000",
+  "address": "212 Alaskan Way S",
+  "latitude": "47.600779",
+  "longitude": "-122.335637"
+ },
+ {
+  "incident_number": "F260178887",
+  "type": "Medic Response- Overdose",
+  "datetime": "2026-12-13T23:42:00.000",
+  "address": "1005 Terrace St",
+  "latitude": "47.604615",
+  "longitude": "-122.32228"
+ },
+ {
+  "incident_number": "F260178889",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T23:43:00.000",
+  "address": "100 Crockett St",
+  "latitude": "47.637416",
+  "longitude": "-122.355598"
+ },
+ {
+  "incident_number": "F260178891",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T23:47:00.000",
+  "address": "9416 1st Ave Ne",
+  "latitude": "47.696959",
+  "longitude": "-122.328446"
+ },
+ {
+  "incident_number": "F260178893",
+  "type": "Aid Response",
+  "datetime": "2026-12-13T23:54:00.000",
+  "address": "1039 6th Ave S",
+  "latitude": "47.593751",
+  "longitude": "-122.325968"
+ },
+ {
+  "incident_number": "F260178894",
+  "type": "Medic Response",
+  "datetime": "2026-12-13T23:56:00.000",
+  "address": "6300 9th Ave Ne",
+  "latitude": "47.674163",
+  "longitude": "-122.318705"
+ },
+ {
+  "incident_number": "F260178895",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T00:00:00.000",
+  "address": "1802 17th Ave",
+  "latitude": "47.61762",
+  "longitude": "-122.310139"
+ },
+ {
+  "incident_number": "F260178896",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T00:12:00.000",
+  "address": "620 Terry Ave",
+  "latitude": "47.606157",
+  "longitude": "-122.323768"
+ },
+ {
+  "incident_number": "F260178899",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T00:26:00.000",
+  "address": "6710 40th Ave S",
+  "latitude": "47.542358",
+  "longitude": "-122.282635"
+ },
+ {
+  "incident_number": "F260178901",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-14T00:31:00.000",
+  "address": "1660 Aurora Ave N",
+  "latitude": "47.633914",
+  "longitude": "-122.343368"
+ },
+ {
+  "incident_number": "F260178903",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T00:43:00.000",
+  "address": "1st Ave Ne / Ne 95th St",
+  "latitude": "47.697731",
+  "longitude": "-122.328454"
+ },
+ {
+  "incident_number": "F260178905",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T00:46:00.000",
+  "address": "1020 S Myrtle St",
+  "latitude": "47.539433",
+  "longitude": "-122.320138"
+ },
+ {
+  "incident_number": "F260178906",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T00:49:00.000",
+  "address": "5706 17th Ave Nw",
+  "latitude": "47.670212",
+  "longitude": "-122.378883"
+ },
+ {
+  "incident_number": "F260178907",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T00:56:00.000",
+  "address": "4814 S Director St",
+  "latitude": "47.522342",
+  "longitude": "-122.272746"
+ },
+ {
+  "incident_number": "F260178908",
+  "type": "1RED 1 Unit",
+  "datetime": "2026-12-14T00:58:00.000",
+  "address": "10600 1st Ave Ne",
+  "latitude": "47.705904",
+  "longitude": "-122.328571"
+ },
+ {
+  "incident_number": "F260178913",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T01:02:00.000",
+  "address": "13030 Linden Ave N",
+  "latitude": "47.723431",
+  "longitude": "-122.348164"
+ },
+ {
+  "incident_number": "F260178914",
+  "type": "Hang-Up- Aid",
+  "datetime": "2026-12-14T01:02:00.000",
+  "address": "116 Stewart St",
+  "latitude": "47.610387",
+  "longitude": "-122.341198"
+ },
+ {
+  "incident_number": "F260178917",
+  "type": "Alarm Bell",
+  "datetime": "2026-12-14T01:03:00.000",
+  "address": "5031 University Way Ne",
+  "latitude": "47.665134",
+  "longitude": "-122.313071"
+ },
+ {
+  "incident_number": "F260178923",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T01:05:00.000",
+  "address": "1st Ave / Union St",
+  "latitude": "47.607828",
+  "longitude": "-122.339105"
+ },
+ {
+  "incident_number": "F260178919",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T01:05:00.000",
+  "address": "730 Bellevue Ave E",
+  "latitude": "47.62539",
+  "longitude": "-122.326595"
+ },
+ {
+  "incident_number": "F260178926",
+  "type": "Medic Response- 7 per Rule",
+  "datetime": "2026-12-14T01:31:00.000",
+  "address": "801 Spring St",
+  "latitude": "47.608663",
+  "longitude": "-122.329113"
+ },
+ {
+  "incident_number": "F260178928",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T01:36:00.000",
+  "address": "821 S Washington St",
+  "latitude": "47.601434",
+  "longitude": "-122.322379"
+ },
+ {
+  "incident_number": "F260178929",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T01:42:00.000",
+  "address": "2231 2nd Ave",
+  "latitude": "47.613506",
+  "longitude": "-122.344751"
+ },
+ {
+  "incident_number": "F260178932",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T02:06:00.000",
+  "address": "6514 40th Ave Ne",
+  "latitude": "47.675866",
+  "longitude": "-122.284906"
+ },
+ {
+  "incident_number": "F260178933",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T02:07:00.000",
+  "address": "5th Ave S / S Jackson St",
+  "latitude": "47.599195",
+  "longitude": "-122.327667"
+ },
+ {
+  "incident_number": "F260178934",
+  "type": "1RED 1 Unit",
+  "datetime": "2026-12-14T02:19:00.000",
+  "address": "3236 Sw Avalon Way",
+  "latitude": "47.564398",
+  "longitude": "-122.372799"
+ },
+ {
+  "incident_number": "F260178935",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T02:38:00.000",
+  "address": "3515 Woodland Park Ave N",
+  "latitude": "47.649775",
+  "longitude": "-122.344031"
+ },
+ {
+  "incident_number": "F260178938",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T03:07:00.000",
+  "address": "6901 Martin Luther King Jr Way S",
+  "latitude": "47.540684",
+  "longitude": "-122.283048"
+ },
+ {
+  "incident_number": "F260178939",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T03:13:00.000",
+  "address": "99 Union St",
+  "latitude": "47.607828",
+  "longitude": "-122.339105"
+ },
+ {
+  "incident_number": "F260178940",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T03:29:00.000",
+  "address": "5433 Leary Ave Nw",
+  "latitude": "47.667504",
+  "longitude": "-122.38311"
+ },
+ {
+  "incident_number": "F260178942",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-14T03:50:00.000",
+  "address": "125 16th Ave E",
+  "latitude": "47.618801",
+  "longitude": "-122.311432"
+ },
+ {
+  "incident_number": "F260178943",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-14T03:57:00.000",
+  "address": "2310 E Union St",
+  "latitude": "47.612941",
+  "longitude": "-122.302575"
+ },
+ {
+  "incident_number": "F260178944",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T03:58:00.000",
+  "address": "525 Ne Northgate Way",
+  "latitude": "47.708593",
+  "longitude": "-122.323047"
+ },
+ {
+  "incident_number": "F260178947",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T04:03:00.000",
+  "address": "811 Maynard Ave S",
+  "latitude": "47.595741",
+  "longitude": "-122.325068"
+ },
+ {
+  "incident_number": "F260178946",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-14T04:03:00.000",
+  "address": "2310 E Union St",
+  "latitude": "47.612941",
+  "longitude": "-122.302575"
+ },
+ {
+  "incident_number": "F260178948",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T04:04:00.000",
+  "address": "77 S Washington St",
+  "latitude": "47.600885",
+  "longitude": "-122.334925"
+ },
+ {
+  "incident_number": "F260178949",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T04:06:00.000",
+  "address": "2119 3rd Ave",
+  "latitude": "47.613308",
+  "longitude": "-122.342432"
+ },
+ {
+  "incident_number": "F260178950",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T04:17:00.000",
+  "address": "7142 35th Ave Sw",
+  "latitude": "47.538833",
+  "longitude": "-122.376578"
+ },
+ {
+  "incident_number": "F260178951",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T04:20:00.000",
+  "address": "913 S Jackson St",
+  "latitude": "47.59919",
+  "longitude": "-122.320841"
+ },
+ {
+  "incident_number": "F260178954",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T04:47:00.000",
+  "address": "3630 Greenwood Ave N",
+  "latitude": "47.652638",
+  "longitude": "-122.355492"
+ },
+ {
+  "incident_number": "F260178959",
+  "type": "Medic Response- Overdose",
+  "datetime": "2026-12-14T05:43:00.000",
+  "address": "5222 University Way Ne",
+  "latitude": "47.666585",
+  "longitude": "-122.313049"
+ },
+ {
+  "incident_number": "F260178960",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T05:45:00.000",
+  "address": "1000 S Myrtle St",
+  "latitude": "47.539432",
+  "longitude": "-122.320383"
+ },
+ {
+  "incident_number": "F260178961",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-14T05:47:00.000",
+  "address": "511 Queen Anne Ave N",
+  "latitude": "47.62341",
+  "longitude": "-122.356719"
+ },
+ {
+  "incident_number": "F260178963",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T06:01:00.000",
+  "address": "925 4th Ave",
+  "latitude": "47.605549",
+  "longitude": "-122.332417"
+ },
+ {
+  "incident_number": "F260178964",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T06:02:00.000",
+  "address": "21st Ave / E James St",
+  "latitude": "47.607169",
+  "longitude": "-122.305028"
+ },
+ {
+  "incident_number": "F260178966",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T06:17:00.000",
+  "address": "10102 Renton Ave S",
+  "latitude": "47.510698",
+  "longitude": "-122.260267"
+ },
+ {
+  "incident_number": "F260178968",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-14T06:20:00.000",
+  "address": "17th Ave / E Olive St",
+  "latitude": "47.616443",
+  "longitude": "-122.310151"
+ },
+ {
+  "incident_number": "F260178969",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T06:22:00.000",
+  "address": "1374 Alki Ave Sw",
+  "latitude": "47.591328",
+  "longitude": "-122.392213"
+ },
+ {
+  "incident_number": "F260178974",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T06:41:00.000",
+  "address": "13110 5TH AVE NE",
+  "latitude": "47.723912",
+  "longitude": "-122.323559"
+ },
+ {
+  "incident_number": "F260178976",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T06:51:00.000",
+  "address": "2132 2nd Ave",
+  "latitude": "47.612745",
+  "longitude": "-122.343464"
+ },
+ {
+  "incident_number": "F260178980",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T07:17:00.000",
+  "address": "2210 Westlake Ave",
+  "latitude": "47.618127",
+  "longitude": "-122.338419"
+ },
+ {
+  "incident_number": "F260178981",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T07:17:00.000",
+  "address": "3600 33rd Ave S",
+  "latitude": "47.571582",
+  "longitude": "-122.290998"
+ },
+ {
+  "incident_number": "F260178983",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T07:31:00.000",
+  "address": "411 3rd Ave",
+  "latitude": "47.601751",
+  "longitude": "-122.330315"
+ },
+ {
+  "incident_number": "F260178984",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T07:36:00.000",
+  "address": "Bellevue Ave E / E Denny Way",
+  "latitude": "47.618493",
+  "longitude": "-122.326726"
+ },
+ {
+  "incident_number": "F260178985",
+  "type": "Water Job Minor",
+  "datetime": "2026-12-14T07:39:00.000",
+  "address": "818 Stewart St",
+  "latitude": "47.615075",
+  "longitude": "-122.335137"
+ },
+ {
+  "incident_number": "F260178986",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T07:47:00.000",
+  "address": "12505 Greenwood Ave N",
+  "latitude": "47.719638",
+  "longitude": "-122.355539"
+ },
+ {
+  "incident_number": "F260178987",
+  "type": "Engine Code Yellow",
+  "datetime": "2026-12-14T07:48:00.000",
+  "address": "1510 15th Ave W",
+  "latitude": "47.632748",
+  "longitude": "-122.376023"
+ },
+ {
+  "incident_number": "F260178988",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T07:52:00.000",
+  "address": "9512 1st Ave Ne",
+  "latitude": "47.697812",
+  "longitude": "-122.328455"
+ },
+ {
+  "incident_number": "F260178990",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T07:56:00.000",
+  "address": "6900 37th Ave S",
+  "latitude": "47.540654",
+  "longitude": "-122.286239"
+ },
+ {
+  "incident_number": "F260178992",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-14T08:02:00.000",
+  "address": "Fauntleroy Way Sw / Sw Alaska St",
+  "latitude": "47.561107",
+  "longitude": "-122.381456"
+ },
+ {
+  "incident_number": "F260178993",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T08:04:00.000",
+  "address": "216 32nd Ave S",
+  "latitude": "47.600757",
+  "longitude": "-122.291331"
+ },
+ {
+  "incident_number": "F260178995",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T08:16:00.000",
+  "address": "6709 21st Ave Sw",
+  "latitude": "47.542815",
+  "longitude": "-122.359563"
+ },
+ {
+  "incident_number": "F260178996",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T08:28:00.000",
+  "address": "1325 4th Ave",
+  "latitude": "47.608471",
+  "longitude": "-122.335089"
+ },
+ {
+  "incident_number": "F260178997",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T08:35:00.000",
+  "address": "2200 E Madison St",
+  "latitude": "47.61842",
+  "longitude": "-122.30365"
+ },
+ {
+  "incident_number": "F260178999",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T08:41:00.000",
+  "address": "1039 6th Ave S",
+  "latitude": "47.593751",
+  "longitude": "-122.325968"
+ },
+ {
+  "incident_number": "F260179000",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-14T09:02:00.000",
+  "address": "45th Ave Ne / Ne 71st St",
+  "latitude": "47.680043",
+  "longitude": "-122.279662"
+ },
+ {
+  "incident_number": "F260179001",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T09:07:00.000",
+  "address": "14002 Linden Ave N",
+  "latitude": "47.730569",
+  "longitude": "-122.347758"
+ },
+ {
+  "incident_number": "F260179002",
+  "type": "Automatic Medical Alarm",
+  "datetime": "2026-12-14T09:16:00.000",
+  "address": "6700 28th Ave S",
+  "latitude": "47.542649",
+  "longitude": "-122.296898"
+ },
+ {
+  "incident_number": "F260179003",
+  "type": "Water Job Minor",
+  "datetime": "2026-12-14T09:17:00.000",
+  "address": "5122 S Mayflower St",
+  "latitude": "47.554102",
+  "longitude": "-122.269213"
+ },
+ {
+  "incident_number": "F260179004",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:20:00.000",
+  "address": "West Marginal Way S / S Holden St",
+  "latitude": "47.534148",
+  "longitude": "-122.332133"
+ },
+ {
+  "incident_number": "F260179005",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:20:00.000",
+  "address": "800 E Denny Way",
+  "latitude": "47.618733",
+  "longitude": "-122.322187"
+ },
+ {
+  "incident_number": "F260179007",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T09:21:00.000",
+  "address": "6110 28th Ave Nw",
+  "latitude": "47.673048",
+  "longitude": "-122.392977"
+ },
+ {
+  "incident_number": "F260179008",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:23:00.000",
+  "address": "11339 8th Ave Ne",
+  "latitude": "47.711051",
+  "longitude": "-122.320618"
+ },
+ {
+  "incident_number": "F260179009",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:26:00.000",
+  "address": "1900 Alaskan Way",
+  "latitude": "47.608573",
+  "longitude": "-122.343891"
+ },
+ {
+  "incident_number": "F260179010",
+  "type": "TEST - MIS TEST",
+  "datetime": "2026-12-14T09:26:00.000",
+  "address": "1300 E Pine St",
+  "latitude": "47.615273",
+  "longitude": "-122.315549"
+ },
+ {
+  "incident_number": "F260179011",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:26:00.000",
+  "address": "9001 Lake City Way Ne",
+  "latitude": "47.693931",
+  "longitude": "-122.30552"
+ },
+ {
+  "incident_number": "F260179012",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T09:27:00.000",
+  "address": "1118 5th Ave",
+  "latitude": "47.60739",
+  "longitude": "-122.332564"
+ },
+ {
+  "incident_number": "F260179013",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:28:00.000",
+  "address": "7124 47th Ave Sw",
+  "latitude": "47.538889",
+  "longitude": "-122.393088"
+ },
+ {
+  "incident_number": "F260179014",
+  "type": "Rescue Elevator",
+  "datetime": "2026-12-14T09:30:00.000",
+  "address": "1765 22nd Ave S",
+  "latitude": "47.587474",
+  "longitude": "-122.303859"
+ },
+ {
+  "incident_number": "F260179017",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:32:00.000",
+  "address": "715 9th Ave",
+  "latitude": "47.606371",
+  "longitude": "-122.325496"
+ },
+ {
+  "incident_number": "F260179019",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T09:35:00.000",
+  "address": "2nd Ave S / S Jackson St",
+  "latitude": "47.599201",
+  "longitude": "-122.331578"
+ },
+ {
+  "incident_number": "F260179021",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:38:00.000",
+  "address": "1058 E Mercer St",
+  "latitude": "47.624266",
+  "longitude": "-122.318663"
+ },
+ {
+  "incident_number": "F260179024",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:41:00.000",
+  "address": "9455 27th Ave Sw",
+  "latitude": "47.518178",
+  "longitude": "-122.367277"
+ },
+ {
+  "incident_number": "F260179026",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:45:00.000",
+  "address": "820 Blanchard St",
+  "latitude": "47.617379",
+  "longitude": "-122.33904"
+ },
+ {
+  "incident_number": "F260179027",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:47:00.000",
+  "address": "4742 18th Ave Ne",
+  "latitude": "47.663307",
+  "longitude": "-122.30835"
+ },
+ {
+  "incident_number": "F260179028",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:48:00.000",
+  "address": "818 Stewart St",
+  "latitude": "47.615075",
+  "longitude": "-122.335137"
+ },
+ {
+  "incident_number": "F260179031",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T09:51:00.000",
+  "address": "1814 Minor Ave",
+  "latitude": "47.616942",
+  "longitude": "-122.330731"
+ },
+ {
+  "incident_number": "F260179033",
+  "type": "1RED 1 Unit",
+  "datetime": "2026-12-14T09:54:00.000",
+  "address": "13001 5th Ave Ne",
+  "latitude": "47.723119",
+  "longitude": "-122.323565"
+ },
+ {
+  "incident_number": "F260179034",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T09:55:00.000",
+  "address": "1020 Seneca St",
+  "latitude": "47.610396",
+  "longitude": "-122.327328"
+ },
+ {
+  "incident_number": "F260179037",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T10:06:00.000",
+  "address": "3rd Ave / Lenora St",
+  "latitude": "47.613167",
+  "longitude": "-122.342193"
+ },
+ {
+  "incident_number": "F260179039",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T10:07:00.000",
+  "address": "Sw Thistle St / 27th Ave Sw",
+  "latitude": "47.528281",
+  "longitude": "-122.367204"
+ },
+ {
+  "incident_number": "F260179041",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T10:10:00.000",
+  "address": "8604 40th Ave Ne",
+  "latitude": "47.690931",
+  "longitude": "-122.28533"
+ },
+ {
+  "incident_number": "F260179044",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T10:18:00.000",
+  "address": "3414 3rd Ave W",
+  "latitude": "47.650833",
+  "longitude": "-122.360877"
+ },
+ {
+  "incident_number": "F260179046",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T10:20:00.000",
+  "address": "4045 California Ave Sw",
+  "latitude": "47.56754",
+  "longitude": "-122.38677"
+ },
+ {
+  "incident_number": "F260179047",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T10:22:00.000",
+  "address": "2400 3rd Ave",
+  "latitude": "47.615473",
+  "longitude": "-122.346094"
+ },
+ {
+  "incident_number": "F260179048",
+  "type": "Auto Alarm 1 + 1 + 1",
+  "datetime": "2026-12-14T10:26:00.000",
+  "address": "1255 Harrison St",
+  "latitude": "47.621968",
+  "longitude": "-122.331577"
+ },
+ {
+  "incident_number": "F260179049",
+  "type": "Natural Gas Odor",
+  "datetime": "2026-12-14T10:27:00.000",
+  "address": "171 21st Ave",
+  "latitude": "47.603022",
+  "longitude": "-122.305041"
+ },
+ {
+  "incident_number": "F260179050",
+  "type": "Activated CO Detector",
+  "datetime": "2026-12-14T10:31:00.000",
+  "address": "312 Nw 49th St",
+  "latitude": "47.664377",
+  "longitude": "-122.360897"
+ },
+ {
+  "incident_number": "F260179052",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T10:34:00.000",
+  "address": "223 W Galer St",
+  "latitude": "47.632321",
+  "longitude": "-122.359809"
+ },
+ {
+  "incident_number": "F260179053",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T10:35:00.000",
+  "address": "768 Bellevue Ave E",
+  "latitude": "47.625744",
+  "longitude": "-122.326583"
+ },
+ {
+  "incident_number": "F260179054",
+  "type": "Natural Gas Leak",
+  "datetime": "2026-12-14T10:39:00.000",
+  "address": "4434 S Holly St",
+  "latitude": "47.542454",
+  "longitude": "-122.277539"
+ },
+ {
+  "incident_number": "F260179056",
+  "type": "Medic Response- Overdose",
+  "datetime": "2026-12-14T10:46:00.000",
+  "address": "419 Cedar St",
+  "latitude": "47.618138",
+  "longitude": "-122.347596"
+ },
+ {
+  "incident_number": "F260179057",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T10:46:00.000",
+  "address": "2614 4th Ave",
+  "latitude": "47.617316",
+  "longitude": "-122.347229"
+ },
+ {
+  "incident_number": "F260179061",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T10:55:00.000",
+  "address": "6245 4TH AVE S",
+  "latitude": "47.547074",
+  "longitude": "-122.329585"
+ },
+ {
+  "incident_number": "F260179062",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T10:57:00.000",
+  "address": "5301 Leary Ave Nw",
+  "latitude": "47.666675",
+  "longitude": "-122.382133"
+ },
+ {
+  "incident_number": "F260179063",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T10:59:00.000",
+  "address": "5833 6th Ave Nw",
+  "latitude": "47.671123",
+  "longitude": "-122.364011"
+ },
+ {
+  "incident_number": "F260179065",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:18:00.000",
+  "address": "904 7th Ave",
+  "latitude": "47.606866",
+  "longitude": "-122.329021"
+ },
+ {
+  "incident_number": "F260179066",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:20:00.000",
+  "address": "13000 Linden Ave N",
+  "latitude": "47.723218",
+  "longitude": "-122.348195"
+ },
+ {
+  "incident_number": "F260179070",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:23:00.000",
+  "address": "9710 9th Ave Nw",
+  "latitude": "47.700196",
+  "longitude": "-122.36873"
+ },
+ {
+  "incident_number": "F260179071",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:25:00.000",
+  "address": "715 9th Ave",
+  "latitude": "47.606371",
+  "longitude": "-122.325496"
+ },
+ {
+  "incident_number": "F260179072",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:25:00.000",
+  "address": "121 Vine St",
+  "latitude": "47.615391",
+  "longitude": "-122.349498"
+ },
+ {
+  "incident_number": "F260179073",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T11:26:00.000",
+  "address": "1500 4th Ave",
+  "latitude": "47.610214",
+  "longitude": "-122.336683"
+ },
+ {
+  "incident_number": "F260179076",
+  "type": "Natural Gas Leak Major",
+  "datetime": "2026-12-14T11:33:00.000",
+  "address": "1816 BELLEVUE AVE",
+  "latitude": "47.617855",
+  "longitude": "-122.326761"
+ },
+ {
+  "incident_number": "F260179077",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:40:00.000",
+  "address": "5701 Wilson Ave S",
+  "latitude": "47.551099",
+  "longitude": "-122.265839"
+ },
+ {
+  "incident_number": "F260179079",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:43:00.000",
+  "address": "110 14th Ave",
+  "latitude": "47.601873",
+  "longitude": "-122.31417"
+ },
+ {
+  "incident_number": "F260179080",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T11:44:00.000",
+  "address": "332 Ne Northgate Way",
+  "latitude": "47.708608",
+  "longitude": "-122.325517"
+ },
+ {
+  "incident_number": "F260179082",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T11:47:00.000",
+  "address": "4060 Spokane Ln Ne",
+  "latitude": "47.656376",
+  "longitude": "-122.308205"
+ },
+ {
+  "incident_number": "F260179083",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:48:00.000",
+  "address": "12740 30th Ave Ne",
+  "latitude": "47.721329",
+  "longitude": "-122.296339"
+ },
+ {
+  "incident_number": "F260179084",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:50:00.000",
+  "address": "9200 15th Ave Sw",
+  "latitude": "47.521025",
+  "longitude": "-122.353984"
+ },
+ {
+  "incident_number": "F260179085",
+  "type": "Rescue Elevator",
+  "datetime": "2026-12-14T11:51:00.000",
+  "address": "1525 Harvard Ave",
+  "latitude": "47.61435",
+  "longitude": "-122.322116"
+ },
+ {
+  "incident_number": "F260179086",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T11:52:00.000",
+  "address": "5th Ave S / S Jackson St",
+  "latitude": "47.599195",
+  "longitude": "-122.327667"
+ },
+ {
+  "incident_number": "F260179088",
+  "type": "Automatic Fire Alarm Resd",
+  "datetime": "2026-12-14T11:59:00.000",
+  "address": "4711 Thackeray Pl Ne",
+  "latitude": "47.66323",
+  "longitude": "-122.326151"
+ },
+ {
+  "incident_number": "F260179089",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T12:01:00.000",
+  "address": "3900 S Holly Park Dr",
+  "latitude": "47.536183",
+  "longitude": "-122.283369"
+ },
+ {
+  "incident_number": "F260179091",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T12:06:00.000",
+  "address": "140 23rd Ave S",
+  "latitude": "47.601407",
+  "longitude": "-122.302235"
+ },
+ {
+  "incident_number": "F260179093",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T12:15:00.000",
+  "address": "7541 24th Ave Sw",
+  "latitude": "47.535141",
+  "longitude": "-122.363168"
+ },
+ {
+  "incident_number": "F260179095",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T12:18:00.000",
+  "address": "1730 22nd Ave",
+  "latitude": "47.617243",
+  "longitude": "-122.303735"
+ },
+ {
+  "incident_number": "F260179096",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T12:28:00.000",
+  "address": "915 2ND AVE",
+  "latitude": "47.604548",
+  "longitude": "-122.33457"
+ },
+ {
+  "incident_number": "F260179097",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T12:33:00.000",
+  "address": "4818 33rd Ave Ne",
+  "latitude": "47.66365",
+  "longitude": "-122.292639"
+ },
+ {
+  "incident_number": "F260179098",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T12:35:00.000",
+  "address": "25th Ave Ne / Ne 75th St",
+  "latitude": "47.683047",
+  "longitude": "-122.300758"
+ },
+ {
+  "incident_number": "F260179099",
+  "type": "Activated CO Detector",
+  "datetime": "2026-12-14T12:38:00.000",
+  "address": "3944 Sw Rose St",
+  "latitude": "47.529164",
+  "longitude": "-122.3826"
+ },
+ {
+  "incident_number": "F260179102",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T12:41:00.000",
+  "address": "1221 Madison St",
+  "latitude": "47.609902",
+  "longitude": "-122.323791"
+ },
+ {
+  "incident_number": "F260179105",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-14T12:49:00.000",
+  "address": "8400 55th Ave S",
+  "latitude": "47.528513",
+  "longitude": "-122.263946"
+ },
+ {
+  "incident_number": "F260179108",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T12:58:00.000",
+  "address": "4040 26th Ave Sw",
+  "latitude": "47.567175",
+  "longitude": "-122.365445"
+ },
+ {
+  "incident_number": "F260179107",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T12:58:00.000",
+  "address": "10102 Renton Ave S",
+  "latitude": "47.510698",
+  "longitude": "-122.260267"
+ },
+ {
+  "incident_number": "F260179109",
+  "type": "Low Acuity Response",
+  "datetime": "2026-12-14T13:11:00.000",
+  "address": "1431 Minor Ave",
+  "latitude": "47.613247",
+  "longitude": "-122.327187"
+ },
+ {
+  "incident_number": "F260179111",
+  "type": "Auto Alarm 1 + 1 + 1",
+  "datetime": "2026-12-14T13:11:00.000",
+  "address": "1420 5th Ave",
+  "latitude": "47.609878",
+  "longitude": "-122.334842"
+ },
+ {
+  "incident_number": "F260179113",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T13:16:00.000",
+  "address": "11705 Greenwood Ave N",
+  "latitude": "47.714183",
+  "longitude": "-122.355516"
+ },
+ {
+  "incident_number": "F260179114",
+  "type": "Medic Response- 7 per Rule",
+  "datetime": "2026-12-14T13:19:00.000",
+  "address": "5032 11th Ave Ne",
+  "latitude": "47.665206",
+  "longitude": "-122.316331"
+ },
+ {
+  "incident_number": "F260179115",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T13:20:00.000",
+  "address": "1029 S Jackson St",
+  "latitude": "47.599184",
+  "longitude": "-122.319285"
+ },
+ {
+  "incident_number": "F260179116",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T13:21:00.000",
+  "address": "910 Nw 73rd St",
+  "latitude": "47.681442",
+  "longitude": "-122.368428"
+ },
+ {
+  "incident_number": "F260179117",
+  "type": "Natural Gas Odor",
+  "datetime": "2026-12-14T13:27:00.000",
+  "address": "5123 S Morgan St",
+  "latitude": "47.54428",
+  "longitude": "-122.269253"
+ },
+ {
+  "incident_number": "F260179118",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T13:28:00.000",
+  "address": "2805 Sw Yancy St",
+  "latitude": "47.567615",
+  "longitude": "-122.368146"
+ },
+ {
+  "incident_number": "F260179119",
+  "type": "Rescue Elevator",
+  "datetime": "2026-12-14T13:28:00.000",
+  "address": "204 3rd Ave S",
+  "latitude": "47.600843",
+  "longitude": "-122.330271"
+ },
+ {
+  "incident_number": "F260179120",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T13:31:00.000",
+  "address": "2401 Utah Ave S",
+  "latitude": "47.581888",
+  "longitude": "-122.335125"
+ },
+ {
+  "incident_number": "F260179121",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T13:34:00.000",
+  "address": "11720 17th Ave Ne",
+  "latitude": "47.714069",
+  "longitude": "-122.309817"
+ },
+ {
+  "incident_number": "F260179122",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T13:35:00.000",
+  "address": "1115 Nw Market St",
+  "latitude": "47.668662",
+  "longitude": "-122.370893"
+ },
+ {
+  "incident_number": "F260179123",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T13:37:00.000",
+  "address": "2236 Nw 58th St",
+  "latitude": "47.670913",
+  "longitude": "-122.385246"
+ },
+ {
+  "incident_number": "F260179124",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T13:41:00.000",
+  "address": "827 Hiawatha Pl S",
+  "latitude": "47.595477",
+  "longitude": "-122.309916"
+ },
+ {
+  "incident_number": "F260179125",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T13:44:00.000",
+  "address": "12740 33rd Ave Ne",
+  "latitude": "47.720938",
+  "longitude": "-122.292513"
+ },
+ {
+  "incident_number": "F260179126",
+  "type": "Natural Gas Odor",
+  "datetime": "2026-12-14T13:47:00.000",
+  "address": "105 5th Ave S",
+  "latitude": "47.601643",
+  "longitude": "-122.327656"
+ },
+ {
+  "incident_number": "F260179127",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T13:49:00.000",
+  "address": "13000 Linden Ave N",
+  "latitude": "47.723218",
+  "longitude": "-122.348195"
+ },
+ {
+  "incident_number": "F260179128",
+  "type": "Natural Gas Odor",
+  "datetime": "2026-12-14T13:50:00.000",
+  "address": "105 5th Ave S",
+  "latitude": "47.601643",
+  "longitude": "-122.327656"
+ },
+ {
+  "incident_number": "F260179129",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T13:52:00.000",
+  "address": "2817 34th Ave S",
+  "latitude": "47.578236",
+  "longitude": "-122.289797"
+ },
+ {
+  "incident_number": "F260179131",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-14T13:55:00.000",
+  "address": "222 5th Ave N",
+  "latitude": "47.619989",
+  "longitude": "-122.347609"
+ },
+ {
+  "incident_number": "F260179134",
+  "type": "Low Acuity Response",
+  "datetime": "2026-12-14T14:02:00.000",
+  "address": "4742 18th Ave Ne",
+  "latitude": "47.663307",
+  "longitude": "-122.30835"
+ },
+ {
+  "incident_number": "F260179136",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T14:05:00.000",
+  "address": "1505 38th Ave",
+  "latitude": "47.61404",
+  "longitude": "-122.284892"
+ },
+ {
+  "incident_number": "F260179137",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T14:06:00.000",
+  "address": "8600 8th Ave Sw",
+  "latitude": "47.526461",
+  "longitude": "-122.345473"
+ },
+ {
+  "incident_number": "F260179138",
+  "type": "Automatic Fire Alarm Resd",
+  "datetime": "2026-12-14T14:08:00.000",
+  "address": "6406 47th Ave Sw",
+  "latitude": "47.545616",
+  "longitude": "-122.392569"
+ },
+ {
+  "incident_number": "F260179140",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T14:10:00.000",
+  "address": "1600 E Jefferson St",
+  "latitude": "47.606181",
+  "longitude": "-122.311554"
+ },
+ {
+  "incident_number": "F260179139",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T14:10:00.000",
+  "address": "5718 34th Ave Ne",
+  "latitude": "47.670427",
+  "longitude": "-122.291432"
+ },
+ {
+  "incident_number": "F260179141",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T14:12:00.000",
+  "address": "1615 19th Ave",
+  "latitude": "47.615477",
+  "longitude": "-122.30744"
+ },
+ {
+  "incident_number": "F260179142",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T14:12:00.000",
+  "address": "Terry Ave / University St",
+  "latitude": "47.611014",
+  "longitude": "-122.328208"
+ },
+ {
+  "incident_number": "F260179143",
+  "type": "Illegal Burn",
+  "datetime": "2026-12-14T14:18:00.000",
+  "address": "Rainier Ave S / S Rose St",
+  "latitude": "47.529099",
+  "longitude": "-122.269986"
+ },
+ {
+  "incident_number": "F260179145",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T14:29:00.000",
+  "address": "14315 Lake City Way Ne",
+  "latitude": "47.732071",
+  "longitude": "-122.292377"
+ },
+ {
+  "incident_number": "F260179146",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T14:37:00.000",
+  "address": "6015 65th Ave Ne",
+  "latitude": "47.672185",
+  "longitude": "-122.258129"
+ },
+ {
+  "incident_number": "F260179147",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T14:38:00.000",
+  "address": "12501 28th Ave Ne",
+  "latitude": "47.719292",
+  "longitude": "-122.297803"
+ },
+ {
+  "incident_number": "F260179148",
+  "type": "Medic Response- Overdose",
+  "datetime": "2026-12-14T14:42:00.000",
+  "address": "8311 15th Ave Nw",
+  "latitude": "47.68882",
+  "longitude": "-122.376799"
+ },
+ {
+  "incident_number": "F260179149",
+  "type": "Low Acuity Response",
+  "datetime": "2026-12-14T14:48:00.000",
+  "address": "811 Maynard Ave S",
+  "latitude": "47.595741",
+  "longitude": "-122.325068"
+ },
+ {
+  "incident_number": "F260179150",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T14:53:00.000",
+  "address": "223 Yesler Way",
+  "latitude": "47.601718",
+  "longitude": "-122.331581"
+ },
+ {
+  "incident_number": "F260179151",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T14:58:00.000",
+  "address": "3416 29th Ave W",
+  "latitude": "47.650592",
+  "longitude": "-122.39423"
+ },
+ {
+  "incident_number": "F260179152",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T15:05:00.000",
+  "address": "5441 44th Ave Sw",
+  "latitude": "47.553545",
+  "longitude": "-122.38848"
+ },
+ {
+  "incident_number": "F260179155",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T15:13:00.000",
+  "address": "403 16th Ave E",
+  "latitude": "47.622105",
+  "longitude": "-122.311357"
+ },
+ {
+  "incident_number": "F260179156",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T15:14:00.000",
+  "address": "710 2nd Ave",
+  "latitude": "47.603085",
+  "longitude": "-122.333232"
+ },
+ {
+  "incident_number": "F260179157",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T15:15:00.000",
+  "address": "8121 18th Ave Sw",
+  "latitude": "47.529952",
+  "longitude": "-122.357752"
+ },
+ {
+  "incident_number": "F260179158",
+  "type": "Alarm Bell",
+  "datetime": "2026-12-14T15:16:00.000",
+  "address": "11244 Greenwood Ave N",
+  "latitude": "47.710791",
+  "longitude": "-122.355496"
+ },
+ {
+  "incident_number": "F260179159",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T15:20:00.000",
+  "address": "9050 Seward Park Ave S",
+  "latitude": "47.521939",
+  "longitude": "-122.264409"
+ },
+ {
+  "incident_number": "F260179162",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T15:24:00.000",
+  "address": "4311 Linden Ave N",
+  "latitude": "47.659431",
+  "longitude": "-122.348646"
+ },
+ {
+  "incident_number": "F260179164",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T15:27:00.000",
+  "address": "5419 34th Ave Sw",
+  "latitude": "47.5536",
+  "longitude": "-122.374932"
+ },
+ {
+  "incident_number": "F260179165",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T15:33:00.000",
+  "address": "Maynard Ave S / S King St",
+  "latitude": "47.598352",
+  "longitude": "-122.325059"
+ },
+ {
+  "incident_number": "F260179166",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T15:35:00.000",
+  "address": "11300 Lake City Way Ne",
+  "latitude": "47.71042",
+  "longitude": "-122.300472"
+ },
+ {
+  "incident_number": "F260179168",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T15:38:00.000",
+  "address": "1100 N 115th St",
+  "latitude": "47.712319",
+  "longitude": "-122.344814"
+ },
+ {
+  "incident_number": "F260179170",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T15:42:00.000",
+  "address": "13716 Lake City Way Ne",
+  "latitude": "47.72838",
+  "longitude": "-122.292253"
+ },
+ {
+  "incident_number": "F260179172",
+  "type": "Low Acuity Response",
+  "datetime": "2026-12-14T15:45:00.000",
+  "address": "901 Rainier Ave S",
+  "latitude": "47.594356",
+  "longitude": "-122.310367"
+ },
+ {
+  "incident_number": "F260179175",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T15:46:00.000",
+  "address": "9220 2nd Ave Sw",
+  "latitude": "47.520903",
+  "longitude": "-122.335815"
+ },
+ {
+  "incident_number": "F260179173",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T15:46:00.000",
+  "address": "810 Virginia St",
+  "latitude": "47.615789",
+  "longitude": "-122.336507"
+ },
+ {
+  "incident_number": "F260179174",
+  "type": "Aid Response Yellow",
+  "datetime": "2026-12-14T15:46:00.000",
+  "address": "9200 2nd Ave Sw",
+  "latitude": "47.521244",
+  "longitude": "-122.336301"
+ },
+ {
+  "incident_number": "F260179178",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T15:54:00.000",
+  "address": "800 Occidental Ave S",
+  "latitude": "47.595692",
+  "longitude": "-122.333273"
+ },
+ {
+  "incident_number": "F260179179",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T15:54:00.000",
+  "address": "325 Eastlake Ave E",
+  "latitude": "47.621106",
+  "longitude": "-122.329144"
+ },
+ {
+  "incident_number": "F260179180",
+  "type": "Medic Response- Overdose",
+  "datetime": "2026-12-14T15:56:00.000",
+  "address": "509 3rd Ave",
+  "latitude": "47.602114",
+  "longitude": "-122.330809"
+ },
+ {
+  "incident_number": "F260179185",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:01:00.000",
+  "address": "2812 S Alaska St",
+  "latitude": "47.56148",
+  "longitude": "-122.296565"
+ },
+ {
+  "incident_number": "F260179184",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:01:00.000",
+  "address": "224 S Washington St",
+  "latitude": "47.600878",
+  "longitude": "-122.331064"
+ },
+ {
+  "incident_number": "F260179188",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T16:13:00.000",
+  "address": "1124 26th Ave",
+  "latitude": "47.61167",
+  "longitude": "-122.298821"
+ },
+ {
+  "incident_number": "F260179190",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:16:00.000",
+  "address": "2025 Fairview Ave E",
+  "latitude": "47.636894",
+  "longitude": "-122.329179"
+ },
+ {
+  "incident_number": "F260179191",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:18:00.000",
+  "address": "Elliott Ave / Broad St",
+  "latitude": "47.615588",
+  "longitude": "-122.354224"
+ },
+ {
+  "incident_number": "F260179192",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:19:00.000",
+  "address": "5608 17th Ave Ne",
+  "latitude": "47.669492",
+  "longitude": "-122.30944"
+ },
+ {
+  "incident_number": "F260179193",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T16:19:00.000",
+  "address": "1201 Ne Campus Pkwy",
+  "latitude": "47.656013",
+  "longitude": "-122.315699"
+ },
+ {
+  "incident_number": "F260179194",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:23:00.000",
+  "address": "515 3rd Ave",
+  "latitude": "47.602158",
+  "longitude": "-122.330849"
+ },
+ {
+  "incident_number": "F260179196",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:26:00.000",
+  "address": "6827 20th Ave Ne",
+  "latitude": "47.67787",
+  "longitude": "-122.306568"
+ },
+ {
+  "incident_number": "F260179197",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:27:00.000",
+  "address": "1421 Minor Ave",
+  "latitude": "47.613146",
+  "longitude": "-122.327096"
+ },
+ {
+  "incident_number": "F260179198",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T16:32:00.000",
+  "address": "1904 3rd Ave",
+  "latitude": "47.611653",
+  "longitude": "-122.339632"
+ },
+ {
+  "incident_number": "F260179199",
+  "type": "Low Acuity Response",
+  "datetime": "2026-12-14T16:32:00.000",
+  "address": "1324 S Hudson St",
+  "latitude": "47.557147",
+  "longitude": "-122.315786"
+ },
+ {
+  "incident_number": "F260179201",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T16:33:00.000",
+  "address": "3900 Rainier Vista Ne",
+  "latitude": "47.654103",
+  "longitude": "-122.307991"
+ },
+ {
+  "incident_number": "F260179202",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T16:35:00.000",
+  "address": "815 S Dearborn St",
+  "latitude": "47.595831",
+  "longitude": "-122.322292"
+ },
+ {
+  "incident_number": "F260179204",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T16:38:00.000",
+  "address": "105 5th Ave S",
+  "latitude": "47.601643",
+  "longitude": "-122.327656"
+ },
+ {
+  "incident_number": "F260179205",
+  "type": "Rubbish Fire",
+  "datetime": "2026-12-14T16:41:00.000",
+  "address": "53 S Dawson St",
+  "latitude": "47.555754",
+  "longitude": "-122.336741"
+ },
+ {
+  "incident_number": "F260179206",
+  "type": "Medic Response- Overdose",
+  "datetime": "2026-12-14T16:41:00.000",
+  "address": "1400 S Lane St",
+  "latitude": "47.596654",
+  "longitude": "-122.314056"
+ },
+ {
+  "incident_number": "F260179207",
+  "type": "Rubbish Fire",
+  "datetime": "2026-12-14T16:43:00.000",
+  "address": "6100 15th Ave Ne",
+  "latitude": "47.673033",
+  "longitude": "-122.311912"
+ },
+ {
+  "incident_number": "F260179209",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:47:00.000",
+  "address": "6815 Rainier Ave S",
+  "latitude": "47.541448",
+  "longitude": "-122.27209"
+ },
+ {
+  "incident_number": "F260179210",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:50:00.000",
+  "address": "5703 S Wallace St",
+  "latitude": "47.497435",
+  "longitude": "-122.261039"
+ },
+ {
+  "incident_number": "F260179211",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:51:00.000",
+  "address": "120 Broadway",
+  "latitude": "47.602255",
+  "longitude": "-122.320739"
+ },
+ {
+  "incident_number": "F260179214",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T16:57:00.000",
+  "address": "3600 S Graham St",
+  "latitude": "47.546065",
+  "longitude": "-122.286456"
+ },
+ {
+  "incident_number": "F260179218",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T17:10:00.000",
+  "address": "223 W Galer St",
+  "latitude": "47.632321",
+  "longitude": "-122.359809"
+ },
+ {
+  "incident_number": "F260179219",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T17:11:00.000",
+  "address": "1600 S Lane St",
+  "latitude": "47.59665",
+  "longitude": "-122.311586"
+ },
+ {
+  "incident_number": "F260179220",
+  "type": "Auto Fire Alarm",
+  "datetime": "2026-12-14T17:13:00.000",
+  "address": "3745 15th Ave Ne",
+  "latitude": "47.652238",
+  "longitude": "-122.313301"
+ },
+ {
+  "incident_number": "F260179226",
+  "type": "1YELLOW 1 Unit",
+  "datetime": "2026-12-14T17:22:00.000",
+  "address": "4262 8th Ave Ne",
+  "latitude": "47.658741",
+  "longitude": "-122.319786"
+ },
+ {
+  "incident_number": "F260179229",
+  "type": "Engine Code Red",
+  "datetime": "2026-12-14T17:34:00.000",
+  "address": "110 Lee St",
+  "latitude": "47.631",
+  "longitude": "-122.3554"
+ },
+ {
+  "incident_number": "F260179235",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T17:39:00.000",
+  "address": "5601 California Ave Sw",
+  "latitude": "47.552104",
+  "longitude": "-122.387038"
+ },
+ {
+  "incident_number": "F260179237",
+  "type": "Medic Response",
+  "datetime": "2026-12-14T17:45:00.000",
+  "address": "13315 22nd Ave Ne",
+  "latitude": "47.725041",
+  "longitude": "-122.30593"
+ },
+ {
+  "incident_number": "F260179239",
+  "type": "Medic Response- 6 per Rule",
+  "datetime": "2026-12-14T17:51:00.000",
+  "address": "Rainier Ave S / S Court St",
+  "latitude": "47.571055",
+  "longitude": "-122.292585"
+ },
+ {
+  "incident_number": "F260179240",
+  "type": "MVI - Motor Vehicle Incident",
+  "datetime": "2026-12-14T17:52:00.000",
+  "address": "1ST AVE NE / NE 105TH ST",
+  "latitude": "47.704996",
+  "longitude": "-122.32855"
+ },
+ {
+  "incident_number": "F260179242",
+  "type": "Auto Alarm 1 + 1 + 1",
+  "datetime": "2026-12-14T17:58:00.000",
+  "address": "74 S Hudson St",
+  "latitude": "47.557412",
+  "longitude": "-122.335506"
+ },
+ {
+  "incident_number": "F260179245",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T18:04:00.000",
+  "address": "1456 Madrona Dr",
+  "latitude": "47.613564",
+  "longitude": "-122.282626"
+ },
+ {
+  "incident_number": "F260179244",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T18:04:00.000",
+  "address": "1501 4th Ave",
+  "latitude": "47.610214",
+  "longitude": "-122.336683"
+ },
+ {
+  "incident_number": "F260179248",
+  "type": "Automatic Fire Alarm Resd",
+  "datetime": "2026-12-14T18:08:00.000",
+  "address": "2990 Sw Raymond St",
+  "latitude": "47.548298",
+  "longitude": "-122.371611"
+ },
+ {
+  "incident_number": "F260179246",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T18:08:00.000",
+  "address": "2330 14th Ave S",
+  "latitude": "47.582636",
+  "longitude": "-122.314701"
+ },
+ {
+  "incident_number": "F260179250",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T18:15:00.000",
+  "address": "2615 Sw Barton St",
+  "latitude": "47.521023",
+  "longitude": "-122.366095"
+ },
+ {
+  "incident_number": "F260179253",
+  "type": "Investigate Out Of Service",
+  "datetime": "2026-12-14T18:19:00.000",
+  "address": "1417 Queen Anne Ave N",
+  "latitude": "47.631471",
+  "longitude": "-122.356593"
+ },
+ {
+  "incident_number": "F260179254",
+  "type": "Aid Response",
+  "datetime": "2026-12-14T18:24:00.000",
+  "address": "913 S Jackson St",
+  "latitude": "47.59919",
+  "longitude": "-122.320841"
+ }
+]

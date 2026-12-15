@@ -1,0 +1,45 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fire-ems-live",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist/site",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/__dev/*"],
+    "not_found_handling": "404-page",
+  },
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fire-ems-live",
+      // Replace with the id printed by `wrangler d1 create fire-ems-live` before deploying.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations",
+    },
+  ],
+  "durable_objects": {
+    "bindings": [{ "name": "BOARD_HUB", "class_name": "BoardHub" }],
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["BoardHub"] }],
+  "observability": { "enabled": true },
+  "env": {
+    // Local end-to-end tests only: no cron, and /__dev routes enabled for fixture ingestion.
+    "e2e": {
+      "vars": { "DEV_ROUTES": "true" },
+      "triggers": { "crons": [] },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "fire-ems-live-e2e",
+          "database_id": "00000000-0000-0000-0000-000000000001",
+          "migrations_dir": "migrations",
+        },
+      ],
+      "durable_objects": {
+        "bindings": [{ "name": "BOARD_HUB", "class_name": "BoardHub" }],
+      },
+    },
+  },
+}

@@ -20,4 +20,11 @@ export default tseslint.config(
       eqeqeq: ['error', 'always'],
     },
   },
+  {
+    files: ['test/**/*.ts', 'e2e/**/*.ts'],
+    rules: {
+      // Fixtures are known data; asserting non-null keeps tests readable.
+      '@typescript-eslint/no-non-null-assertion': 'off',
+    },
+  },
 );

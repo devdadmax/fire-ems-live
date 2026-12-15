@@ -1,0 +1,7967 @@
+[
+ {
+  "call_number": "263472118",
+  "unit_id": "KM110",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:00.000",
+  "address": "JANSEN ST/LOMBARD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413860852,
+    37.802725182
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472118",
+  "unit_id": "E28",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:00.000",
+  "address": "JANSEN ST/LOMBARD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413860852,
+    37.802725182
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472118",
+  "unit_id": "E02",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:00.000",
+  "address": "JANSEN ST/LOMBARD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413860852,
+    37.802725182
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472130",
+  "unit_id": "SCRT2",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:14.000",
+  "address": "FRANKLIN ST/LINDEN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.42123544,
+    37.776625748
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472116",
+  "unit_id": "E23",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:26.000",
+  "address": "48TH AVE/RIVERA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.507030542,
+    37.745409543
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472116",
+  "unit_id": "E18",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:26.000",
+  "address": "48TH AVE/RIVERA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.507030542,
+    37.745409543
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472116",
+  "unit_id": "M513",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:26.000",
+  "address": "48TH AVE/RIVERA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.507030542,
+    37.745409543
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472126",
+  "unit_id": "AM114",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:38.000",
+  "address": "BRUSSELS ST/HARKNESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.401601889,
+    37.717514207
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472115",
+  "unit_id": "E05",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:43.000",
+  "address": "EDDY ST/POLK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419181704,
+    37.7831014
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472115",
+  "unit_id": "M508",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:43.000",
+  "address": "EDDY ST/POLK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419181704,
+    37.7831014
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472115",
+  "unit_id": "E03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:43.000",
+  "address": "EDDY ST/POLK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419181704,
+    37.7831014
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472115",
+  "unit_id": "RC1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:10:43.000",
+  "address": "EDDY ST/POLK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419181704,
+    37.7831014
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472143",
+  "unit_id": "E05",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:15:16.000",
+  "address": "FILLMORE ST/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43176322,
+    37.778632038
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472143",
+  "unit_id": "AM110",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:15:16.000",
+  "address": "FILLMORE ST/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43176322,
+    37.778632038
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472145",
+  "unit_id": "M502",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:16:28.000",
+  "address": "23RD AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.48245296,
+    37.778262885
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472154",
+  "unit_id": "E36",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:20:06.000",
+  "address": "FULTON ST/LARKIN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.416768093,
+    37.779584438
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472154",
+  "unit_id": "M568",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:20:06.000",
+  "address": "FULTON ST/LARKIN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.416768093,
+    37.779584438
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472162",
+  "unit_id": "T19",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T15:21:46.000",
+  "address": "BALCETA AVE/VASQUEZ AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.458656696,
+    37.745710291
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472168",
+  "unit_id": "KM106",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:24:06.000",
+  "address": "CALL BOX: SAN JOSE AV/SANTA YNEZ AV",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.442324422,
+    37.725824973
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472202",
+  "unit_id": "M512",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:36:40.000",
+  "address": "REY ST/VISITACION AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.411571715,
+    37.712465275
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472202",
+  "unit_id": "E44",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:36:40.000",
+  "address": "REY ST/VISITACION AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.411571715,
+    37.712465275
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472211",
+  "unit_id": "KM115",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:43:39.000",
+  "address": "LISBON ST/PERU AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428903047,
+    37.728221712
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472215",
+  "unit_id": "E19",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:44:13.000",
+  "address": "HOLLOWAY AVE/VARELA AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.47606967,
+    37.720779947
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472215",
+  "unit_id": "M530",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:44:13.000",
+  "address": "HOLLOWAY AVE/VARELA AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.47606967,
+    37.720779947
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472228",
+  "unit_id": "E22",
+  "call_type": "Gas Leak (Natural and LP Gases)",
+  "received_dttm": "2026-12-13T15:48:52.000",
+  "address": "07TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.464172023,
+    37.76413087
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472228",
+  "unit_id": "T12",
+  "call_type": "Gas Leak (Natural and LP Gases)",
+  "received_dttm": "2026-12-13T15:48:52.000",
+  "address": "07TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.464172023,
+    37.76413087
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472228",
+  "unit_id": "B05",
+  "call_type": "Gas Leak (Natural and LP Gases)",
+  "received_dttm": "2026-12-13T15:48:52.000",
+  "address": "07TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.464172023,
+    37.76413087
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472231",
+  "unit_id": "M516",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:49:01.000",
+  "address": "24TH ST/OSAGE ALY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419017543,
+    37.752204442
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472237",
+  "unit_id": "E01",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:49:07.000",
+  "address": "EDDY ST/MASON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.40930918,
+    37.784349269
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472237",
+  "unit_id": "M576",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:49:07.000",
+  "address": "EDDY ST/MASON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.40930918,
+    37.784349269
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472245",
+  "unit_id": "SCRT5",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:53:23.000",
+  "address": "BEACH ST/BUCHANAN ST/LOWER FORT MASON ST/MARINA BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.433797944,
+    37.805043288
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472245",
+  "unit_id": "E16",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:53:23.000",
+  "address": "BEACH ST/BUCHANAN ST/LOWER FORT MASON ST/MARINA BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.433797944,
+    37.805043288
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472245",
+  "unit_id": "AM108",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:53:23.000",
+  "address": "BEACH ST/BUCHANAN ST/LOWER FORT MASON ST/MARINA BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.433797944,
+    37.805043288
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472244",
+  "unit_id": "E08",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T15:54:19.000",
+  "address": "CALL BOX: 799 MARKET ST,SF",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405760103,
+    37.785724721
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472251",
+  "unit_id": "T07",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T15:55:33.000",
+  "address": "15TH ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419825234,
+    37.766673602
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472251",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T15:55:33.000",
+  "address": "15TH ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419825234,
+    37.766673602
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472251",
+  "unit_id": "E07",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T15:55:33.000",
+  "address": "15TH ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419825234,
+    37.766673602
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472259",
+  "unit_id": "M519",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:58:28.000",
+  "address": "22ND AVE/CABRILLO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.481112863,
+    37.774583379
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472259",
+  "unit_id": "E14",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:58:28.000",
+  "address": "22ND AVE/CABRILLO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.481112863,
+    37.774583379
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472267",
+  "unit_id": "M524",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:59:45.000",
+  "address": "33RD AVE/GEARY BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.493297257,
+    37.779688369
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472267",
+  "unit_id": "E34",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T15:59:45.000",
+  "address": "33RD AVE/GEARY BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.493297257,
+    37.779688369
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472264",
+  "unit_id": "M575",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:02:21.000",
+  "address": "COLUMBUS AVE/GREENWICH ST/SCOTLAND ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.412541278,
+    37.801930637
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472295",
+  "unit_id": "M511",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:09:30.000",
+  "address": "16TH ST/VALENCIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421886446,
+    37.764917378
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472295",
+  "unit_id": "E07",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:09:30.000",
+  "address": "16TH ST/VALENCIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421886446,
+    37.764917378
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472295",
+  "unit_id": "T07",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:09:30.000",
+  "address": "16TH ST/VALENCIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421886446,
+    37.764917378
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472295",
+  "unit_id": "E36",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:09:30.000",
+  "address": "16TH ST/VALENCIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421886446,
+    37.764917378
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472295",
+  "unit_id": "RS2",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:09:30.000",
+  "address": "16TH ST/VALENCIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421886446,
+    37.764917378
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "5"
+ },
+ {
+  "call_number": "263472315",
+  "unit_id": "SCRT9",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:14:31.000",
+  "address": "BUCHANAN ST/DUBOCE AVE/MARKET ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.426309438,
+    37.769602597
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472315",
+  "unit_id": "AM215",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:14:31.000",
+  "address": "BUCHANAN ST/DUBOCE AVE/MARKET ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.426309438,
+    37.769602597
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472308",
+  "unit_id": "M518",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:14:36.000",
+  "address": "16TH ST/VALENCIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421886446,
+    37.764917378
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472334",
+  "unit_id": "M568",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:20:10.000",
+  "address": "EDDY ST/TAYLOR ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410951618,
+    37.784141012
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472336",
+  "unit_id": "E16",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:23:03.000",
+  "address": "CHARLTON CT/UNION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431437514,
+    37.797604476
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472336",
+  "unit_id": "KM101",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:23:03.000",
+  "address": "CHARLTON CT/UNION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431437514,
+    37.797604476
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "E14",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "RC1",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "13"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "D2",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "5"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "T10",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "T14",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "B05",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "6"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "E31",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "E10",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "11"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "E34",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "12"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "B07",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "10"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "M513",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "9"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "RC2",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "7"
+ },
+ {
+  "call_number": "263472341",
+  "unit_id": "RS1",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T16:26:12.000",
+  "address": "12TH AVE/ANZA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.470567617,
+    37.778800611
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "8"
+ },
+ {
+  "call_number": "263472345",
+  "unit_id": "T12",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T16:26:19.000",
+  "address": "CORBETT AVE/ROMAIN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.442930584,
+    37.755478991
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472351",
+  "unit_id": "AM116",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:26:22.000",
+  "address": "GEARY BLVD/PRESIDIO AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.445820512,
+    37.782488033
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472346",
+  "unit_id": "RS2",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:04.000",
+  "address": "LUPINE AVE/WOOD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447981492,
+    37.784017711
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "6"
+ },
+ {
+  "call_number": "263472346",
+  "unit_id": "RC1",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:04.000",
+  "address": "LUPINE AVE/WOOD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447981492,
+    37.784017711
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "8"
+ },
+ {
+  "call_number": "263472346",
+  "unit_id": "E21",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:04.000",
+  "address": "LUPINE AVE/WOOD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447981492,
+    37.784017711
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472346",
+  "unit_id": "RC2",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:04.000",
+  "address": "LUPINE AVE/WOOD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447981492,
+    37.784017711
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "7"
+ },
+ {
+  "call_number": "263472346",
+  "unit_id": "E38",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:04.000",
+  "address": "LUPINE AVE/WOOD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447981492,
+    37.784017711
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472346",
+  "unit_id": "T05",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:04.000",
+  "address": "LUPINE AVE/WOOD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447981492,
+    37.784017711
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472346",
+  "unit_id": "M562",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:04.000",
+  "address": "LUPINE AVE/WOOD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447981492,
+    37.784017711
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "5"
+ },
+ {
+  "call_number": "263472346",
+  "unit_id": "B04",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:04.000",
+  "address": "LUPINE AVE/WOOD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447981492,
+    37.784017711
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472350",
+  "unit_id": "AM112",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:23.000",
+  "address": "BRUNSWICK ST/UNNAMED 071",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438562927,
+    37.711887506
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472350",
+  "unit_id": "E43",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T16:28:23.000",
+  "address": "BRUNSWICK ST/UNNAMED 071",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438562927,
+    37.711887506
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472356",
+  "unit_id": "M572",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:28:24.000",
+  "address": "44TH AVE/MORAGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.503391951,
+    37.754926134
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472356",
+  "unit_id": "E20",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:28:24.000",
+  "address": "44TH AVE/MORAGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.503391951,
+    37.754926134
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472356",
+  "unit_id": "E23",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:28:24.000",
+  "address": "44TH AVE/MORAGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.503391951,
+    37.754926134
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472358",
+  "unit_id": "E22",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:30:14.000",
+  "address": "24TH AVE/LINCOLN WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.482614556,
+    37.765209826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472358",
+  "unit_id": "E18",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:30:14.000",
+  "address": "24TH AVE/LINCOLN WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.482614556,
+    37.765209826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472358",
+  "unit_id": "RC3",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:30:14.000",
+  "address": "24TH AVE/LINCOLN WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.482614556,
+    37.765209826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472358",
+  "unit_id": "M577",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:30:14.000",
+  "address": "24TH AVE/LINCOLN WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.482614556,
+    37.765209826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472359",
+  "unit_id": "AM104",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:31:14.000",
+  "address": "ATHENS ST/NAPLES ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.437485841,
+    37.712373421
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472365",
+  "unit_id": "AM114",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:31:45.000",
+  "address": "ELMWOOD WAY/WESTWOOD DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.459084606,
+    37.726184143
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472374",
+  "unit_id": "E02",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:34:20.000",
+  "address": "BELDEN ST/BUSH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403671772,
+    37.790805422
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472374",
+  "unit_id": "T13",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:34:20.000",
+  "address": "BELDEN ST/BUSH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403671772,
+    37.790805422
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472374",
+  "unit_id": "M586",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:34:20.000",
+  "address": "BELDEN ST/BUSH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403671772,
+    37.790805422
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472380",
+  "unit_id": "M503",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:36:41.000",
+  "address": "HAWES ST/PALOU AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.381564415,
+    37.728678013
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472380",
+  "unit_id": "E17",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:36:41.000",
+  "address": "HAWES ST/PALOU AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.381564415,
+    37.728678013
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472393",
+  "unit_id": "AM213",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:38:13.000",
+  "address": "18TH AVE/FULTON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.476694206,
+    37.772912858
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472398",
+  "unit_id": "KM106",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:41:41.000",
+  "address": "VAN NESS AVE/WILLOW ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420831851,
+    37.783370488
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472398",
+  "unit_id": "E03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:41:41.000",
+  "address": "VAN NESS AVE/WILLOW ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420831851,
+    37.783370488
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472399",
+  "unit_id": "B01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:44:17.000",
+  "address": "CLAY ST/KEARNY ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.404796472,
+    37.794453004
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472399",
+  "unit_id": "T02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:44:17.000",
+  "address": "CLAY ST/KEARNY ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.404796472,
+    37.794453004
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472399",
+  "unit_id": "E28",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:44:17.000",
+  "address": "CLAY ST/KEARNY ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.404796472,
+    37.794453004
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472409",
+  "unit_id": "E11",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:47:01.000",
+  "address": "26TH ST/SAN JOSE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421284461,
+    37.748850443
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472409",
+  "unit_id": "B06",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:47:01.000",
+  "address": "26TH ST/SAN JOSE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421284461,
+    37.748850443
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472409",
+  "unit_id": "T11",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:47:01.000",
+  "address": "26TH ST/SAN JOSE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421284461,
+    37.748850443
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472414",
+  "unit_id": "T03",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:48:20.000",
+  "address": "ELLIS ST/LEAVENWORTH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414430198,
+    37.784657141
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472414",
+  "unit_id": "E41",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:48:20.000",
+  "address": "ELLIS ST/LEAVENWORTH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414430198,
+    37.784657141
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472414",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:48:20.000",
+  "address": "ELLIS ST/LEAVENWORTH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414430198,
+    37.784657141
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472419",
+  "unit_id": "E18",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:49:48.000",
+  "address": "23RD AVE/NORIEGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.480758582,
+    37.754051474
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472419",
+  "unit_id": "B08",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:49:48.000",
+  "address": "23RD AVE/NORIEGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.480758582,
+    37.754051474
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472419",
+  "unit_id": "T18",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T16:49:48.000",
+  "address": "23RD AVE/NORIEGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.480758582,
+    37.754051474
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472439",
+  "unit_id": "B09",
+  "call_type": "Gas Leak (Natural and LP Gases)",
+  "received_dttm": "2026-12-13T16:56:45.000",
+  "address": "ADMIRAL AVE/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.430181237,
+    37.729859826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472439",
+  "unit_id": "M566",
+  "call_type": "Gas Leak (Natural and LP Gases)",
+  "received_dttm": "2026-12-13T16:56:45.000",
+  "address": "ADMIRAL AVE/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.430181237,
+    37.729859826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472439",
+  "unit_id": "M574",
+  "call_type": "Gas Leak (Natural and LP Gases)",
+  "received_dttm": "2026-12-13T16:56:45.000",
+  "address": "ADMIRAL AVE/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.430181237,
+    37.729859826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472439",
+  "unit_id": "E32",
+  "call_type": "Gas Leak (Natural and LP Gases)",
+  "received_dttm": "2026-12-13T16:56:45.000",
+  "address": "ADMIRAL AVE/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.430181237,
+    37.729859826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472438",
+  "unit_id": "E05",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:58:12.000",
+  "address": "FILLMORE ST/GOLDEN GATE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431951802,
+    37.779564149
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472438",
+  "unit_id": "KM114",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:58:12.000",
+  "address": "FILLMORE ST/GOLDEN GATE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431951802,
+    37.779564149
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472440",
+  "unit_id": "E38",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:58:22.000",
+  "address": "FILLMORE ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43270618,
+    37.783292592
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472440",
+  "unit_id": "M517",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:58:22.000",
+  "address": "FILLMORE ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43270618,
+    37.783292592
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472440",
+  "unit_id": "T05",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T16:58:22.000",
+  "address": "FILLMORE ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43270618,
+    37.783292592
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472442",
+  "unit_id": "SCRT12",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T17:00:36.000",
+  "address": "11TH AVE/MORAGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.467931639,
+    37.756486205
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472455",
+  "unit_id": "T07",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T17:03:45.000",
+  "address": "21ST ST/CAPP ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.417811899,
+    37.757100932
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472457",
+  "unit_id": "T05",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:03:47.000",
+  "address": "BUCHANAN ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428852681,
+    37.780915548
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472457",
+  "unit_id": "E36",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:03:47.000",
+  "address": "BUCHANAN ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428852681,
+    37.780915548
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472457",
+  "unit_id": "B04",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:03:47.000",
+  "address": "BUCHANAN ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428852681,
+    37.780915548
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472457",
+  "unit_id": "T03",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:03:47.000",
+  "address": "BUCHANAN ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428852681,
+    37.780915548
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472472",
+  "unit_id": "E17",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:08:18.000",
+  "address": "AVOCET WAY/KIRKWOOD AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.3703741,
+    37.727057428
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472472",
+  "unit_id": "M566",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:08:18.000",
+  "address": "AVOCET WAY/KIRKWOOD AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.3703741,
+    37.727057428
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472481",
+  "unit_id": "M554",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:13:47.000",
+  "address": "FELTON ST/PRINCETON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415451746,
+    37.727197608
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472480",
+  "unit_id": "E03",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:14:12.000",
+  "address": "OFARRELL ST/POWELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408036236,
+    37.786409614
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472480",
+  "unit_id": "B01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:14:12.000",
+  "address": "OFARRELL ST/POWELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408036236,
+    37.786409614
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472480",
+  "unit_id": "T03",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:14:12.000",
+  "address": "OFARRELL ST/POWELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408036236,
+    37.786409614
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472497",
+  "unit_id": "M530",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:15:30.000",
+  "address": "21ST AVE/QUINTARA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.478224161,
+    37.748550904
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472488",
+  "unit_id": "E41",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:17:24.000",
+  "address": "EDDY ST/WAGNER ALY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413287607,
+    37.783844774
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472488",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:17:24.000",
+  "address": "EDDY ST/WAGNER ALY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413287607,
+    37.783844774
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472488",
+  "unit_id": "T01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:17:24.000",
+  "address": "EDDY ST/WAGNER ALY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413287607,
+    37.783844774
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472492",
+  "unit_id": "KM110",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:20:17.000",
+  "address": "BERKELEY WAY/CRAGS CT",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43952083,
+    37.740356938
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472510",
+  "unit_id": "AM108",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:24:34.000",
+  "address": "HOWARD ST/MOSS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408832678,
+    37.778415535
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472512",
+  "unit_id": "KM204",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:26:47.000",
+  "address": "GLENDALE ST/MARKET ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.442219551,
+    37.756639161
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472509",
+  "unit_id": "E02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:27:47.000",
+  "address": "SACRAMENTO ST/WAVERLY PL",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.406643294,
+    37.79331488
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472509",
+  "unit_id": "B01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:27:47.000",
+  "address": "SACRAMENTO ST/WAVERLY PL",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.406643294,
+    37.79331488
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472509",
+  "unit_id": "T02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:27:47.000",
+  "address": "SACRAMENTO ST/WAVERLY PL",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.406643294,
+    37.79331488
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472514",
+  "unit_id": "B04",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:28:18.000",
+  "address": "GOUGH ST/PINE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.42542298,
+    37.788994699
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472514",
+  "unit_id": "T03",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:28:18.000",
+  "address": "GOUGH ST/PINE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.42542298,
+    37.788994699
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472514",
+  "unit_id": "E38",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:28:18.000",
+  "address": "GOUGH ST/PINE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.42542298,
+    37.788994699
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472528",
+  "unit_id": "E42",
+  "call_type": "Gas Leak (Natural and LP Gases)",
+  "received_dttm": "2026-12-13T17:29:53.000",
+  "address": "OXFORD ST/SILLIMAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419883368,
+    37.727369559
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472524",
+  "unit_id": "T18",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T17:31:35.000",
+  "address": "43RD AVE/CLEMENT ST/VETERANS DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.504160425,
+    37.781126511
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472523",
+  "unit_id": "KM101",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:32:21.000",
+  "address": "ELLIS ST/STEINER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.434161774,
+    37.78215091
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472537",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:33:27.000",
+  "address": "OFARRELL ST/POWELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408036236,
+    37.786409614
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472537",
+  "unit_id": "M576",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:33:27.000",
+  "address": "OFARRELL ST/POWELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408036236,
+    37.786409614
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472534",
+  "unit_id": "E16",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:34:05.000",
+  "address": "CHESTNUT ST/FILLMORE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43627391,
+    37.800814144
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472534",
+  "unit_id": "B04",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:34:05.000",
+  "address": "CHESTNUT ST/FILLMORE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43627391,
+    37.800814144
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "7"
+ },
+ {
+  "call_number": "263472534",
+  "unit_id": "RS1",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:34:05.000",
+  "address": "CHESTNUT ST/FILLMORE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43627391,
+    37.800814144
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472534",
+  "unit_id": "T16",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:34:05.000",
+  "address": "CHESTNUT ST/FILLMORE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43627391,
+    37.800814144
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472534",
+  "unit_id": "RC1",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:34:05.000",
+  "address": "CHESTNUT ST/FILLMORE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43627391,
+    37.800814144
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "5"
+ },
+ {
+  "call_number": "263472534",
+  "unit_id": "M568",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:34:05.000",
+  "address": "CHESTNUT ST/FILLMORE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43627391,
+    37.800814144
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472534",
+  "unit_id": "B01",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:34:05.000",
+  "address": "CHESTNUT ST/FILLMORE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.43627391,
+    37.800814144
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "6"
+ },
+ {
+  "call_number": "263472539",
+  "unit_id": "M510",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:37:16.000",
+  "address": "ANDERSON ST/CRESCENT AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415554402,
+    37.734824857
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472568",
+  "unit_id": "M510",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:47:17.000",
+  "address": "CALL BOX: STONESTOWN GALLERIA",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.476038184,
+    37.729091797
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472588",
+  "unit_id": "SCRT12",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:50:54.000",
+  "address": "GREAT HWY/ORTEGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.508186651,
+    37.7509682
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472588",
+  "unit_id": "SCRT5",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:50:54.000",
+  "address": "GREAT HWY/ORTEGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.508186651,
+    37.7509682
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472584",
+  "unit_id": "B05",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:51:03.000",
+  "address": "19TH AVE/CLEMENT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.478443507,
+    37.782308379
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472584",
+  "unit_id": "T12",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:51:03.000",
+  "address": "19TH AVE/CLEMENT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.478443507,
+    37.782308379
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472584",
+  "unit_id": "E34",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T17:51:03.000",
+  "address": "19TH AVE/CLEMENT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.478443507,
+    37.782308379
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472589",
+  "unit_id": "M575",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:51:59.000",
+  "address": "COLUMBUS AVE/GREEN ST/STOCKTON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409014377,
+    37.79948982
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472587",
+  "unit_id": "M506",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:53:09.000",
+  "address": "PINE ST/STOCKTON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407322929,
+    37.791298136
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472587",
+  "unit_id": "RC1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:53:09.000",
+  "address": "PINE ST/STOCKTON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407322929,
+    37.791298136
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472587",
+  "unit_id": "E02",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:53:09.000",
+  "address": "PINE ST/STOCKTON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407322929,
+    37.791298136
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472596",
+  "unit_id": "E07",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:56:46.000",
+  "address": "20TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419841317,
+    37.758584926
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472596",
+  "unit_id": "B06",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:56:46.000",
+  "address": "20TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419841317,
+    37.758584926
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "6"
+ },
+ {
+  "call_number": "263472596",
+  "unit_id": "KM101",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:56:46.000",
+  "address": "20TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419841317,
+    37.758584926
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "7"
+ },
+ {
+  "call_number": "263472596",
+  "unit_id": "T07",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:56:46.000",
+  "address": "20TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419841317,
+    37.758584926
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472596",
+  "unit_id": "AM118",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:56:46.000",
+  "address": "20TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419841317,
+    37.758584926
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472596",
+  "unit_id": "RS2",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:56:46.000",
+  "address": "20TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419841317,
+    37.758584926
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472596",
+  "unit_id": "RC3",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T17:56:46.000",
+  "address": "20TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419841317,
+    37.758584926
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "5"
+ },
+ {
+  "call_number": "263472605",
+  "unit_id": "M511",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T17:59:21.000",
+  "address": "19TH ST/OAKWOOD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.424863197,
+    37.75989352
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472625",
+  "unit_id": "SCRT9",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T18:02:28.000",
+  "address": "KEITH ST/THOMAS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.389418721,
+    37.729353886
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472622",
+  "unit_id": "M506",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:05:56.000",
+  "address": "LEAVENWORTH ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414617208,
+    37.785582475
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472622",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:05:56.000",
+  "address": "LEAVENWORTH ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414617208,
+    37.785582475
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472627",
+  "unit_id": "KM101",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:07:57.000",
+  "address": "LONG AVE/MARINE DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.471478013,
+    37.808511742
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472652",
+  "unit_id": "AM116",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:18:23.000",
+  "address": "LOMBARD ST/SCOTT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.440977561,
+    37.799212367
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472651",
+  "unit_id": "E22",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:20:34.000",
+  "address": "15TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.472789705,
+    37.763752331
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472651",
+  "unit_id": "M586",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:20:34.000",
+  "address": "15TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.472789705,
+    37.763752331
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472660",
+  "unit_id": "E43",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:23:52.000",
+  "address": "MISSION ST/THERESA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.432363264,
+    37.727716814
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472660",
+  "unit_id": "M514",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:23:52.000",
+  "address": "MISSION ST/THERESA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.432363264,
+    37.727716814
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472667",
+  "unit_id": "E06",
+  "call_type": "Outside Fire",
+  "received_dttm": "2026-12-13T18:26:24.000",
+  "address": "15TH ST/CALEDONIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421531295,
+    37.766570541
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472670",
+  "unit_id": "AM112",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:28:58.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472670",
+  "unit_id": "E03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:28:58.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472685",
+  "unit_id": "M512",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:32:55.000",
+  "address": "MASON ST/VALLEJO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.412095884,
+    37.79816524
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472687",
+  "unit_id": "E18",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:34:11.000",
+  "address": "25TH AVE/LAWTON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.483161458,
+    37.757683847
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472687",
+  "unit_id": "M577",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:34:11.000",
+  "address": "25TH AVE/LAWTON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.483161458,
+    37.757683847
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472688",
+  "unit_id": "M516",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:34:37.000",
+  "address": "10TH ST/FELL ST/MARKET ST/POLK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.417501463,
+    37.776540894
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472690",
+  "unit_id": "B01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T18:36:07.000",
+  "address": "GRANT AVE/GREENWICH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407955857,
+    37.802504772
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472690",
+  "unit_id": "T02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T18:36:07.000",
+  "address": "GRANT AVE/GREENWICH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407955857,
+    37.802504772
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472690",
+  "unit_id": "E02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T18:36:07.000",
+  "address": "GRANT AVE/GREENWICH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407955857,
+    37.802504772
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472704",
+  "unit_id": "AM108",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:39:54.000",
+  "address": "EDDY ST/MASON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.40930918,
+    37.784349269
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472716",
+  "unit_id": "M572",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:45:37.000",
+  "address": "26TH AVE/GEARY BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.485807576,
+    37.780037953
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472711",
+  "unit_id": "T03",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T18:45:37.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472722",
+  "unit_id": "M574",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:50:56.000",
+  "address": "07TH AVE/JUDAH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.464042005,
+    37.762268849
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472723",
+  "unit_id": "M566",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:53:04.000",
+  "address": "14TH ST/SHOTWELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.416707368,
+    37.768471369
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "B04",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "5"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "T05",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "T16",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "6"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "D2",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "10"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "M559",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "9"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "B01",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "8"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "RS1",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "7"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "E51",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "E38",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "E16",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472726",
+  "unit_id": "T10",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T18:54:03.000",
+  "address": "ALHAMBRA ST/MALLORCA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438000201,
+    37.802557283
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "11"
+ },
+ {
+  "call_number": "263472734",
+  "unit_id": "E33",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T18:57:21.000",
+  "address": "DE LONG ST/LIEBIG ST/SAN JOSE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.457670306,
+    37.709539893
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472734",
+  "unit_id": "M503",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T18:57:21.000",
+  "address": "DE LONG ST/LIEBIG ST/SAN JOSE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.457670306,
+    37.709539893
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472736",
+  "unit_id": "E07",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:58:01.000",
+  "address": "19TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419974947,
+    37.76018891
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472736",
+  "unit_id": "AM118",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:58:01.000",
+  "address": "19TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419974947,
+    37.76018891
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472742",
+  "unit_id": "AM217",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T18:59:05.000",
+  "address": "EDDY ST/SCOTT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.437260058,
+    37.780801771
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472749",
+  "unit_id": "RC1",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T19:00:21.000",
+  "address": "06TH ST/MINNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408160793,
+    37.780535387
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472749",
+  "unit_id": "T01",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T19:00:21.000",
+  "address": "06TH ST/MINNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408160793,
+    37.780535387
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472749",
+  "unit_id": "E01",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T19:00:21.000",
+  "address": "06TH ST/MINNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408160793,
+    37.780535387
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472749",
+  "unit_id": "B02",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T19:00:21.000",
+  "address": "06TH ST/MINNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408160793,
+    37.780535387
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472749",
+  "unit_id": "SCRT9",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T19:00:21.000",
+  "address": "06TH ST/MINNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408160793,
+    37.780535387
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "5"
+ },
+ {
+  "call_number": "263472749",
+  "unit_id": "M509",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T19:00:21.000",
+  "address": "06TH ST/MINNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408160793,
+    37.780535387
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "6"
+ },
+ {
+  "call_number": "263472749",
+  "unit_id": "M502",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T19:00:21.000",
+  "address": "06TH ST/MINNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408160793,
+    37.780535387
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "7"
+ },
+ {
+  "call_number": "263472748",
+  "unit_id": "AM114",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:01:41.000",
+  "address": "03RD ST/DAVIDSON AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.387629454,
+    37.743527928
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472748",
+  "unit_id": "SCRT12",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:01:41.000",
+  "address": "03RD ST/DAVIDSON AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.387629454,
+    37.743527928
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472751",
+  "unit_id": "M517",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:02:32.000",
+  "address": "18TH AVE/TARAVAL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.474623829,
+    37.743096615
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472751",
+  "unit_id": "E40",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:02:32.000",
+  "address": "18TH AVE/TARAVAL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.474623829,
+    37.743096615
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472751",
+  "unit_id": "E18",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:02:32.000",
+  "address": "18TH AVE/TARAVAL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.474623829,
+    37.743096615
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472752",
+  "unit_id": "M519",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:03:01.000",
+  "address": "03RD ST/CHINA BASIN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.389611483,
+    37.771997938
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472753",
+  "unit_id": "B06",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:06:16.000",
+  "address": "18TH ST/CHURCH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428354065,
+    37.761289573
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472753",
+  "unit_id": "T06",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:06:16.000",
+  "address": "18TH ST/CHURCH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428354065,
+    37.761289573
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472753",
+  "unit_id": "E06",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:06:16.000",
+  "address": "18TH ST/CHURCH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428354065,
+    37.761289573
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472760",
+  "unit_id": "T15",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:07:32.000",
+  "address": "GATUN ALY/MOLIMO DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447809499,
+    37.737318479
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472760",
+  "unit_id": "B09",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:07:32.000",
+  "address": "GATUN ALY/MOLIMO DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447809499,
+    37.737318479
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472760",
+  "unit_id": "E39",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:07:32.000",
+  "address": "GATUN ALY/MOLIMO DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.447809499,
+    37.737318479
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472766",
+  "unit_id": "E11",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:08:42.000",
+  "address": "DUNCAN ST/TIFFANY AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420357621,
+    37.746492046
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472766",
+  "unit_id": "M576",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:08:42.000",
+  "address": "DUNCAN ST/TIFFANY AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420357621,
+    37.746492046
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472763",
+  "unit_id": "KM115",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:09:02.000",
+  "address": "CALL BOX: JERROLD AV/TOLAND ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.398823528,
+    37.744108955
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472763",
+  "unit_id": "E09",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:09:02.000",
+  "address": "CALL BOX: JERROLD AV/TOLAND ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.398823528,
+    37.744108955
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472772",
+  "unit_id": "E07",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:11:23.000",
+  "address": "CUNNINGHAM PL/VALENCIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421355417,
+    37.759372454
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472772",
+  "unit_id": "M503",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:11:23.000",
+  "address": "CUNNINGHAM PL/VALENCIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421355417,
+    37.759372454
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472777",
+  "unit_id": "M506",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:13:49.000",
+  "address": "CHURCH ST/DUBOCE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.429127986,
+    37.769456129
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472775",
+  "unit_id": "E42",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:13:51.000",
+  "address": "FELTON ST/GIRARD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405589185,
+    37.729776651
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472775",
+  "unit_id": "KM107",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:13:51.000",
+  "address": "FELTON ST/GIRARD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405589185,
+    37.729776651
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472780",
+  "unit_id": "T03",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T19:16:40.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472786",
+  "unit_id": "M507",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:18:03.000",
+  "address": "FOLSOM ST/HALLAM ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.40884575,
+    37.775953229
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472783",
+  "unit_id": "KM110",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:19:01.000",
+  "address": "FULTON ST/GOUGH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.423354025,
+    37.778747372
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472783",
+  "unit_id": "E36",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:19:01.000",
+  "address": "FULTON ST/GOUGH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.423354025,
+    37.778747372
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472784",
+  "unit_id": "E03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:20:00.000",
+  "address": "06TH ST/STEVENSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409693262,
+    37.781754328
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472784",
+  "unit_id": "M559",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:20:00.000",
+  "address": "06TH ST/STEVENSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409693262,
+    37.781754328
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472793",
+  "unit_id": "E17",
+  "call_type": "Electrical Hazard",
+  "received_dttm": "2026-12-13T19:21:28.000",
+  "address": "EGBERT AVE/INGALLS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.390745342,
+    37.721599853
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472823",
+  "unit_id": "M510",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:33:19.000",
+  "address": "19TH ST/LINDA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.422879384,
+    37.760013424
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472823",
+  "unit_id": "E07",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:33:19.000",
+  "address": "19TH ST/LINDA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.422879384,
+    37.760013424
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472822",
+  "unit_id": "M516",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:38:18.000",
+  "address": "04TH ST/CLARA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.400149637,
+    37.78121752
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472822",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:38:18.000",
+  "address": "04TH ST/CLARA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.400149637,
+    37.78121752
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472840",
+  "unit_id": "AM217",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:42:19.000",
+  "address": "ERIE ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420032091,
+    37.769045446
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472840",
+  "unit_id": "M568",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:42:19.000",
+  "address": "ERIE ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420032091,
+    37.769045446
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472854",
+  "unit_id": "M575",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:44:59.000",
+  "address": "MYRTLE ST/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421360063,
+    37.785214384
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472849",
+  "unit_id": "M511",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:46:50.000",
+  "address": "HAYES ST/LYON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.442754866,
+    37.774358833
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472849",
+  "unit_id": "E21",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:46:50.000",
+  "address": "HAYES ST/LYON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.442754866,
+    37.774358833
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472874",
+  "unit_id": "T13",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:52:22.000",
+  "address": "GRANT AVE/VINTON CT",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405799579,
+    37.791778213
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472874",
+  "unit_id": "E13",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:52:22.000",
+  "address": "GRANT AVE/VINTON CT",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405799579,
+    37.791778213
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472874",
+  "unit_id": "B01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:52:22.000",
+  "address": "GRANT AVE/VINTON CT",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405799579,
+    37.791778213
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472890",
+  "unit_id": "RS1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:52:52.000",
+  "address": "05TH ST/STEVENSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407482812,
+    37.783528917
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472890",
+  "unit_id": "AM116",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:52:52.000",
+  "address": "05TH ST/STEVENSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407482812,
+    37.783528917
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472890",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:52:52.000",
+  "address": "05TH ST/STEVENSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407482812,
+    37.783528917
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472890",
+  "unit_id": "SCRT9",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:52:52.000",
+  "address": "05TH ST/STEVENSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407482812,
+    37.783528917
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472877",
+  "unit_id": "M512",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:53:39.000",
+  "address": "JONES ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.412411746,
+    37.783004079
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472877",
+  "unit_id": "E03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:53:39.000",
+  "address": "JONES ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.412411746,
+    37.783004079
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472877",
+  "unit_id": "M502",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:53:39.000",
+  "address": "JONES ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.412411746,
+    37.783004079
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472879",
+  "unit_id": "T01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:54:21.000",
+  "address": "04TH ST/STEVENSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405235712,
+    37.785265098
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472879",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:54:21.000",
+  "address": "04TH ST/STEVENSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405235712,
+    37.785265098
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472879",
+  "unit_id": "E01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T19:54:21.000",
+  "address": "04TH ST/STEVENSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405235712,
+    37.785265098
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472885",
+  "unit_id": "T03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:54:48.000",
+  "address": "ELLIS ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.416071735,
+    37.784448842
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472885",
+  "unit_id": "E41",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:54:48.000",
+  "address": "ELLIS ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.416071735,
+    37.784448842
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472885",
+  "unit_id": "AM132",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T19:54:48.000",
+  "address": "ELLIS ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.416071735,
+    37.784448842
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472889",
+  "unit_id": "T04",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T19:57:11.000",
+  "address": "18TH ST/CONNECTICUT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.397494998,
+    37.762521203
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472904",
+  "unit_id": "E43",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:01:11.000",
+  "address": "AMAZON AVE/LONDON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.439640305,
+    37.716958531
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472904",
+  "unit_id": "AM118",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:01:11.000",
+  "address": "AMAZON AVE/LONDON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.439640305,
+    37.716958531
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472913",
+  "unit_id": "T08",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T20:04:22.000",
+  "address": "MARY ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407254675,
+    37.782119419
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472913",
+  "unit_id": "B04",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T20:04:22.000",
+  "address": "MARY ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407254675,
+    37.782119419
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472913",
+  "unit_id": "E08",
+  "call_type": "Structure Fire / Smoke in Building",
+  "received_dttm": "2026-12-13T20:04:22.000",
+  "address": "MARY ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407254675,
+    37.782119419
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472915",
+  "unit_id": "AM112",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:05:12.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472924",
+  "unit_id": "M586",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:08:56.000",
+  "address": "19TH ST/DIAMOND ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.437038509,
+    37.759157424
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472926",
+  "unit_id": "B01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:09:35.000",
+  "address": "EDDY ST/TAYLOR ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410951618,
+    37.784141012
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "6"
+ },
+ {
+  "call_number": "263472926",
+  "unit_id": "T03",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:09:35.000",
+  "address": "EDDY ST/TAYLOR ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410951618,
+    37.784141012
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472926",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:09:35.000",
+  "address": "EDDY ST/TAYLOR ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410951618,
+    37.784141012
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472926",
+  "unit_id": "T01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:09:35.000",
+  "address": "EDDY ST/TAYLOR ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410951618,
+    37.784141012
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472926",
+  "unit_id": "E36",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:09:35.000",
+  "address": "EDDY ST/TAYLOR ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410951618,
+    37.784141012
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "5"
+ },
+ {
+  "call_number": "263472926",
+  "unit_id": "E01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:09:35.000",
+  "address": "EDDY ST/TAYLOR ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410951618,
+    37.784141012
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472931",
+  "unit_id": "M512",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:10:53.000",
+  "address": "MARKET ST/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.41169993,
+    37.781177219
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472945",
+  "unit_id": "KM115",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:15:58.000",
+  "address": "ORA WAY/TOPAZ WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.437495005,
+    37.739978589
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472945",
+  "unit_id": "E26",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:15:58.000",
+  "address": "ORA WAY/TOPAZ WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.437495005,
+    37.739978589
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472951",
+  "unit_id": "AM116",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:16:45.000",
+  "address": "POST ST/SCOTT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438019672,
+    37.784530918
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472951",
+  "unit_id": "T10",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:16:45.000",
+  "address": "POST ST/SCOTT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.438019672,
+    37.784530918
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472948",
+  "unit_id": "E51",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:16:51.000",
+  "address": "FERNANDEZ ST/QUARRY RD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.456266292,
+    37.796597885
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472948",
+  "unit_id": "B07",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:16:51.000",
+  "address": "FERNANDEZ ST/QUARRY RD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.456266292,
+    37.796597885
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472948",
+  "unit_id": "T16",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:16:51.000",
+  "address": "FERNANDEZ ST/QUARRY RD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.456266292,
+    37.796597885
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472949",
+  "unit_id": "B08",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:17:36.000",
+  "address": "18TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.476054379,
+    37.763608762
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472949",
+  "unit_id": "T12",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:17:36.000",
+  "address": "18TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.476054379,
+    37.763608762
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472949",
+  "unit_id": "E22",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:17:36.000",
+  "address": "18TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.476054379,
+    37.763608762
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472958",
+  "unit_id": "E01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:21:59.000",
+  "address": "CHARLES J BRENHAM PL/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413148049,
+    37.780993782
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472958",
+  "unit_id": "T01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:21:59.000",
+  "address": "CHARLES J BRENHAM PL/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413148049,
+    37.780993782
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472958",
+  "unit_id": "E36",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:21:59.000",
+  "address": "CHARLES J BRENHAM PL/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413148049,
+    37.780993782
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263472958",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:21:59.000",
+  "address": "CHARLES J BRENHAM PL/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413148049,
+    37.780993782
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472967",
+  "unit_id": "AM112",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:23:46.000",
+  "address": "POST ST/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421570116,
+    37.786618961
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472967",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:23:46.000",
+  "address": "POST ST/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421570116,
+    37.786618961
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472968",
+  "unit_id": "M512",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:26:00.000",
+  "address": "01ST ST/LANSING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.393444733,
+    37.786472338
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472980",
+  "unit_id": "AM122",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:27:19.000",
+  "address": "19TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419974947,
+    37.76018891
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472980",
+  "unit_id": "E07",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:27:19.000",
+  "address": "19TH ST/SAN CARLOS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419974947,
+    37.76018891
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472975",
+  "unit_id": "M507",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:28:11.000",
+  "address": "BRIGHTON AVE/OCEAN AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.455135659,
+    37.723672364
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472979",
+  "unit_id": "AM114",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:28:37.000",
+  "address": "DORE ST/FOLSOM ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.412225006,
+    37.773284781
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472987",
+  "unit_id": "M514",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:29:11.000",
+  "address": "BUCKINGHAM WAY/WINSTON DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.478697969,
+    37.728210564
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472994",
+  "unit_id": "KM107",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:32:09.000",
+  "address": "BUENA VISTA AVE/CENTRAL AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.443356055,
+    37.768944235
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472996",
+  "unit_id": "KM110",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T20:37:32.000",
+  "address": "DONNER AVE/PHELPS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.401394587,
+    37.728584445
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263472996",
+  "unit_id": "E42",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T20:37:32.000",
+  "address": "DONNER AVE/PHELPS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.401394587,
+    37.728584445
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263472996",
+  "unit_id": "M577",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T20:37:32.000",
+  "address": "DONNER AVE/PHELPS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.401394587,
+    37.728584445
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472998",
+  "unit_id": "E06",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:38:06.000",
+  "address": "FILLMORE ST/LAUSSAT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.430354562,
+    37.771639808
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263472998",
+  "unit_id": "KM110",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:38:06.000",
+  "address": "FILLMORE ST/LAUSSAT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.430354562,
+    37.771639808
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473003",
+  "unit_id": "B08",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:39:48.000",
+  "address": "DELLBROOK AVE/OLYMPIA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.45292933,
+    37.751214772
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473003",
+  "unit_id": "T11",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:39:48.000",
+  "address": "DELLBROOK AVE/OLYMPIA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.45292933,
+    37.751214772
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473003",
+  "unit_id": "E20",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T20:39:48.000",
+  "address": "DELLBROOK AVE/OLYMPIA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.45292933,
+    37.751214772
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473004",
+  "unit_id": "B02",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T20:40:17.000",
+  "address": "MASON ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409683072,
+    37.786202665
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473004",
+  "unit_id": "T01",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T20:40:17.000",
+  "address": "MASON ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409683072,
+    37.786202665
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "6"
+ },
+ {
+  "call_number": "263473004",
+  "unit_id": "E01",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T20:40:17.000",
+  "address": "MASON ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409683072,
+    37.786202665
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "5"
+ },
+ {
+  "call_number": "263473004",
+  "unit_id": "T03",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T20:40:17.000",
+  "address": "MASON ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409683072,
+    37.786202665
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473004",
+  "unit_id": "B01",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T20:40:17.000",
+  "address": "MASON ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409683072,
+    37.786202665
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263473004",
+  "unit_id": "E03",
+  "call_type": "Other",
+  "received_dttm": "2026-12-13T20:40:17.000",
+  "address": "MASON ST/OFARRELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409683072,
+    37.786202665
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473006",
+  "unit_id": "E10",
+  "call_type": "Odor (Strange / Unknown)",
+  "received_dttm": "2026-12-13T20:41:33.000",
+  "address": "CALIFORNIA ST/LYON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.445402197,
+    37.787438166
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473010",
+  "unit_id": "E09",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:42:02.000",
+  "address": "24TH ST/MICHIGAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.385972853,
+    37.754224973
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473010",
+  "unit_id": "RC3",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:42:02.000",
+  "address": "24TH ST/MICHIGAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.385972853,
+    37.754224973
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263473010",
+  "unit_id": "E25",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:42:02.000",
+  "address": "24TH ST/MICHIGAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.385972853,
+    37.754224973
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473010",
+  "unit_id": "M574",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:42:02.000",
+  "address": "24TH ST/MICHIGAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.385972853,
+    37.754224973
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473015",
+  "unit_id": "E38",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:44:37.000",
+  "address": "BUSH ST/OCTAVIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.426864643,
+    37.787862443
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473015",
+  "unit_id": "M514",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:44:37.000",
+  "address": "BUSH ST/OCTAVIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.426864643,
+    37.787862443
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473022",
+  "unit_id": "M506",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:44:47.000",
+  "address": "31ST AVE/GEARY BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.491167045,
+    37.779795382
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473022",
+  "unit_id": "T14",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:44:47.000",
+  "address": "31ST AVE/GEARY BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.491167045,
+    37.779795382
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473013",
+  "unit_id": "M511",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T20:45:00.000",
+  "address": "CALL BOX: 17TH ST/VALENCIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421767412,
+    37.763353076
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473025",
+  "unit_id": "E16",
+  "call_type": "Outside Fire",
+  "received_dttm": "2026-12-13T20:50:35.000",
+  "address": "FILLMORE ST/JACKSON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.434557721,
+    37.792471637
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473030",
+  "unit_id": "RC3",
+  "call_type": "Administrative",
+  "received_dttm": "2026-12-13T20:52:01.000",
+  "address": "27TH ST/SAN JOSE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421405606,
+    37.747230635
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473030",
+  "unit_id": "RC4",
+  "call_type": "Administrative",
+  "received_dttm": "2026-12-13T20:52:01.000",
+  "address": "27TH ST/SAN JOSE AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421405606,
+    37.747230635
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473035",
+  "unit_id": "T18",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T20:54:47.000",
+  "address": "16TH AVE/PACHECO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.473002684,
+    37.750651553
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473044",
+  "unit_id": "T14",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T20:59:46.000",
+  "address": "39TH AVE/GEARY BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.499730473,
+    37.779403425
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473053",
+  "unit_id": "E10",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:01:41.000",
+  "address": "06TH AVE/CABRILLO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.463875526,
+    37.775368967
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473053",
+  "unit_id": "E31",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:01:41.000",
+  "address": "06TH AVE/CABRILLO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.463875526,
+    37.775368967
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473053",
+  "unit_id": "RC2",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:01:41.000",
+  "address": "06TH AVE/CABRILLO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.463875526,
+    37.775368967
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263473053",
+  "unit_id": "M507",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:01:41.000",
+  "address": "06TH AVE/CABRILLO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.463875526,
+    37.775368967
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473054",
+  "unit_id": "T13",
+  "call_type": "Elevator / Escalator Rescue",
+  "received_dttm": "2026-12-13T21:04:14.000",
+  "address": "BATTERY ST/PINE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.399763353,
+    37.792257948
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473062",
+  "unit_id": "M510",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:08:20.000",
+  "address": "COLE ST/HAIGHT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.450216976,
+    37.769588945
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473072",
+  "unit_id": "M517",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:15:14.000",
+  "address": "GREENWICH ST/OCTAVIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.429290201,
+    37.799788136
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473090",
+  "unit_id": "M516",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:18:19.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473090",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:18:19.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473107",
+  "unit_id": "M559",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:21:37.000",
+  "address": "GOUGH ST/SUTTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.425046953,
+    37.787130434
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473107",
+  "unit_id": "E03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:21:37.000",
+  "address": "GOUGH ST/SUTTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.425046953,
+    37.787130434
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473122",
+  "unit_id": "M502",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:29:15.000",
+  "address": "LEAVENWORTH ST/POST ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414995423,
+    37.787453844
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473122",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:29:15.000",
+  "address": "LEAVENWORTH ST/POST ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414995423,
+    37.787453844
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473128",
+  "unit_id": "AM112",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:30:40.000",
+  "address": "MARKET ST/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.41169993,
+    37.781177219
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473128",
+  "unit_id": "SCRT12",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:30:40.000",
+  "address": "MARKET ST/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.41169993,
+    37.781177219
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473125",
+  "unit_id": "SCRT9",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:31:04.000",
+  "address": "LEAVENWORTH ST/UNITED NATIONS PLZ",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413487399,
+    37.77999174
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473126",
+  "unit_id": "E42",
+  "call_type": "Outside Fire",
+  "received_dttm": "2026-12-13T21:32:14.000",
+  "address": "DONNER AVE/PHELPS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.401394587,
+    37.728584445
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473144",
+  "unit_id": "E41",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T21:41:50.000",
+  "address": "GREENWICH ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419425408,
+    37.801062214
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473144",
+  "unit_id": "T02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T21:41:50.000",
+  "address": "GREENWICH ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419425408,
+    37.801062214
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473144",
+  "unit_id": "B01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T21:41:50.000",
+  "address": "GREENWICH ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419425408,
+    37.801062214
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473145",
+  "unit_id": "AM118",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:42:21.000",
+  "address": "LELAND AVE/RUTLAND ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407347781,
+    37.712547389
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473148",
+  "unit_id": "M503",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:44:38.000",
+  "address": "03RD ST/MENDELL ST/PALOU AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.39096789,
+    37.734013872
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473153",
+  "unit_id": "E05",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T21:46:06.000",
+  "address": "FILLMORE ST/HAYES ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431198609,
+    37.775834342
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473153",
+  "unit_id": "T05",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T21:46:06.000",
+  "address": "FILLMORE ST/HAYES ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431198609,
+    37.775834342
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473153",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T21:46:06.000",
+  "address": "FILLMORE ST/HAYES ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431198609,
+    37.775834342
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473169",
+  "unit_id": "M519",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:48:36.000",
+  "address": "22ND ST/YORK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408499241,
+    37.756054715
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473169",
+  "unit_id": "E07",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:48:36.000",
+  "address": "22ND ST/YORK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408499241,
+    37.756054715
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473166",
+  "unit_id": "M516",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:51:42.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473167",
+  "unit_id": "E03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:52:38.000",
+  "address": "PINE ST/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.422135208,
+    37.789412062
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473167",
+  "unit_id": "M512",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:52:38.000",
+  "address": "PINE ST/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.422135208,
+    37.789412062
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473168",
+  "unit_id": "E36",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:54:36.000",
+  "address": "POLK ST/WILLOW ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419273433,
+    37.783567786
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473168",
+  "unit_id": "T03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:54:36.000",
+  "address": "POLK ST/WILLOW ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419273433,
+    37.783567786
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473168",
+  "unit_id": "KM110",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:54:36.000",
+  "address": "POLK ST/WILLOW ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419273433,
+    37.783567786
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473177",
+  "unit_id": "T01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T21:57:28.000",
+  "address": "MINNA ST/RUSS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409283403,
+    37.779657752
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473177",
+  "unit_id": "E01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T21:57:28.000",
+  "address": "MINNA ST/RUSS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409283403,
+    37.779657752
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473177",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T21:57:28.000",
+  "address": "MINNA ST/RUSS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.409283403,
+    37.779657752
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473184",
+  "unit_id": "E32",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T21:59:21.000",
+  "address": "JARBOE AVE/PUTNAM ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410878942,
+    37.738155539
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473184",
+  "unit_id": "M511",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T21:59:21.000",
+  "address": "JARBOE AVE/PUTNAM ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410878942,
+    37.738155539
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473184",
+  "unit_id": "E42",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-13T21:59:21.000",
+  "address": "JARBOE AVE/PUTNAM ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410878942,
+    37.738155539
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473182",
+  "unit_id": "AM116",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:59:53.000",
+  "address": "06TH ST/HOWARD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407159488,
+    37.779738906
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473182",
+  "unit_id": "RS1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:59:53.000",
+  "address": "06TH ST/HOWARD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407159488,
+    37.779738906
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473182",
+  "unit_id": "E08",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T21:59:53.000",
+  "address": "06TH ST/HOWARD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407159488,
+    37.779738906
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473185",
+  "unit_id": "KM115",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:03:27.000",
+  "address": "ALBATROSS CT/KIRKWOOD AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.372428105,
+    37.728224766
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473185",
+  "unit_id": "E17",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:03:27.000",
+  "address": "ALBATROSS CT/KIRKWOOD AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.372428105,
+    37.728224766
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473195",
+  "unit_id": "AM122",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:06:06.000",
+  "address": "07TH ST/BRANNAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403205081,
+    37.773051102
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473195",
+  "unit_id": "E29",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:06:06.000",
+  "address": "07TH ST/BRANNAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403205081,
+    37.773051102
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473195",
+  "unit_id": "T08",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:06:06.000",
+  "address": "07TH ST/BRANNAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403205081,
+    37.773051102
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473211",
+  "unit_id": "M514",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:10:35.000",
+  "address": "FRANCISCO ST/LAGUNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431497699,
+    37.802376296
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473211",
+  "unit_id": "E16",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:10:35.000",
+  "address": "FRANCISCO ST/LAGUNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431497699,
+    37.802376296
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473212",
+  "unit_id": "M511",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:11:09.000",
+  "address": "AVALON AVE/LONDON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.431767135,
+    37.727310674
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473220",
+  "unit_id": "M510",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:15:08.000",
+  "address": "19TH ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419206044,
+    37.760235355
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473233",
+  "unit_id": "KM115",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:22:11.000",
+  "address": "EVANS AVE/SELBY ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.39404894,
+    37.74616295
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473241",
+  "unit_id": "M586",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:26:10.000",
+  "address": "16TH ST/WIESE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420482492,
+    37.765002197
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473241",
+  "unit_id": "E36",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:26:10.000",
+  "address": "16TH ST/WIESE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420482492,
+    37.765002197
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473241",
+  "unit_id": "RS2",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:26:10.000",
+  "address": "16TH ST/WIESE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420482492,
+    37.765002197
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473242",
+  "unit_id": "E07",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:26:13.000",
+  "address": "16TH ST/WIESE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420482492,
+    37.765002197
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473242",
+  "unit_id": "M506",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:26:13.000",
+  "address": "16TH ST/WIESE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420482492,
+    37.765002197
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473240",
+  "unit_id": "T02",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T22:26:22.000",
+  "address": "SACRAMENTO ST/SPROULE LN",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.411929944,
+    37.792644505
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473239",
+  "unit_id": "M512",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:26:28.000",
+  "address": "GEARY ST/JONES ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413161444,
+    37.786729745
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473239",
+  "unit_id": "E03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:26:28.000",
+  "address": "GEARY ST/JONES ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413161444,
+    37.786729745
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473239",
+  "unit_id": "RC1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:26:28.000",
+  "address": "GEARY ST/JONES ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413161444,
+    37.786729745
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473248",
+  "unit_id": "AM122",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:30:01.000",
+  "address": "CHARLES J BRENHAM PL/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413148049,
+    37.780993782
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473248",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:30:01.000",
+  "address": "CHARLES J BRENHAM PL/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413148049,
+    37.780993782
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473262",
+  "unit_id": "E35",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:33:58.000",
+  "address": "BEALE ST/HARRISON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.391179658,
+    37.787455187
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473262",
+  "unit_id": "AM112",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:33:58.000",
+  "address": "BEALE ST/HARRISON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.391179658,
+    37.787455187
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473274",
+  "unit_id": "M559",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:37:56.000",
+  "address": "21ST ST/SHOTWELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415626197,
+    37.757232409
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473274",
+  "unit_id": "M507",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:37:56.000",
+  "address": "21ST ST/SHOTWELL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415626197,
+    37.757232409
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473263",
+  "unit_id": "M586",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:39:03.000",
+  "address": "TAYLOR ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410764828,
+    37.783214313
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473269",
+  "unit_id": "KM107",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:40:38.000",
+  "address": "GREEN ST/OCTAVIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428725403,
+    37.796991725
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473269",
+  "unit_id": "RC1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:40:38.000",
+  "address": "GREEN ST/OCTAVIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428725403,
+    37.796991725
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473269",
+  "unit_id": "RC2",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:40:38.000",
+  "address": "GREEN ST/OCTAVIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428725403,
+    37.796991725
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "4"
+ },
+ {
+  "call_number": "263473269",
+  "unit_id": "E38",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:40:38.000",
+  "address": "GREEN ST/OCTAVIA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.428725403,
+    37.796991725
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473285",
+  "unit_id": "E48",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:50:15.000",
+  "address": "GATEVIEW AVE/NORTHPOINT DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.373177872,
+    37.829616622
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473285",
+  "unit_id": "M511",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:50:15.000",
+  "address": "GATEVIEW AVE/NORTHPOINT DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.373177872,
+    37.829616622
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473285",
+  "unit_id": "RA48",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:50:15.000",
+  "address": "GATEVIEW AVE/NORTHPOINT DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.373177872,
+    37.829616622
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473299",
+  "unit_id": "E18",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:55:54.000",
+  "address": "40TH AVE/SANTIAGO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.498320461,
+    37.743926718
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473299",
+  "unit_id": "M503",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T22:55:54.000",
+  "address": "40TH AVE/SANTIAGO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.498320461,
+    37.743926718
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473309",
+  "unit_id": "T12",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-13T23:01:48.000",
+  "address": "02ND AVE/CABRILLO ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.4595885,
+    37.77556646
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473313",
+  "unit_id": "T19",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T23:03:14.000",
+  "address": "CALL BOX: OLYMPIC GOLF CLUB",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.496653756,
+    37.733666252
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473313",
+  "unit_id": "E19",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T23:03:14.000",
+  "address": "CALL BOX: OLYMPIC GOLF CLUB",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.496653756,
+    37.733666252
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473313",
+  "unit_id": "B08",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T23:03:14.000",
+  "address": "CALL BOX: OLYMPIC GOLF CLUB",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.496653756,
+    37.733666252
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473318",
+  "unit_id": "E41",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:03:48.000",
+  "address": "BROADWAY/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.423413055,
+    37.795737109
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473318",
+  "unit_id": "RC1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:03:48.000",
+  "address": "BROADWAY/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.423413055,
+    37.795737109
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473318",
+  "unit_id": "M559",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:03:48.000",
+  "address": "BROADWAY/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.423413055,
+    37.795737109
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473322",
+  "unit_id": "E03",
+  "call_type": "Outside Fire",
+  "received_dttm": "2026-12-13T23:07:42.000",
+  "address": "LEAVENWORTH ST/POST ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414995423,
+    37.787453844
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473328",
+  "unit_id": "E32",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:12:08.000",
+  "address": "HIGHLAND AVE/HOLLY PARK CIR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421080454,
+    37.73725979
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473328",
+  "unit_id": "M519",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:12:08.000",
+  "address": "HIGHLAND AVE/HOLLY PARK CIR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421080454,
+    37.73725979
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473328",
+  "unit_id": "E26",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:12:08.000",
+  "address": "HIGHLAND AVE/HOLLY PARK CIR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421080454,
+    37.73725979
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473333",
+  "unit_id": "SCRT12",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:14:54.000",
+  "address": "LEAVENWORTH ST/UNITED NATIONS PLZ",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413487399,
+    37.77999174
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473333",
+  "unit_id": "M502",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:14:54.000",
+  "address": "LEAVENWORTH ST/UNITED NATIONS PLZ",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413487399,
+    37.77999174
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473337",
+  "unit_id": "E08",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:16:27.000",
+  "address": "04TH ST/KING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.394035066,
+    37.776332977
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473337",
+  "unit_id": "M586",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:16:27.000",
+  "address": "04TH ST/KING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.394035066,
+    37.776332977
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473345",
+  "unit_id": "M516",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:20:53.000",
+  "address": "10TH ST/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415908179,
+    37.77527206
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473346",
+  "unit_id": "T14",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T23:25:16.000",
+  "address": "24TH AVE/CLEMENT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.483803727,
+    37.782076639
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473346",
+  "unit_id": "E14",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T23:25:16.000",
+  "address": "24TH AVE/CLEMENT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.483803727,
+    37.782076639
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473346",
+  "unit_id": "B07",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-13T23:25:16.000",
+  "address": "24TH AVE/CLEMENT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.483803727,
+    37.782076639
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473354",
+  "unit_id": "M517",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:27:34.000",
+  "address": "TAYLOR ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410764828,
+    37.783214313
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473354",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:27:34.000",
+  "address": "TAYLOR ST/TURK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410764828,
+    37.783214313
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473366",
+  "unit_id": "E01",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:36:12.000",
+  "address": "HARRISON ST/SHERMAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405476063,
+    37.776161979
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473366",
+  "unit_id": "KM110",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:36:12.000",
+  "address": "HARRISON ST/SHERMAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405476063,
+    37.776161979
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473366",
+  "unit_id": "B03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:36:12.000",
+  "address": "HARRISON ST/SHERMAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.405476063,
+    37.776161979
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473370",
+  "unit_id": "T06",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:38:12.000",
+  "address": "16TH ST/FLINT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.436534876,
+    37.763982682
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473371",
+  "unit_id": "E32",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:41:45.000",
+  "address": "ADMIRAL AVE/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.430181237,
+    37.729859826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473371",
+  "unit_id": "E26",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:41:45.000",
+  "address": "ADMIRAL AVE/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.430181237,
+    37.729859826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473371",
+  "unit_id": "M510",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:41:45.000",
+  "address": "ADMIRAL AVE/MISSION ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.430181237,
+    37.729859826
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473372",
+  "unit_id": "M506",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:42:52.000",
+  "address": "CALL BOX: FS YB-BLDG 213",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403827439,
+    37.78530684
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473372",
+  "unit_id": "RA48",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:42:52.000",
+  "address": "CALL BOX: FS YB-BLDG 213",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403827439,
+    37.78530684
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473372",
+  "unit_id": "E48",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:42:52.000",
+  "address": "CALL BOX: FS YB-BLDG 213",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403827439,
+    37.78530684
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473378",
+  "unit_id": "M503",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:46:22.000",
+  "address": "JUNIPERO SERRA BLVD/MONCADA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.471798324,
+    37.729792641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473378",
+  "unit_id": "E39",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:46:22.000",
+  "address": "JUNIPERO SERRA BLVD/MONCADA WAY",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.471798324,
+    37.729792641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473385",
+  "unit_id": "M503",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:51:16.000",
+  "address": "42ND AVE/CLEMENT ST/VETERANS DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.503086453,
+    37.781176767
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263473385",
+  "unit_id": "E34",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:51:16.000",
+  "address": "42ND AVE/CLEMENT ST/VETERANS DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.503086453,
+    37.781176767
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473385",
+  "unit_id": "KM107",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:51:16.000",
+  "address": "42ND AVE/CLEMENT ST/VETERANS DR",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.503086453,
+    37.781176767
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263473384",
+  "unit_id": "AM118",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:52:06.000",
+  "address": "JESSIE ST/MCCOPPIN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.421110073,
+    37.771680074
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473394",
+  "unit_id": "M512",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:54:58.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263473394",
+  "unit_id": "QRV1",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-13T23:54:58.000",
+  "address": "EDDY ST/HYDE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415882538,
+    37.783515641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480005",
+  "unit_id": "B04",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:00:06.000",
+  "address": "CLAY ST/LARKIN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419401784,
+    37.792593083
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480005",
+  "unit_id": "T03",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:00:06.000",
+  "address": "CLAY ST/LARKIN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419401784,
+    37.792593083
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480005",
+  "unit_id": "E41",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:00:06.000",
+  "address": "CLAY ST/LARKIN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419401784,
+    37.792593083
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480006",
+  "unit_id": "KM107",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:02:54.000",
+  "address": "EDDY ST/TAYLOR ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410951618,
+    37.784141012
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480009",
+  "unit_id": "M507",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:05:44.000",
+  "address": "GILMAN AVE/GRIFFITH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.388136868,
+    37.718235643
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480025",
+  "unit_id": "B04",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:14:54.000",
+  "address": "BAKER ST/PINE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.443559779,
+    37.786690919
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480025",
+  "unit_id": "T10",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:14:54.000",
+  "address": "BAKER ST/PINE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.443559779,
+    37.786690919
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480025",
+  "unit_id": "E10",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:14:54.000",
+  "address": "BAKER ST/PINE ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.443559779,
+    37.786690919
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480024",
+  "unit_id": "E39",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:15:53.000",
+  "address": "MARIETTA DR/MOLIMO DR/TERESITA BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.446226634,
+    37.737306591
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480024",
+  "unit_id": "M503",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:15:53.000",
+  "address": "MARIETTA DR/MOLIMO DR/TERESITA BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.446226634,
+    37.737306591
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480024",
+  "unit_id": "RC3",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:15:53.000",
+  "address": "MARIETTA DR/MOLIMO DR/TERESITA BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.446226634,
+    37.737306591
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480022",
+  "unit_id": "M516",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:15:59.000",
+  "address": "07TH ST/CHARLES J BRENHAM PL/MARKET ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.412512256,
+    37.780478512
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480022",
+  "unit_id": "E36",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:15:59.000",
+  "address": "07TH ST/CHARLES J BRENHAM PL/MARKET ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.412512256,
+    37.780478512
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480035",
+  "unit_id": "KM115",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:17:01.000",
+  "address": "48TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.508198573,
+    37.762190312
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480030",
+  "unit_id": "M514",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:18:50.000",
+  "address": "BUSH ST/JONES ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.413728388,
+    37.789529317
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480043",
+  "unit_id": "M502",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:23:45.000",
+  "address": "FILBERT ST/JASPER PL",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.408552016,
+    37.80147291
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480044",
+  "unit_id": "E07",
+  "call_type": "Outside Fire",
+  "received_dttm": "2026-12-14T00:25:34.000",
+  "address": "ENTERPRISE ST/FOLSOM ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.415250649,
+    37.7647053
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480046",
+  "unit_id": "M514",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:27:31.000",
+  "address": "JULIA ST/MINNA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.411870226,
+    37.777619144
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480054",
+  "unit_id": "M519",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:34:57.000",
+  "address": "21ST ST/CHATTANOOGA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.426787185,
+    37.756560609
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480068",
+  "unit_id": "B06",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:44:23.000",
+  "address": "FAIR AVE/PETERS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419294265,
+    37.745356383
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480068",
+  "unit_id": "E11",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:44:23.000",
+  "address": "FAIR AVE/PETERS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419294265,
+    37.745356383
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480068",
+  "unit_id": "T11",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:44:23.000",
+  "address": "FAIR AVE/PETERS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419294265,
+    37.745356383
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480070",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:46:34.000",
+  "address": "23RD ST/BARTLETT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419705448,
+    37.753769701
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480070",
+  "unit_id": "T07",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:46:34.000",
+  "address": "23RD ST/BARTLETT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419705448,
+    37.753769701
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480070",
+  "unit_id": "E07",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T00:46:34.000",
+  "address": "23RD ST/BARTLETT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419705448,
+    37.753769701
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480079",
+  "unit_id": "M586",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-14T00:52:11.000",
+  "address": "MARKET ST/SOUTH VAN NESS AVE/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419255606,
+    37.775147074
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480079",
+  "unit_id": "E36",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-14T00:52:11.000",
+  "address": "MARKET ST/SOUTH VAN NESS AVE/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419255606,
+    37.775147074
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480088",
+  "unit_id": "M517",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T00:59:36.000",
+  "address": "18TH AVE/FULTON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.476694206,
+    37.772912858
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480093",
+  "unit_id": "E26",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:02:47.000",
+  "address": "DUNCAN ST/TIFFANY AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420357621,
+    37.746492046
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480093",
+  "unit_id": "E32",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:02:47.000",
+  "address": "DUNCAN ST/TIFFANY AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420357621,
+    37.746492046
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480093",
+  "unit_id": "M510",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:02:47.000",
+  "address": "DUNCAN ST/TIFFANY AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420357621,
+    37.746492046
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480095",
+  "unit_id": "T09",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:03:05.000",
+  "address": "AMHERST ST/SILVER AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.417205989,
+    37.728840443
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480095",
+  "unit_id": "B10",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:03:05.000",
+  "address": "AMHERST ST/SILVER AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.417205989,
+    37.728840443
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480095",
+  "unit_id": "E42",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:03:05.000",
+  "address": "AMHERST ST/SILVER AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.417205989,
+    37.728840443
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480094",
+  "unit_id": "T19",
+  "call_type": "Citizen Assist / Service Call",
+  "received_dttm": "2026-12-14T01:03:12.000",
+  "address": "16TH AVE/TARAVAL ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.472479118,
+    37.74319073
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480100",
+  "unit_id": "M519",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-14T01:07:00.000",
+  "address": "19TH ST/FLORIDA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410961971,
+    37.760427453
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480100",
+  "unit_id": "E07",
+  "call_type": "Traffic Collision",
+  "received_dttm": "2026-12-14T01:07:00.000",
+  "address": "19TH ST/FLORIDA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.410961971,
+    37.760427453
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480113",
+  "unit_id": "M506",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:15:35.000",
+  "address": "FITZGERALD AVE/INGALLS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.391306489,
+    37.720975987
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480113",
+  "unit_id": "E17",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:15:35.000",
+  "address": "FITZGERALD AVE/INGALLS ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.391306489,
+    37.720975987
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480112",
+  "unit_id": "M516",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:16:31.000",
+  "address": "HEMLOCK ST/POLK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420019574,
+    37.787280027
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480114",
+  "unit_id": "M512",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:17:54.000",
+  "address": "HEMLOCK ST/POLK ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420019574,
+    37.787280027
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480121",
+  "unit_id": "KM107",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:22:02.000",
+  "address": "04TH ST/FOLSOM ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.401159718,
+    37.782024267
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480122",
+  "unit_id": "T16",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:22:59.000",
+  "address": "CHESTNUT ST/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.424731259,
+    37.802280984
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480122",
+  "unit_id": "B01",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:22:59.000",
+  "address": "CHESTNUT ST/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.424731259,
+    37.802280984
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480122",
+  "unit_id": "E28",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:22:59.000",
+  "address": "CHESTNUT ST/VAN NESS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.424731259,
+    37.802280984
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480134",
+  "unit_id": "AM118",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:39:18.000",
+  "address": "VAN NESS AVE/WILLOW ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.420831851,
+    37.783370488
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480140",
+  "unit_id": "M502",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:40:38.000",
+  "address": "FRESNO ST/GRANT AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.407148837,
+    37.798489804
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480137",
+  "unit_id": "E03",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:40:46.000",
+  "address": "ELLIS ST/LEAVENWORTH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414430198,
+    37.784657141
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480137",
+  "unit_id": "T03",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:40:46.000",
+  "address": "ELLIS ST/LEAVENWORTH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414430198,
+    37.784657141
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480137",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:40:46.000",
+  "address": "ELLIS ST/LEAVENWORTH ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.414430198,
+    37.784657141
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480139",
+  "unit_id": "E11",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:42:30.000",
+  "address": "FAIR AVE/PETERS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419294265,
+    37.745356383
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480139",
+  "unit_id": "B06",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T01:42:30.000",
+  "address": "FAIR AVE/PETERS AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419294265,
+    37.745356383
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480143",
+  "unit_id": "M503",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:48:48.000",
+  "address": "32ND AVE/ULLOA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.489490038,
+    37.740569131
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480143",
+  "unit_id": "E18",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:48:48.000",
+  "address": "32ND AVE/ULLOA ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.489490038,
+    37.740569131
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480149",
+  "unit_id": "M507",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T01:54:36.000",
+  "address": "MISSION BAY BLVD/TERRY A FRANCOIS BLVD",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.386576971,
+    37.77128757
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480159",
+  "unit_id": "M559",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T02:07:21.000",
+  "address": "CALL BOX: 21ST ST/POTRERO AV",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.406869206,
+    37.757730028
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480164",
+  "unit_id": "M514",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T02:10:59.000",
+  "address": "POLK ST/POST ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.419927948,
+    37.786827527
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480160",
+  "unit_id": "AM122",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T02:11:21.000",
+  "address": "CALL BOX: MASON ST/MARKET ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.40889721,
+    37.783334131
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480163",
+  "unit_id": "AM116",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T02:13:23.000",
+  "address": "38TH AVE/FULTON ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.498113857,
+    37.771934223
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480169",
+  "unit_id": "E05",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T02:15:06.000",
+  "address": "EDDY ST/SCOTT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.437260058,
+    37.780801771
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480169",
+  "unit_id": "M511",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T02:15:06.000",
+  "address": "EDDY ST/SCOTT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.437260058,
+    37.780801771
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480171",
+  "unit_id": "M510",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T02:17:38.000",
+  "address": "CHENERY ST/LIPPARD AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.435550525,
+    37.734796986
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480171",
+  "unit_id": "KM115",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T02:17:38.000",
+  "address": "CHENERY ST/LIPPARD AVE",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.435550525,
+    37.734796986
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480184",
+  "unit_id": "T05",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T02:41:54.000",
+  "address": "LAGUNA ST/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.426828556,
+    37.779257971
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480184",
+  "unit_id": "E05",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T02:41:54.000",
+  "address": "LAGUNA ST/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.426828556,
+    37.779257971
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480184",
+  "unit_id": "B02",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T02:41:54.000",
+  "address": "LAGUNA ST/MCALLISTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.426828556,
+    37.779257971
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480188",
+  "unit_id": "E06",
+  "call_type": "Gas Leak (Natural and LP Gases)",
+  "received_dttm": "2026-12-14T02:43:55.000",
+  "address": "18TH ST/HARTFORD ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.433903579,
+    37.760954739
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480196",
+  "unit_id": "E09",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T02:51:16.000",
+  "address": "26TH ST/BRYANT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.40882528,
+    37.749600641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480196",
+  "unit_id": "B10",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T02:51:16.000",
+  "address": "26TH ST/BRYANT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.40882528,
+    37.749600641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480196",
+  "unit_id": "T09",
+  "call_type": "Alarms",
+  "received_dttm": "2026-12-14T02:51:16.000",
+  "address": "26TH ST/BRYANT ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.40882528,
+    37.749600641
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480204",
+  "unit_id": "E22",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T03:00:00.000",
+  "address": "26TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.484626653,
+    37.763231349
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480204",
+  "unit_id": "KM107",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T03:00:00.000",
+  "address": "26TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.484626653,
+    37.763231349
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480204",
+  "unit_id": "E18",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T03:00:00.000",
+  "address": "26TH AVE/IRVING ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.484626653,
+    37.763231349
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "3"
+ },
+ {
+  "call_number": "263480208",
+  "unit_id": "E03",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T03:04:45.000",
+  "address": "HYDE ST/SUTTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.416827154,
+    37.788177891
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "2"
+ },
+ {
+  "call_number": "263480208",
+  "unit_id": "M514",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T03:04:45.000",
+  "address": "HYDE ST/SUTTER ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.416827154,
+    37.788177891
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ },
+ {
+  "call_number": "263480209",
+  "unit_id": "AM118",
+  "call_type": "Medical Incident",
+  "received_dttm": "2026-12-14T03:06:58.000",
+  "address": "07TH ST/BRANNAN ST",
+  "case_location": {
+   "type": "Point",
+   "coordinates": [
+    -122.403205081,
+    37.773051102
+   ]
+  },
+  "unit_sequence_in_call_dispatch": "1"
+ }
+]
