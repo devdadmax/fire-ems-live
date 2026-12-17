@@ -10,6 +10,9 @@ export default defineConfig(async () => {
         wrangler: { configPath: './wrangler.jsonc' },
         miniflare: {
           bindings: { TEST_MIGRATIONS: migrations },
+          // Tests reuse fixed timestamps, so cached results would leak between them. The cache
+          // logic is tested on its own with an in-memory cache.
+          cache: false,
           // Tests must never reach a real feed; unmatched outbound requests fail loudly.
           outboundService: () =>
             new Response('Network access is disabled in tests', { status: 599 }),

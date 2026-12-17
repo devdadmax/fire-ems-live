@@ -173,24 +173,38 @@ export async function newestCallAt(db: D1Database, board: string): Promise<strin
   return row?.newest ?? null;
 }
 
-export async function readFeedStatus(db: D1Database, board: string): Promise<FeedStatusRow> {
-  const row = await db
-    .prepare(
-      'SELECT last_attempt_at, last_success_at, last_error, consecutive_failures FROM feed_status WHERE board = ?',
-    )
-    .bind(board)
-    .first<{
-      last_attempt_at: string | null;
-      last_success_at: string | null;
-      last_error: string | null;
-      consecutive_failures: number;
-    }>();
+export interface StoredFeedStatus extends FeedStatusRow {
+  /** When this board's stored calls last changed; null until the first stored call. */
+  callsChangedAt: string | null;
+}
+
+/** One round trip; both lookups are single-row index reads. */
+export async function readFeedStatus(db: D1Database, board: string): Promise<StoredFeedStatus> {
+  const [status, newest] = await db.batch<Record<string, unknown>>([
+    db
+      .prepare(
+        `SELECT last_attempt_at, last_success_at, last_error, consecutive_failures, calls_changed_at
+         FROM feed_status WHERE board = ?`,
+      )
+      .bind(board),
+    db.prepare('SELECT MAX(received_at) AS newest FROM calls WHERE board = ?').bind(board),
+  ]);
+  const row = status?.results[0] as
+    | {
+        last_attempt_at: string | null;
+        last_success_at: string | null;
+        last_error: string | null;
+        consecutive_failures: number;
+        calls_changed_at: string | null;
+      }
+    | undefined;
   return {
     lastAttemptAt: row?.last_attempt_at ?? null,
     lastSuccessAt: row?.last_success_at ?? null,
     lastError: row?.last_error ?? null,
     consecutiveFailures: row?.consecutive_failures ?? 0,
-    newestCallAt: await newestCallAt(db, board),
+    newestCallAt: (newest?.results[0]?.['newest'] as string | null | undefined) ?? null,
+    callsChangedAt: row?.calls_changed_at ?? null,
   };
 }
 
@@ -211,8 +225,8 @@ export async function recordSuccess(
   await db
     .prepare(
       `INSERT INTO feed_status (board, last_attempt_at, last_success_at, consecutive_failures,
-         last_fetched, last_rejected, last_inserted, last_updated)
-       VALUES (?, ?, ?, 0, ?, ?, ?, ?)
+         last_fetched, last_rejected, last_inserted, last_updated, calls_changed_at)
+       VALUES (?, ?, ?, 0, ?, ?, ?, ?, ?)
        ON CONFLICT (board) DO UPDATE SET
          last_attempt_at = excluded.last_attempt_at,
          last_success_at = excluded.last_success_at,
@@ -220,9 +234,19 @@ export async function recordSuccess(
          last_fetched = excluded.last_fetched,
          last_rejected = excluded.last_rejected,
          last_inserted = excluded.last_inserted,
-         last_updated = excluded.last_updated`,
+         last_updated = excluded.last_updated,
+         calls_changed_at = COALESCE(excluded.calls_changed_at, feed_status.calls_changed_at)`,
     )
-    .bind(board, stamp, stamp, counts.fetched, counts.rejected, counts.inserted, counts.updated)
+    .bind(
+      board,
+      stamp,
+      stamp,
+      counts.fetched,
+      counts.rejected,
+      counts.inserted,
+      counts.updated,
+      counts.inserted + counts.updated > 0 ? stamp : null,
+    )
     .run();
 }
 
@@ -265,57 +289,109 @@ export async function weeklySummary(
   db: D1Database,
   board: string,
   now: Date,
+  /** The board's newest stored call, when the caller has already read it. */
+  knownNewest?: string | null,
 ): Promise<WeeklySummary> {
-  const newest = await newestCallAt(db, board);
+  const newest = knownNewest === undefined ? await newestCallAt(db, board) : knownNewest;
   const to = newest ? new Date(Date.parse(newest) + 1000) : now;
   const from = new Date(to.getTime() - SUMMARY_DAYS * 24 * 60 * 60 * 1000);
   const range = [board, from.toISOString(), to.toISOString()] as const;
   const where = 'board = ? AND received_at >= ? AND received_at < ?';
 
-  const [hours, categories, types, earliest] = await db.batch<Record<string, unknown>>([
-    db
-      .prepare(
-        `SELECT CAST(substr(received_local, 12, 2) AS INTEGER) AS hour, COUNT(*) AS n
-         FROM calls WHERE ${where} GROUP BY hour`,
-      )
-      .bind(...range),
-    db
-      .prepare(
-        `SELECT category, COUNT(*) AS n FROM calls WHERE ${where}
-         GROUP BY category ORDER BY n DESC, category`,
-      )
-      .bind(...range),
-    db
-      .prepare(
-        `SELECT raw_type, MAX(type_slug) AS type_slug, COUNT(*) AS n FROM calls WHERE ${where}
-         GROUP BY raw_type ORDER BY n DESC, raw_type LIMIT 10`,
-      )
-      .bind(...range),
-    db.prepare(`SELECT MIN(received_at) AS earliest FROM calls WHERE ${where}`).bind(...range),
-  ]);
+  // One indexed range scan grouped finely enough to derive every figure below.
+  const { results } = await db
+    .prepare(
+      `SELECT CAST(substr(received_local, 12, 2) AS INTEGER) AS hour, category, raw_type,
+              MAX(type_slug) AS type_slug, COUNT(*) AS n, MIN(received_at) AS earliest
+       FROM calls WHERE ${where}
+       GROUP BY hour, category, raw_type`,
+    )
+    .bind(...range)
+    .all<{
+      hour: number;
+      category: CallCategory;
+      raw_type: string;
+      type_slug: string | null;
+      n: number;
+      earliest: string;
+    }>();
 
   const byHour = Array.from({ length: 24 }, () => 0);
-  for (const row of hours?.results ?? []) {
-    const hour = Number(row['hour']);
-    if (hour >= 0 && hour < 24) byHour[hour] = Number(row['n']);
+  const categories = new Map<CallCategory, number>();
+  const types = new Map<string, { typeSlug: string | null; count: number }>();
+  let earliestCallAt: string | null = null;
+  for (const row of results) {
+    const count = Number(row.n);
+    const hour = Number(row.hour);
+    if (hour >= 0 && hour < 24) byHour[hour] = (byHour[hour] ?? 0) + count;
+    categories.set(row.category, (categories.get(row.category) ?? 0) + count);
+    const type = types.get(row.raw_type) ?? { typeSlug: null, count: 0 };
+    type.count += count;
+    if (row.type_slug && (!type.typeSlug || row.type_slug > type.typeSlug)) {
+      type.typeSlug = row.type_slug;
+    }
+    types.set(row.raw_type, type);
+    if (!earliestCallAt || row.earliest < earliestCallAt) earliestCallAt = row.earliest;
   }
-  const byCategory = (categories?.results ?? []).map((row) => ({
-    category: row['category'] as CallCategory,
-    count: Number(row['n']),
-  }));
+
+  // Ties are broken in binary order, as SQLite's ORDER BY would.
+  const byCount = <T extends { count: number }>(a: [string, T], b: [string, T]) =>
+    b[1].count - a[1].count || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
+  const byCategory = [...categories]
+    .map(([category, count]): [string, { count: number }] => [category, { count }])
+    .sort(byCount)
+    .map(([category, { count }]) => ({ category: category as CallCategory, count }));
 
   return {
     board,
     from: from.toISOString(),
     to: to.toISOString(),
-    earliestCallAt: (earliest?.results[0]?.['earliest'] as string | null | undefined) ?? null,
+    earliestCallAt,
     totalCalls: byCategory.reduce((sum, row) => sum + row.count, 0),
     byHour,
     byCategory,
-    topTypes: (types?.results ?? []).map((row) => ({
-      rawType: String(row['raw_type']),
-      typeSlug: (row['type_slug'] as string | null) ?? null,
-      count: Number(row['n']),
-    })),
+    topTypes: [...types]
+      .sort(byCount)
+      .slice(0, 10)
+      .map(([rawType, { typeSlug, count }]) => ({ rawType, typeSlug, count })),
   };
+}
+
+export interface StoredSummary {
+  summary: WeeklySummary;
+  computedAt: string;
+  callsVersion: string | null;
+}
+
+export async function readStoredSummary(
+  db: D1Database,
+  board: string,
+): Promise<StoredSummary | null> {
+  const row = await db
+    .prepare('SELECT computed_at, calls_version, body FROM summaries WHERE board = ?')
+    .bind(board)
+    .first<{ computed_at: string; calls_version: string | null; body: string }>();
+  if (!row) return null;
+  return {
+    summary: JSON.parse(row.body) as WeeklySummary,
+    computedAt: row.computed_at,
+    callsVersion: row.calls_version,
+  };
+}
+
+export async function storeSummary(
+  db: D1Database,
+  board: string,
+  stored: StoredSummary,
+): Promise<void> {
+  await db
+    .prepare(
+      `INSERT INTO summaries (board, computed_at, calls_version, body) VALUES (?, ?, ?, ?)
+       ON CONFLICT (board) DO UPDATE SET
+         computed_at = excluded.computed_at,
+         calls_version = excluded.calls_version,
+         body = excluded.body`,
+    )
+    .bind(board, stored.computedAt, stored.callsVersion, JSON.stringify(stored.summary))
+    .run();
 }

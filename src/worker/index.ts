@@ -5,10 +5,13 @@ import { runScheduledIngest } from './ingest';
 export { BoardHub } from './hub';
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const { pathname } = new URL(request.url);
     if (pathname.startsWith('/api/') || pathname.startsWith('/__dev/')) {
-      return handleApi(request, env);
+      return handleApi(request, env, {
+        cache: caches.default,
+        waitUntil: (promise) => ctx.waitUntil(promise),
+      });
     }
     return env.ASSETS.fetch(request);
   },

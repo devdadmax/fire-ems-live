@@ -1,5 +1,12 @@
 import { BOARDS, getBoard, type Board } from '../shared/boards';
-import { listRecentCalls, readFeedStatus, weeklySummary } from './db';
+import type { Call, FeedStatus } from '../shared/types';
+import {
+  listRecentCalls,
+  readFeedStatus,
+  readStoredSummary,
+  weeklySummary,
+  type StoredFeedStatus,
+} from './db';
 import type { Env } from './env';
 import { ingestPayload } from './ingest';
 import { getAdapter } from './sources';
@@ -7,6 +14,21 @@ import { toFeedStatus } from './status';
 
 const DEFAULT_LIMIT = 100;
 const MAX_LIMIT = 250;
+/**
+ * How long the edge keeps a call list. Entries are keyed by when the board's calls last changed,
+ * so a new call is visible at once; this only bounds how long unused entries linger.
+ */
+const CACHE_TTL_SECONDS = 600;
+
+/** The parts of the Workers Cache API the handler uses. */
+export type ResponseCache = Pick<Cache, 'match' | 'put'>;
+
+export interface ApiOptions {
+  now?: Date;
+  /** Edge cache for D1-backed results. Without one, every request queries D1. */
+  cache?: ResponseCache;
+  waitUntil?: (promise: Promise<unknown>) => void;
+}
 
 function json(body: unknown, init: ResponseInit & { maxAge?: number } = {}): Response {
   const headers = new Headers(init.headers);
@@ -36,6 +58,41 @@ async function status(env: Env, board: Board, now: Date) {
   return toFeedStatus(board, await readFeedStatus(env.DB, board.id), now);
 }
 
+/**
+ * Returns `compute()`'s result, from the edge cache when this exact version is already there.
+ * The key carries the data version, so stale entries are never served for newer data and query
+ * strings cannot be used to force a fresh D1 read.
+ */
+async function cached<T>(
+  options: ApiOptions,
+  origin: string,
+  key: string,
+  compute: () => Promise<T>,
+): Promise<T> {
+  const cache = options.cache;
+  if (!cache) return compute();
+  const url = `${origin}/__cache/v1/${key}`;
+  const hit = await cache.match(url);
+  if (hit) return hit.json<T>();
+  const value = await compute();
+  const put = cache.put(
+    url,
+    new Response(JSON.stringify(value), {
+      headers: {
+        'Content-Type': 'application/json',
+        'Cache-Control': `public, max-age=${CACHE_TTL_SECONDS}`,
+      },
+    }),
+  );
+  if (options.waitUntil) options.waitUntil(put);
+  else await put;
+  return value;
+}
+
+function dataVersion(stored: StoredFeedStatus): string {
+  return encodeURIComponent(stored.callsChangedAt ?? 'none');
+}
+
 function parseLimit(value: string | null): number {
   const n = Number(value ?? DEFAULT_LIMIT);
   if (!Number.isInteger(n) || n < 1) return DEFAULT_LIMIT;
@@ -54,8 +111,13 @@ export function devRoutesEnabled(env: Env, url: URL): boolean {
   return env.DEV_ROUTES === 'true' && LOOPBACK_HOSTS.has(url.hostname);
 }
 
-export async function handleApi(request: Request, env: Env, now = new Date()): Promise<Response> {
+export async function handleApi(
+  request: Request,
+  env: Env,
+  options: ApiOptions = {},
+): Promise<Response> {
   const url = new URL(request.url);
+  const now = options.now ?? new Date();
 
   const dev = DEV_INGEST_ROUTE.exec(url.pathname);
   if (dev) {
@@ -94,14 +156,24 @@ export async function handleApi(request: Request, env: Env, now = new Date()): P
       );
     case 'calls': {
       const limit = parseLimit(url.searchParams.get('limit'));
-      const [calls, feed] = await Promise.all([
-        listRecentCalls(env.DB, board.id, limit),
-        status(env, board, now),
-      ]);
-      return json({ board: board.id, status: feed, calls }, { maxAge: 15 });
+      const stored = await readFeedStatus(env.DB, board.id);
+      // Always the full page, cached once per data version, then trimmed to the requested size.
+      const calls = await cached<Call[]>(
+        options,
+        url.origin,
+        `${board.id}/calls/${MAX_LIMIT}/${dataVersion(stored)}`,
+        () => listRecentCalls(env.DB, board.id, MAX_LIMIT),
+      );
+      const feed: FeedStatus = toFeedStatus(board, stored, now);
+      return json({ board: board.id, status: feed, calls: calls.slice(0, limit) }, { maxAge: 15 });
     }
-    case 'summary':
-      return json(await weeklySummary(env.DB, board.id, now), { maxAge: 300 });
+    case 'summary': {
+      // Kept up to date by ingest; computed on the spot only before the first one has run.
+      const stored = await readStoredSummary(env.DB, board.id);
+      return json(stored?.summary ?? (await weeklySummary(env.DB, board.id, now)), {
+        maxAge: 300,
+      });
+    }
     case 'live': {
       if (request.headers.get('Upgrade')?.toLowerCase() !== 'websocket') {
         return json({ error: 'Expected a WebSocket upgrade' }, { status: 426 });

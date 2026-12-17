@@ -2,6 +2,7 @@ import { env, exports } from 'cloudflare:workers';
 import { beforeEach, describe, expect, it } from 'vitest';
 import type { Call, FeedStatus, WeeklySummary } from '../../src/shared/types';
 import { handleApi } from '../../src/worker/api';
+import { listRecentCalls } from '../../src/worker/db';
 import { ingestPayload } from '../../src/worker/ingest';
 import { sanFranciscoAdapter } from '../../src/worker/sources/san-francisco';
 import { seattleAdapter } from '../../src/worker/sources/seattle';
@@ -75,6 +76,32 @@ describe('GET /api/boards/:id/calls', () => {
 });
 
 describe('GET /api/boards/:id/summary', () => {
+  it('matches the same figures counted call by call', async () => {
+    for (const board of ['seattle-fire', 'san-francisco-fire']) {
+      const summary = await (await get(`/api/boards/${board}/summary`)).json<WeeklySummary>();
+      const stored = (await listRecentCalls(env.DB, board, 10_000)).filter(
+        (c) => c.receivedAt >= summary.from && c.receivedAt < summary.to,
+      );
+      const tally = (key: (c: Call) => string) => {
+        const counts = new Map<string, number>();
+        for (const c of stored) counts.set(key(c), (counts.get(key(c)) ?? 0) + 1);
+        return [...counts].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
+      };
+      const byHour = Array.from({ length: 24 }, () => 0);
+      for (const c of stored) byHour[Number(c.receivedLocal.slice(11, 13))]!++;
+
+      expect(summary.totalCalls).toBe(stored.length);
+      expect(summary.byHour).toEqual(byHour);
+      expect(summary.byCategory).toEqual(
+        tally((c) => c.category).map(([category, count]) => ({ category, count })),
+      );
+      expect(summary.topTypes.map((t) => [t.rawType, t.count])).toEqual(
+        tally((c) => c.rawType).slice(0, 10),
+      );
+      expect(summary.earliestCallAt).toBe(stored.map((c) => c.receivedAt).sort()[0]);
+    }
+  });
+
   it('adds up to the same total by hour and by category', async () => {
     const summary = await (await get('/api/boards/seattle-fire/summary')).json<WeeklySummary>();
     expect(summary.totalCalls).toBe(await countCalls('seattle-fire'));
@@ -91,7 +118,7 @@ describe('GET /api/boards/:id/summary', () => {
     const response = await handleApi(
       new Request('https://fire-ems-live.test/api/boards/seattle-fire/summary'),
       env,
-      now,
+      { now },
     );
     const summary = await response.json<WeeklySummary>();
     expect(summary).toMatchObject({
@@ -124,7 +151,7 @@ describe('routing', () => {
         body: '[]',
       }),
       { ...env, DEV_ROUTES: 'true' },
-      now,
+      { now },
     );
     expect(response.status).toBe(404);
   });
@@ -137,7 +164,7 @@ describe('routing', () => {
         body: JSON.stringify(seattleFixture.slice(0, 3)),
       }),
       { ...env, DEV_ROUTES: 'true' },
-      now,
+      { now },
     );
     expect(response.status).toBe(200);
     expect(await countCalls('seattle-fire')).toBe(3);

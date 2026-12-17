@@ -3,9 +3,13 @@ import type { Call, FeedStatus, LiveMessage } from '../shared/types';
 import {
   pruneCalls,
   readFeedStatus,
+  readStoredSummary,
   recordFailure,
   recordSuccess,
+  storeSummary,
   upsertCalls,
+  weeklySummary,
+  type StoredFeedStatus,
   type UpsertResult,
 } from './db';
 import type { Env } from './env';
@@ -19,6 +23,11 @@ export const RETENTION_DAYS = 30;
 /** Most calls pushed to viewers per poll; a board only shows the newest ones anyway. */
 const MAX_BROADCAST = 200;
 const BROADCAST_CHUNK = 100;
+/**
+ * The weekly summary scans a board's whole week, so it is recomputed at most this often, and
+ * only when the board's calls changed since the last run.
+ */
+export const SUMMARY_REFRESH_MINUTES = 60;
 
 export interface IngestDeps {
   fetch: typeof fetch;
@@ -122,6 +131,28 @@ async function fail(
   };
 }
 
+/** Recomputes and stores a board's weekly summary when it is missing or due. */
+export async function refreshSummary(
+  env: Env,
+  board: string,
+  stored: StoredFeedStatus,
+  now: Date,
+): Promise<boolean> {
+  const current = await readStoredSummary(env.DB, board);
+  if (current) {
+    if (current.callsVersion === stored.callsChangedAt) return false;
+    const age = now.getTime() - Date.parse(current.computedAt);
+    if (age < SUMMARY_REFRESH_MINUTES * 60_000) return false;
+  }
+  const summary = await weeklySummary(env.DB, board, now, stored.newestCallAt);
+  await storeSummary(env.DB, board, {
+    summary,
+    computedAt: now.toISOString(),
+    callsVersion: stored.callsChangedAt,
+  });
+  return true;
+}
+
 /** Validates, normalizes, stores and broadcasts a payload that has already been fetched. */
 export async function ingestPayload(
   env: Env,
@@ -143,7 +174,9 @@ export async function ingestPayload(
       updated: result.updated.length,
     };
     await recordSuccess(env.DB, board, now, counts);
-    await broadcast(env, board, result, await currentStatus(env, adapter, now));
+    const stored = await readFeedStatus(env.DB, board);
+    await refreshSummary(env, board, stored, now);
+    await broadcast(env, board, result, toFeedStatus(adapter.board, stored, now));
     console.log(JSON.stringify({ event: 'ingest_ok', board, ...counts }));
     return { board, ok: true, ...counts, unchanged: result.unchanged };
   } catch (error) {
