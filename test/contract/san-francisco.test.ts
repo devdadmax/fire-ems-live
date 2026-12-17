@@ -86,5 +86,8 @@ describe('San Francisco polling', () => {
     expect(url.pathname).toBe('/resource/nuek-vuh3.json');
     expect(url.searchParams.get('$where')).toBe("received_dttm > '2026-12-11T18:30:00'");
     expect(url.searchParams.get('$select')).toContain('unit_sequence_in_call_dispatch');
+    // Oldest first in bounded pages, so a backlog is worked through over several polls.
+    expect(url.searchParams.get('$order')).toBe('received_dttm ASC, call_number ASC');
+    expect(url.searchParams.get('$limit')).toBe('2000');
   });
 });

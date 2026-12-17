@@ -34,10 +34,26 @@ function wallClockParts(utcMs: number, timeZone: string) {
   };
 }
 
+/** Every zone's offset changes only on a quarter-hour UTC boundary. */
+const OFFSET_BUCKET_MS = 15 * 60 * 1000;
+const MAX_CACHED_OFFSETS = 10_000;
+const offsets = new Map<string, number>();
+
+/**
+ * The zone's UTC offset at an instant. Formatting a date in a zone is the slowest step of
+ * ingest, so offsets are remembered per quarter hour: a poll's calls share a few dozen of them.
+ */
 function offsetMs(utcMs: number, timeZone: string): number {
-  const p = wallClockParts(utcMs, timeZone);
-  const asUtc = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
-  return asUtc - Math.floor(utcMs / 1000) * 1000;
+  const bucket = Math.floor(utcMs / OFFSET_BUCKET_MS);
+  const key = `${timeZone}|${bucket}`;
+  const known = offsets.get(key);
+  if (known !== undefined) return known;
+  const start = bucket * OFFSET_BUCKET_MS;
+  const p = wallClockParts(start, timeZone);
+  const offset = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - start;
+  if (offsets.size >= MAX_CACHED_OFFSETS) offsets.clear();
+  offsets.set(key, offset);
+  return offset;
 }
 
 export function isLocalTimestamp(value: string): boolean {

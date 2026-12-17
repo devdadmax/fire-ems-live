@@ -50,8 +50,12 @@ function chunk<T>(items: readonly T[], size: number): T[][] {
   return out;
 }
 
-/** Hash of the fields an agency might correct after first publishing a call. */
-export async function contentHash(call: Call): Promise<string> {
+/**
+ * 64-bit fingerprint of the fields an agency might correct after first publishing a call. It only
+ * has to notice changes to one call between polls, so a fast synchronous hash (cyrb53's mixing,
+ * widened to 64 bits) is plenty, and keeps ingest within the free plan's CPU time.
+ */
+export function contentHash(call: Call): string {
   const material = JSON.stringify([
     call.receivedAt,
     call.rawType,
@@ -60,8 +64,18 @@ export async function contentHash(call: Call): Promise<string> {
     call.lon,
     call.units,
   ]);
-  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(material));
-  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  let h1 = 0xdeadbeef;
+  let h2 = 0x41c6ce57;
+  for (let i = 0; i < material.length; i++) {
+    const ch = material.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ ch, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507);
+  h1 ^= Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507);
+  h2 ^= Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (h2 >>> 0).toString(16).padStart(8, '0') + (h1 >>> 0).toString(16).padStart(8, '0');
 }
 
 export interface UpsertResult {
@@ -118,7 +132,7 @@ export async function upsertCalls(
   );
 
   for (const call of calls) {
-    const hash = await contentHash(call);
+    const hash = contentHash(call);
     const prior = existing.get(call.id);
     if (prior?.hash === hash) {
       unchanged++;

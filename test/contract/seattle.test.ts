@@ -92,6 +92,7 @@ describe('Seattle polling', () => {
     expect(url.pathname).toBe('/resource/kzjm-xkqj.json');
     expect(url.searchParams.get('$where')).toBe("datetime > '2026-12-13T18:30:00'");
     expect(url.searchParams.get('$order')).toBe('datetime ASC, incident_number ASC');
+    expect(url.searchParams.get('$limit')).toBe('1000');
     expect(fake.requests[0]!.headers.get('User-Agent')).toBe('fire-ems-live/0.1');
     expect(fake.requests[0]!.headers.has('X-App-Token')).toBe(false);
   });

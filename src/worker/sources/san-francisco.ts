@@ -57,7 +57,10 @@ export const sanFranciscoAdapter: SourceAdapter<SanFranciscoRow> = {
         timeColumn: 'received_dttm',
         since: utcToLocal(since, board.timeZone),
         order: 'received_dttm ASC, call_number ASC',
-        limit: 5000,
+        // About a day and a half of unit rows: a whole daily batch plus the overlap fits, and a
+        // longer backlog is worked through oldest-first over the next hourly polls, keeping each
+        // poll small for the Workers CPU limit.
+        limit: 2000,
       },
       appToken,
     );

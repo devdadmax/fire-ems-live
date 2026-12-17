@@ -38,6 +38,25 @@ describe('utcToLocal', () => {
     }
   });
 
+  it('round-trips every few minutes across both DST changes and in other zones', () => {
+    const zones = [LA, 'America/New_York', 'Asia/Kolkata', 'Australia/Lord_Howe', 'Europe/London'];
+    const starts = ['2026-03-07T00:00:00Z', '2026-10-03T00:00:00Z', '2026-10-31T00:00:00Z'];
+    for (const zone of zones) {
+      for (const start of starts) {
+        // Three days, every 7 minutes, so both quarter-hour boundaries and odd minutes are hit.
+        for (let t = Date.parse(start); t < Date.parse(start) + 3 * 86_400_000; t += 7 * 60_000) {
+          const instant = new Date(t);
+          const local = utcToLocal(instant, zone);
+          const back = localToUtc(local, zone);
+          // Ambiguous fall-back wall times resolve to the earlier instant, so only check that
+          // the wall clock agrees there.
+          expect(utcToLocal(back, zone)).toBe(local);
+          if (back.getTime() !== t) expect(back.getTime()).toBeLessThan(t);
+        }
+      }
+    }
+  });
+
   it('formats midnight as hour 00', () => {
     expect(utcToLocal(new Date('2026-12-15T08:00:00Z'), LA)).toBe('2026-12-15T00:00:00');
   });
