@@ -4,6 +4,8 @@ import type { Env } from './env';
 
 /** Keeps one busy board from exhausting a single object's memory. */
 export const MAX_VIEWERS = 1000;
+/** Enough for several tabs or people behind one address; stops one client taking every slot. */
+export const MAX_VIEWERS_PER_CLIENT = 8;
 
 /**
  * One instance per board. Browsers hold hibernatable WebSockets here and the ingest worker
@@ -27,8 +29,18 @@ export class BoardHub extends DurableObject<Env> {
         headers: { 'Retry-After': '30' },
       });
     }
+    // Tagged by address (kept with the connection, never written to storage) so the per-client
+    // cap is one lookup.
+    const client = request.headers.get('CF-Connecting-IP');
+    const tag = client ? `client:${client}` : null;
+    if (tag && this.ctx.getWebSockets(tag).length >= MAX_VIEWERS_PER_CLIENT) {
+      return new Response('Too many live connections from this address.', {
+        status: 429,
+        headers: { 'Retry-After': '60' },
+      });
+    }
     const pair = new WebSocketPair();
-    this.ctx.acceptWebSocket(pair[1]);
+    this.ctx.acceptWebSocket(pair[1], tag ? [tag] : []);
     return new Response(null, { status: 101, webSocket: pair[0] });
   }
 

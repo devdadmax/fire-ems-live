@@ -38,6 +38,18 @@ function json(body: unknown, init: ResponseInit & { maxAge?: number } = {}): Res
   return new Response(JSON.stringify(body), { status: init.status ?? 200, headers });
 }
 
+/**
+ * Applies the per-client rate limit for this route. Cloudflare always sets CF-Connecting-IP in
+ * production; it is only missing in local development and tests, which are not limited.
+ */
+async function overLimit(request: Request, env: Env, live: boolean): Promise<boolean> {
+  const client = request.headers.get('CF-Connecting-IP');
+  const limiter = live ? env.LIVE_LIMITER : env.API_LIMITER;
+  if (!client || !limiter) return false;
+  const { success } = await limiter.limit({ key: client });
+  return !success;
+}
+
 function notFound(message = 'Not found'): Response {
   return json({ error: message }, { status: 404 });
 }
@@ -131,6 +143,14 @@ export async function handleApi(
 
   if (request.method !== 'GET' && request.method !== 'HEAD') {
     return json({ error: 'Method not allowed' }, { status: 405 });
+  }
+
+  const live = /\/live\/?$/.test(url.pathname);
+  if (await overLimit(request, env, live)) {
+    return json(
+      { error: 'Too many requests. Try again in a minute.' },
+      { status: 429, headers: { 'Retry-After': '60' } },
+    );
   }
 
   if (url.pathname === '/api/boards' || url.pathname === '/api/boards/') {

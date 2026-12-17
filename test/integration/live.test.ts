@@ -1,6 +1,7 @@
 import { env, exports } from 'cloudflare:workers';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { LiveMessage } from '../../src/shared/types';
+import { MAX_VIEWERS_PER_CLIENT } from '../../src/worker/hub';
 import { ingestPayload } from '../../src/worker/ingest';
 import { seattleAdapter } from '../../src/worker/sources/seattle';
 import seattleFixture from '../fixtures/seattle-fire.json';
@@ -9,13 +10,14 @@ import { clearDatabase } from '../helpers/db';
 const rows = seattleFixture as Record<string, string>[];
 const now = new Date('2026-12-15T02:34:00Z');
 
-async function connect(board: string) {
-  const response = await exports.default.fetch(
-    `https://fire-ems-live.test/api/boards/${board}/live`,
-    {
-      headers: { Upgrade: 'websocket' },
-    },
-  );
+function upgrade(board: string, client?: string) {
+  const headers: Record<string, string> = { Upgrade: 'websocket' };
+  if (client) headers['CF-Connecting-IP'] = client;
+  return exports.default.fetch(`https://fire-ems-live.test/api/boards/${board}/live`, { headers });
+}
+
+async function connect(board: string, client?: string) {
+  const response = await upgrade(board, client);
   expect(response.status).toBe(101);
   const socket = response.webSocket!;
   const messages: LiveMessage[] = [];
@@ -98,5 +100,26 @@ describe('live fan-out', () => {
     const viewer = await connect('seattle-fire');
     expect(await stub.viewerCount()).toBe(before + 1);
     viewer.socket.close();
+  });
+
+  it('caps live connections per client address on each board', async () => {
+    const viewers = [];
+    for (let i = 0; i < MAX_VIEWERS_PER_CLIENT; i++) {
+      viewers.push(await connect('san-francisco-fire', '203.0.113.7'));
+    }
+    const refused = await upgrade('san-francisco-fire', '203.0.113.7');
+    expect(refused.status).toBe(429);
+    expect(refused.headers.get('Retry-After')).toBe('60');
+
+    // Other addresses and other boards are unaffected.
+    const neighbour = await connect('san-francisco-fire', '203.0.113.8');
+    const elsewhere = await connect('seattle-fire', '203.0.113.7');
+
+    // A closed connection frees its slot.
+    viewers.pop()!.socket.close();
+    await vi.waitFor(async () =>
+      expect((await upgrade('san-francisco-fire', '203.0.113.7')).status).toBe(101),
+    );
+    for (const viewer of [...viewers, neighbour, elsewhere]) viewer.socket.close();
   });
 });

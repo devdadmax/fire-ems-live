@@ -174,3 +174,70 @@ describe('routing', () => {
     expect((await get('/api/boards', { method: 'POST' })).status).toBe(405);
   });
 });
+
+describe('per-client rate limits', () => {
+  function limiter(allow: boolean) {
+    const keys: string[] = [];
+    const binding: RateLimit = {
+      async limit({ key }) {
+        keys.push(key);
+        return { success: allow };
+      },
+    };
+    return { binding, keys };
+  }
+
+  function request(path: string, client?: string, init: RequestInit = {}) {
+    const headers = new Headers(init.headers);
+    if (client) headers.set('CF-Connecting-IP', client);
+    return new Request(`https://fire.hardenwallace.dev${path}`, { ...init, headers });
+  }
+
+  it('answers 429 with Retry-After once a client is over the API limit', async () => {
+    const api = limiter(false);
+    const response = await handleApi(
+      request('/api/boards/seattle-fire/calls', '198.51.100.4'),
+      { ...env, API_LIMITER: api.binding },
+      { now },
+    );
+    expect(response.status).toBe(429);
+    expect(response.headers.get('Retry-After')).toBe('60');
+    expect(api.keys).toEqual(['198.51.100.4']);
+  });
+
+  it('serves clients under the limit', async () => {
+    const api = limiter(true);
+    const response = await handleApi(
+      request('/api/boards', '198.51.100.4'),
+      { ...env, API_LIMITER: api.binding },
+      { now },
+    );
+    expect(response.status).toBe(200);
+  });
+
+  it('limits live connections with their own, stricter limiter', async () => {
+    const api = limiter(true);
+    const live = limiter(false);
+    const response = await handleApi(
+      request('/api/boards/seattle-fire/live', '198.51.100.4', {
+        headers: { Upgrade: 'websocket' },
+      }),
+      { ...env, API_LIMITER: api.binding, LIVE_LIMITER: live.binding },
+      { now },
+    );
+    expect(response.status).toBe(429);
+    expect(live.keys).toEqual(['198.51.100.4']);
+    expect(api.keys).toEqual([]);
+  });
+
+  it('does not limit requests without a client address (local development)', async () => {
+    const api = limiter(false);
+    const response = await handleApi(
+      request('/api/boards'),
+      { ...env, API_LIMITER: api.binding },
+      { now },
+    );
+    expect(response.status).toBe(200);
+    expect(api.keys).toEqual([]);
+  });
+});
