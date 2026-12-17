@@ -113,4 +113,28 @@ describe('stored weekly summary', () => {
     await ingestPayload(env, seattleAdapter, rows, twoHoursLater);
     expect((await readStoredSummary(env.DB, 'seattle-fire'))?.computedAt).toBe(computedAt);
   });
+
+  it('does not fail the poll when the summary cannot be refreshed', async () => {
+    const broken = new Proxy(env.DB, {
+      get(target, prop) {
+        if (prop === 'prepare') {
+          return (query: string) => {
+            if (query.includes('summaries')) throw new Error('summaries unavailable');
+            return target.prepare(query);
+          };
+        }
+        const value: unknown = Reflect.get(target, prop, target);
+        return typeof value === 'function' ? value.bind(target) : value;
+      },
+    });
+    const later = new Date(now.getTime() + 5 * 60_000);
+    const report = await ingestPayload(
+      { ...env, DB: broken },
+      seattleAdapter,
+      [newCall('FSUM2', later)],
+      later,
+    );
+    expect(report.ok).toBe(true);
+    expect(report.inserted).toBe(1);
+  });
 });

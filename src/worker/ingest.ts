@@ -175,7 +175,12 @@ export async function ingestPayload(
     };
     await recordSuccess(env.DB, board, now, counts);
     const stored = await readFeedStatus(env.DB, board);
-    await refreshSummary(env, board, stored, now);
+    try {
+      await refreshSummary(env, board, stored, now);
+    } catch (error) {
+      // The calls are stored; a stale summary must not mark the feed as failing.
+      console.error(JSON.stringify({ event: 'summary_failed', board, error: String(error) }));
+    }
     await broadcast(env, board, result, toFeedStatus(adapter.board, stored, now));
     console.log(JSON.stringify({ event: 'ingest_ok', board, ...counts }));
     return { board, ok: true, ...counts, unchanged: result.unchanged };
