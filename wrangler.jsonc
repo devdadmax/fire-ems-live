@@ -3,18 +3,31 @@
   "name": "fire-ems-live",
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-12-01",
+  // Production is served only from the custom domain: no workers.dev or preview URLs, so there is
+  // one canonical origin and no second door around the zone's security settings.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "fire.hardenwallace.dev", "custom_domain": true }],
   "assets": {
     "directory": "./dist/site",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/__dev/*"],
+    // Only the API runs the Worker. Pages, scripts, styles and the 404 page are served as static
+    // assets, which do not count against the Workers request allowance.
+    "run_worker_first": ["/api/*"],
     "not_found_handling": "404-page",
   },
   "triggers": { "crons": ["*/5 * * * *"] },
+  "vars": {
+    // The /__dev routes are for local end-to-end tests only. In production they are never routed
+    // to the Worker (see run_worker_first above) and the Worker refuses them anyway.
+    "DEV_ROUTES": "false",
+  },
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "fire-ems-live",
-      // Replace with the id printed by `wrangler d1 create fire-ems-live` before deploying.
+      // PLACEHOLDER: replace with the id printed by `wrangler d1 create fire-ems-live` before the
+      // first deploy. See "Deploying" in README.md.
       "database_id": "00000000-0000-0000-0000-000000000000",
       "migrations_dir": "migrations",
     },
@@ -23,10 +36,24 @@
     "bindings": [{ "name": "BOARD_HUB", "class_name": "BoardHub" }],
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["BoardHub"] }],
+  // Per-client limits, counted separately in each Cloudflare location. Generous enough for many
+  // viewers behind one shared address; they stop a single client from looping on the API.
+  "ratelimits": [
+    { "name": "API_LIMITER", "namespace_id": "4101", "simple": { "limit": 120, "period": 60 } },
+    { "name": "LIVE_LIMITER", "namespace_id": "4102", "simple": { "limit": 20, "period": 60 } },
+  ],
   "observability": { "enabled": true },
   "env": {
-    // Local end-to-end tests only: no cron, and /__dev routes enabled for fixture ingestion.
+    // Local end-to-end tests only: no cron, no custom domain, no rate limits, and /__dev routes
+    // enabled for fixture ingestion.
     "e2e": {
+      "routes": [],
+      "assets": {
+        "directory": "./dist/site",
+        "binding": "ASSETS",
+        "run_worker_first": ["/api/*", "/__dev/*"],
+        "not_found_handling": "404-page",
+      },
       "vars": { "DEV_ROUTES": "true" },
       "triggers": { "crons": [] },
       "d1_databases": [

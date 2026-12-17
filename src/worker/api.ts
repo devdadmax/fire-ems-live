@@ -44,13 +44,22 @@ function parseLimit(value: string | null): number {
 
 const BOARD_ROUTE = /^\/api\/boards\/(?<board>[a-z0-9-]+)(?:\/(?<view>calls|summary|live))?\/?$/;
 const DEV_INGEST_ROUTE = /^\/__dev\/boards\/(?<board>[a-z0-9-]+)\/ingest\/?$/;
+const LOOPBACK_HOSTS = new Set(['localhost', '127.0.0.1', '[::1]']);
+
+/**
+ * Dev routes need the e2e environment's flag and a loopback host, so neither a stray variable
+ * nor a misrouted production request can reach them.
+ */
+export function devRoutesEnabled(env: Env, url: URL): boolean {
+  return env.DEV_ROUTES === 'true' && LOOPBACK_HOSTS.has(url.hostname);
+}
 
 export async function handleApi(request: Request, env: Env, now = new Date()): Promise<Response> {
   const url = new URL(request.url);
 
   const dev = DEV_INGEST_ROUTE.exec(url.pathname);
   if (dev) {
-    if (env.DEV_ROUTES !== 'true') return notFound();
+    if (!devRoutesEnabled(env, url)) return notFound();
     if (request.method !== 'POST') return json({ error: 'Method not allowed' }, { status: 405 });
     const adapter = getAdapter(dev.groups?.['board'] ?? '');
     if (!adapter) return notFound('Unknown board');

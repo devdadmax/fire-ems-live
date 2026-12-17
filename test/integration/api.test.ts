@@ -117,10 +117,22 @@ describe('routing', () => {
     expect(response.status).toBe(404);
   });
 
+  it('refuses the dev ingest route on a public host even when the flag is set', async () => {
+    const response = await handleApi(
+      new Request('https://fire.hardenwallace.dev/__dev/boards/seattle-fire/ingest', {
+        method: 'POST',
+        body: '[]',
+      }),
+      { ...env, DEV_ROUTES: 'true' },
+      now,
+    );
+    expect(response.status).toBe(404);
+  });
+
   it('accepts fixture ingestion on the dev route when enabled', async () => {
     await clearDatabase();
     const response = await handleApi(
-      new Request('https://fire-ems-live.test/__dev/boards/seattle-fire/ingest', {
+      new Request('http://127.0.0.1:8811/__dev/boards/seattle-fire/ingest', {
         method: 'POST',
         body: JSON.stringify(seattleFixture.slice(0, 3)),
       }),
