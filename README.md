@@ -283,7 +283,7 @@ One-time setup:
 pnpm install
 pnpm exec wrangler login
 pnpm exec wrangler d1 create fire-ems-live
-# Paste the printed database_id over the placeholder in wrangler.jsonc (d1_databases[0]).
+# For a deployment of your own, paste the printed database_id into wrangler.jsonc (d1_databases[0]).
 pnpm db:migrate:remote      # wrangler d1 migrations apply DB --remote
 pnpm run deploy             # astro build, then wrangler deploy
 ```

@@ -26,9 +26,7 @@
     {
       "binding": "DB",
       "database_name": "fire-ems-live",
-      // PLACEHOLDER: replace with the id printed by `wrangler d1 create fire-ems-live` before the
-      // first deploy. See "Deploying" in README.md.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "efc1c281-76fc-4525-8410-e2f3469c2b24",
       "migrations_dir": "migrations",
     },
   ],
