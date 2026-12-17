@@ -45,9 +45,23 @@ export function toFeedStatus(board: Board, row: FeedStatusRow, now: Date): FeedS
   };
 }
 
-export function isDue(board: Board, lastAttemptAt: string | null, now: Date): boolean {
+/** Each failed poll in a row doubles the wait before the next one, up to 2^3 = 8 intervals. */
+export const MAX_BACKOFF_DOUBLINGS = 3;
+
+/** Minutes to wait after the last attempt; longer while the feed keeps failing. */
+export function pollDelayMinutes(board: Board, consecutiveFailures = 0): number {
+  const doublings = Math.min(Math.max(consecutiveFailures, 0), MAX_BACKOFF_DOUBLINGS);
+  return board.pollIntervalMinutes * 2 ** doublings;
+}
+
+export function isDue(
+  board: Board,
+  lastAttemptAt: string | null,
+  now: Date,
+  consecutiveFailures = 0,
+): boolean {
   if (!lastAttemptAt) return true;
   // One minute of slack so a cron that fires a few seconds early still counts.
   const elapsed = now.getTime() - Date.parse(lastAttemptAt);
-  return elapsed >= (board.pollIntervalMinutes - 1) * MINUTE;
+  return elapsed >= (pollDelayMinutes(board, consecutiveFailures) - 1) * MINUTE;
 }

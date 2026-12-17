@@ -166,6 +166,28 @@ describe('runScheduledIngest', () => {
     expect(reports.find((r) => r.board === 'san-francisco-fire')?.ok).toBe(false);
   });
 
+  it('waits longer before retrying a feed that keeps failing', async () => {
+    const down = fakeFetch({
+      'data.seattle.gov': () => new Response('Service Unavailable', { status: 503 }),
+      'data.sfgov.org': () => jsonResponse(sfFixture),
+    });
+    const at = (minutes: number) => () => new Date(now.getTime() + minutes * 60_000);
+    const seattleAttempts = () =>
+      down.requests.filter((r) => r.url.hostname === 'data.seattle.gov').length;
+
+    // Failures at 0, 10 and 30 minutes; the runs in between leave the feed alone.
+    for (const minutes of [0, 5, 10, 15, 20, 25, 30, 35]) {
+      await runScheduledIngest(env, { fetch: down.fetch, now: at(minutes) });
+    }
+    expect(seattleAttempts()).toBe(3);
+
+    // Back to normal after one successful poll.
+    const up = fakeFetch(routes);
+    await runScheduledIngest(env, { fetch: up.fetch, now: at(70) });
+    await runScheduledIngest(env, { fetch: up.fetch, now: at(75) });
+    expect(up.requests.filter((r) => r.url.hostname === 'data.seattle.gov')).toHaveLength(2);
+  });
+
   it('prunes calls past the retention window', async () => {
     await ingestPayload(env, seattleAdapter, seattleRows, now);
     const muchLater = new Date(now.getTime() + 31 * 24 * 3_600_000);

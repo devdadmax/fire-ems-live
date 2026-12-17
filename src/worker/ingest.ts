@@ -216,8 +216,9 @@ export async function runScheduledIngest(
 
   const due: SourceAdapter[] = [];
   for (const adapter of adapters) {
-    const { lastAttemptAt } = await readFeedStatus(env.DB, adapter.board.id);
-    if (isDue(adapter.board, lastAttemptAt, now)) due.push(adapter);
+    const { lastAttemptAt, consecutiveFailures } = await readFeedStatus(env.DB, adapter.board.id);
+    // A failing feed is retried less and less often rather than hit on every run.
+    if (isDue(adapter.board, lastAttemptAt, now, consecutiveFailures)) due.push(adapter);
   }
   // Feeds are independent; one slow or broken city must not hold up the others.
   return Promise.all(due.map((adapter) => ingestBoard(env, adapter, deps)));

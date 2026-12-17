@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { getBoard } from '../../src/shared/boards';
-import { feedState, isDue, toFeedStatus, type FeedStatusRow } from '../../src/worker/status';
+import {
+  feedState,
+  isDue,
+  pollDelayMinutes,
+  toFeedStatus,
+  type FeedStatusRow,
+} from '../../src/worker/status';
 
 const seattle = getBoard('seattle-fire')!;
 const sf = getBoard('san-francisco-fire')!;
@@ -74,5 +80,16 @@ describe('isDue', () => {
     expect(isDue(seattle, minutesAgo(3), now)).toBe(false);
     expect(isDue(sf, minutesAgo(30), now)).toBe(false);
     expect(isDue(sf, minutesAgo(59), now)).toBe(true);
+  });
+
+  it('backs off while a feed keeps failing, up to eight intervals', () => {
+    expect([0, 1, 2, 3, 4, 10].map((n) => pollDelayMinutes(seattle, n))).toEqual([
+      5, 10, 20, 40, 40, 40,
+    ]);
+    expect(pollDelayMinutes(sf, 5)).toBe(480);
+    expect(isDue(seattle, minutesAgo(5), now, 1)).toBe(false);
+    expect(isDue(seattle, minutesAgo(9), now, 1)).toBe(true);
+    expect(isDue(seattle, minutesAgo(30), now, 3)).toBe(false);
+    expect(isDue(seattle, minutesAgo(39), now, 3)).toBe(true);
   });
 });
