@@ -9,6 +9,7 @@ export default defineConfig({
   publicDir: './site/public',
   outDir: './dist/site',
   trailingSlash: 'always',
-  build: { format: 'directory' },
+  // Stylesheets are always linked, never inlined, so the CSP can forbid inline styles.
+  build: { format: 'directory', inlineStylesheets: 'never' },
   devToolbar: { enabled: false },
 });

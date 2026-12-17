@@ -24,16 +24,15 @@ const jsonLd = {
   <div class="grid">
     {BOARDS.map((board) => (
       <a
-        class="card"
+        class="card card-link"
         href={`/live/${board.id}/`}
         data-board-card={board.id}
-        style="text-decoration:none;color:inherit"
       >
-        <h3 style="margin:0 0 0.25rem">{board.city}</h3>
-        <p class="muted small" style="margin:0 0 0.5rem">
+        <h3 class="card-title">{board.city}</h3>
+        <p class="muted small card-meta">
           {board.agency} · {board.dataset.publishedCadence.toLowerCase()} by the city
         </p>
-        <p class="small" style="margin:0" data-board-status>
+        <p class="small flush" data-board-status>
           Checking feed…
         </p>
       </a>
@@ -43,21 +42,21 @@ const jsonLd = {
   <h2>Reading the board</h2>
   <div class="grid">
     <div class="card">
-      <h3 style="margin-top:0">What you see</h3>
+      <h3>What you see</h3>
       <p class="small">
         Each row is one call as the agency published it: the time it was received, the call type,
         and a location. Medical calls are shown at block level.
       </p>
     </div>
     <div class="card">
-      <h3 style="margin-top:0">What you don't</h3>
+      <h3>What you don't</h3>
       <p class="small">
         No names, no narratives, no outcomes, and no police calls. A call type is what the call was
         dispatched as, not what crews found when they arrived.
       </p>
     </div>
     <div class="card">
-      <h3 style="margin-top:0">Call types</h3>
+      <h3>Call types</h3>
       <p class="small">
         "Aid Response" and "Medic Response" are not the same thing. The{' '}
         <a href="/call-types/">call type explainers</a> cover what each one usually means and who

@@ -1,7 +1,7 @@
 import { env, exports } from 'cloudflare:workers';
 import { beforeEach, describe, expect, it } from 'vitest';
 import type { Call, FeedStatus, WeeklySummary } from '../../src/shared/types';
-import { handleApi } from '../../src/worker/api';
+import { API_SECURITY_HEADERS, handleApi } from '../../src/worker/api';
 import { listRecentCalls } from '../../src/worker/db';
 import { ingestPayload } from '../../src/worker/ingest';
 import { sanFranciscoAdapter } from '../../src/worker/sources/san-francisco';
@@ -239,5 +239,32 @@ describe('per-client rate limits', () => {
     );
     expect(response.status).toBe(200);
     expect(api.keys).toEqual([]);
+  });
+});
+
+describe('response headers', () => {
+  it.each([
+    '/api/boards',
+    '/api/boards/seattle-fire/calls',
+    '/api/boards/seattle-fire/summary',
+    '/api/boards/gotham-fire',
+    '/api/nope',
+  ])('%s carries the security headers and no CORS grant', async (path) => {
+    const response = await get(path);
+    for (const [name, value] of Object.entries(API_SECURITY_HEADERS)) {
+      expect(response.headers.get(name)).toBe(value);
+    }
+    expect(response.headers.get('Content-Security-Policy')).toContain("frame-ancestors 'none'");
+    expect(response.headers.get('Access-Control-Allow-Origin')).toBeNull();
+  });
+
+  it('lets browsers reuse read responses briefly and never caches errors', async () => {
+    expect((await get('/api/boards/seattle-fire/calls')).headers.get('Cache-Control')).toBe(
+      'public, max-age=15',
+    );
+    expect((await get('/api/boards/seattle-fire/summary')).headers.get('Cache-Control')).toBe(
+      'public, max-age=300',
+    );
+    expect((await get('/api/boards/gotham-fire')).headers.get('Cache-Control')).toBe('no-store');
   });
 });

@@ -160,6 +160,31 @@ h2 {
   padding: 1rem 1.25rem;
 }
 
+.card > :first-child {
+  margin-top: 0;
+}
+
+.card.spaced {
+  margin-top: 1rem;
+}
+
+.card-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-title {
+  margin: 0 0 0.3rem;
+}
+
+.card-meta {
+  margin: 0 0 0.5rem;
+}
+
+.flush {
+  margin: 0;
+}
+
 .grid {
   display: grid;
   gap: 1rem;

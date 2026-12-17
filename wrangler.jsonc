@@ -44,8 +44,8 @@
   ],
   "observability": { "enabled": true },
   "env": {
-    // Local end-to-end tests only: no cron, no custom domain, no rate limits, and /__dev routes
-    // enabled for fixture ingestion.
+    // Local end-to-end tests only: no cron, no custom domain, no rate limits (wrangler warns that
+    // they are not inherited; that is intended), and /__dev routes enabled for fixture ingestion.
     "e2e": {
       "routes": [],
       "assets": {

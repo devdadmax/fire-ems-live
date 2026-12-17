@@ -30,11 +30,22 @@ export interface ApiOptions {
   waitUntil?: (promise: Promise<unknown>) => void;
 }
 
+/**
+ * Sent with every API response. The API is for this site's own pages: no CORS headers, so other
+ * sites cannot build on it from the browser and spend the shared request allowance.
+ */
+export const API_SECURITY_HEADERS: Readonly<Record<string, string>> = {
+  'Content-Security-Policy': "default-src 'none'; frame-ancestors 'none'",
+  'X-Content-Type-Options': 'nosniff',
+  'Referrer-Policy': 'strict-origin-when-cross-origin',
+  'Cross-Origin-Resource-Policy': 'same-origin',
+};
+
 function json(body: unknown, init: ResponseInit & { maxAge?: number } = {}): Response {
   const headers = new Headers(init.headers);
   headers.set('Content-Type', 'application/json; charset=utf-8');
-  headers.set('Access-Control-Allow-Origin', '*');
   headers.set('Cache-Control', init.maxAge ? `public, max-age=${init.maxAge}` : 'no-store');
+  for (const [name, value] of Object.entries(API_SECURITY_HEADERS)) headers.set(name, value);
   return new Response(JSON.stringify(body), { status: init.status ?? 200, headers });
 }
 
