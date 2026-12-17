@@ -1,7 +1,7 @@
 ---
 import { BOARDS } from '../../../src/shared/boards';
 import Base from '../layouts/Base.astro';
-import { SITE_DESCRIPTION, SITE_NAME } from '../lib/site';
+import { AUTHOR, SITE_DESCRIPTION, SITE_NAME, SOURCE_URL } from '../lib/site';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -9,6 +9,9 @@ const jsonLd = {
   name: SITE_NAME,
   description: SITE_DESCRIPTION,
   url: new URL('/', Astro.site).toString(),
+  inLanguage: 'en-US',
+  author: { '@type': 'Person', name: AUTHOR.name, url: AUTHOR.url },
+  sameAs: [SOURCE_URL],
 };
 ---
 
@@ -23,11 +26,7 @@ const jsonLd = {
   <h2>Boards</h2>
   <div class="grid">
     {BOARDS.map((board) => (
-      <a
-        class="card card-link"
-        href={`/live/${board.id}/`}
-        data-board-card={board.id}
-      >
+      <a class="card card-link" href={`/live/${board.id}/`} data-board-card={board.id}>
         <h3 class="card-title">{board.city}</h3>
         <p class="muted small card-meta">
           {board.agency} · {board.dataset.publishedCadence.toLowerCase()} by the city

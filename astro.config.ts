@@ -1,7 +1,9 @@
 import { defineConfig } from 'astro/config';
+import { PRODUCTION_URL } from './site/src/lib/site';
 
-// The canonical origin is only known at deploy time; it feeds canonical URLs and the sitemap.
-const site = process.env['SITE_URL'] ?? 'http://localhost:8811';
+// Canonical URLs, the sitemap, robots.txt and social cards use this origin. Override it with
+// SITE_URL only when deploying a copy somewhere else.
+const site = process.env['SITE_URL'] ?? PRODUCTION_URL;
 
 export default defineConfig({
   site,

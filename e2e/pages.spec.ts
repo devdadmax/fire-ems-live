@@ -48,14 +48,69 @@ test('board pages credit the source dataset and its license', async ({ page }) =
   await expect(page.getByRole('link', { name: /PDDL/ })).toBeVisible();
 });
 
-test('sitemap lists boards and explainers', async ({ request }) => {
+const ORIGIN = 'https://fire.hardenwallace.dev';
+
+test('sitemap lists boards and explainers at the production origin', async ({ request }) => {
   const body = await (await request.get('/sitemap.xml')).text();
-  expect(body).toContain('/live/seattle-fire/');
-  expect(body).toContain('/call-types/aid-response/');
+  expect(body).toContain(`<loc>${ORIGIN}/live/seattle-fire/</loc>`);
+  expect(body).toContain(`<loc>${ORIGIN}/call-types/aid-response/</loc>`);
+  expect(body).not.toMatch(/localhost|127\.0\.0\.1/);
+});
+
+test('robots.txt points at the production sitemap', async ({ request }) => {
+  const body = await (await request.get('/robots.txt')).text();
+  expect(body).toContain(`Sitemap: ${ORIGIN}/sitemap.xml`);
+  expect(body).toContain('Disallow: /api/');
+});
+
+for (const path of ['/', '/live/seattle-fire/', '/call-types/medic-response/', '/about/']) {
+  test(`${path} has production canonical, social and structured data URLs`, async ({ page }) => {
+    await page.goto(path);
+    const head = page.locator('head');
+    await expect(head.locator('link[rel="canonical"]')).toHaveAttribute('href', `${ORIGIN}${path}`);
+    await expect(head.locator('meta[property="og:url"]')).toHaveAttribute(
+      'content',
+      `${ORIGIN}${path}`,
+    );
+    await expect(head.locator('meta[property="og:image"]')).toHaveAttribute(
+      'content',
+      `${ORIGIN}/og.png`,
+    );
+    await expect(head.locator('meta[name="twitter:card"]')).toHaveAttribute(
+      'content',
+      'summary_large_image',
+    );
+    const jsonLd = await head.locator('script[type="application/ld+json"]').allTextContents();
+    for (const block of jsonLd) {
+      const data = JSON.parse(block) as { url?: string };
+      if (data.url) expect(data.url).toBe(`${ORIGIN}${path}`);
+    }
+  });
+}
+
+test('the Open Graph image is served', async ({ request }) => {
+  const response = await request.get('/og.png');
+  expect(response.status()).toBe(200);
+  expect(response.headers()['content-type']).toBe('image/png');
+});
+
+test('every page credits the author and links to the source', async ({ page }) => {
+  await page.goto('/call-types/');
+  const credit = page.getByTestId('credit');
+  await expect(credit.getByRole('link', { name: 'Harden Wallace' })).toHaveAttribute(
+    'href',
+    'https://hardenwallace.dev/projects/fire-ems-live',
+  );
+  await expect(credit.getByRole('link', { name: 'Source code on GitHub' })).toHaveAttribute(
+    'href',
+    'https://github.com/devdadmax/fire-ems-live',
+  );
 });
 
 test('unknown pages get the 404 page', async ({ page }) => {
   const response = await page.goto('/no-such-page/');
   expect(response?.status()).toBe(404);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Page not found');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
+  await expect(page.locator('link[rel="canonical"]')).toHaveCount(0);
 });

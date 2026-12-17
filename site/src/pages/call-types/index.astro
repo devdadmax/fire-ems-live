@@ -32,14 +32,9 @@ const groups = CALL_CATEGORIES.map((category) => ({
       <h2 data-category={group.category}>{CATEGORY_LABELS[group.category]}</h2>
       <div class="grid">
         {group.types.map((type) => (
-          <a
-            class="card card-link"
-            href={`/call-types/${type.slug}/`}
-          >
+          <a class="card card-link" href={`/call-types/${type.slug}/`}>
             <h3 class="card-title">{type.title}</h3>
-            <p class="small muted flush">
-              {summaries.get(type.slug)}
-            </p>
+            <p class="small muted flush">{summaries.get(type.slug)}</p>
           </a>
         ))}
       </div>

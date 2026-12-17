@@ -5,6 +5,7 @@ import { getBoard } from '../../../../src/shared/boards';
 import { CALL_TYPES, aliasesFor, type CallTypeDef } from '../../../../src/shared/call-types';
 import Base from '../../layouts/Base.astro';
 import { CATEGORY_LABELS } from '../../lib/format';
+import { AUTHOR } from '../../lib/site';
 
 export const getStaticPaths = (() =>
   CALL_TYPES.map((type) => ({
@@ -34,6 +35,7 @@ const jsonLd = {
   headline: title,
   description: entry.data.summary,
   url: new URL(Astro.url.pathname, Astro.site).toString(),
+  author: { '@type': 'Person', name: AUTHOR.name, url: AUTHOR.url },
   about: { '@type': 'DefinedTerm', name: type.title, description: entry.data.summary },
 };
 ---
